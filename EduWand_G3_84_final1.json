@@ -1,0 +1,2320 @@
+[
+  {
+    "question_id": "G3-T1-E-001",
+    "grade": 3,
+    "topic": "Place Value",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "What is the hundreds digit of 642?",
+    "options": {
+      "A": "6",
+      "B": "4",
+      "C": "2",
+      "D": "0"
+    },
+    "answer": "A",
+    "explanation": "In 642, the hundreds digit is 6.",
+    "teacher_tip": "Say the number by place: hundreds, tens, ones. Look at the hundreds place.",
+    "skills": [
+      "hundreds_place",
+      "number_structure"
+    ],
+    "bloom": [
+      "remember",
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G3-T1-E-001-FU1",
+        "grade": 3,
+        "topic": "Place Value",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which shows 735 in expanded form?",
+        "options": {
+          "A": "700 + 30 + 5",
+          "B": "700 + 50 + 3",
+          "C": "300 + 70 + 5",
+          "D": "700 + 3 + 50"
+        },
+        "answer": "A",
+        "explanation": "735 = 700 + 30 + 5.",
+        "teacher_tip": "Match each digit with its place value before choosing.",
+        "skills": [
+          "hundreds_place",
+          "number_structure"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G3-T1-E-001-FU2",
+        "grade": 3,
+        "topic": "Place Value",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Build the number with 4 hundreds, 0 tens, and 7 ones.",
+        "options": {
+          "A": "407",
+          "B": "470",
+          "C": "740",
+          "D": "400"
+        },
+        "answer": "A",
+        "explanation": "4 hundreds + 0 tens + 7 ones = 407.",
+        "teacher_tip": "Write hundreds, tens, then ones to form the number.",
+        "skills": [
+          "hundreds_place",
+          "number_structure"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G3-T1-E-001-FU3",
+        "grade": 3,
+        "topic": "Place Value",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Which digit is in the hundreds place in 5,219?",
+        "options": {
+          "A": "5",
+          "B": "2",
+          "C": "1",
+          "D": "9"
+        },
+        "answer": "B",
+        "explanation": "In 5,219, the hundreds digit is 2.",
+        "teacher_tip": "Mark the places from left to right: thousands, hundreds, tens, ones.",
+        "skills": [
+          "hundreds_place",
+          "number_structure"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Great start! Review place names (hundreds, tens, ones) and try again—you’ve got this!"
+    }
+  },
+  {
+    "question_id": "G3-T1-M-001",
+    "grade": 3,
+    "topic": "Place Value",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "estimation",
+    "stem": "Round 576 to the nearest hundred.",
+    "options": {
+      "A": "600",
+      "B": "500",
+      "C": "700",
+      "D": "800"
+    },
+    "answer": "A",
+    "explanation": "Tens digit is 7 (≥ 5), so round up to 600.",
+    "teacher_tip": "Underline the hundreds place and check the tens digit to decide up or down.",
+    "skills": [
+      "rounding_numbers",
+      "hundreds_place"
+    ],
+    "bloom": [
+      "apply",
+      "analyze"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G3-T1-M-001-FU1",
+        "grade": 3,
+        "topic": "Place Value",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "A class counted 348 stickers. Round to the nearest hundred.",
+        "options": {
+          "A": "300",
+          "B": "400",
+          "C": "200",
+          "D": "500"
+        },
+        "answer": "A",
+        "explanation": "Tens digit is 4, so round down to 300.",
+        "teacher_tip": "Round real-life counts the same way: check the tens digit, then choose the nearest hundred.",
+        "skills": [
+          "rounding_numbers",
+          "hundreds_place"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G3-T1-M-001-FU2",
+        "grade": 3,
+        "topic": "Place Value",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "estimation",
+        "stem": "Which number rounds to 700 to the nearest hundred?",
+        "options": {
+          "A": "651",
+          "B": "620",
+          "C": "750",
+          "D": "799"
+        },
+        "answer": "A",
+        "explanation": "651 → 700; 620 → 600; 750 → 800; 799 → 800.",
+        "teacher_tip": "Round each option first, then match the rounded result.",
+        "skills": [
+          "rounding_numbers",
+          "hundreds_place"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G3-T1-M-001-FU3",
+        "grade": 3,
+        "topic": "Place Value",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is closer to 600?",
+        "options": {
+          "A": "589",
+          "B": "612",
+          "C": "both the same",
+          "D": "cannot tell"
+        },
+        "answer": "A",
+        "explanation": "589 is 11 away; 612 is 12 away.",
+        "teacher_tip": "Compare distances to the target hundred and choose the smaller distance.",
+        "skills": [
+          "rounding_numbers",
+          "hundreds_place"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice effort! Review how tens digits control rounding, then try again."
+    }
+  },
+  {
+    "question_id": "G3-T1-H-001",
+    "grade": 3,
+    "topic": "Place Value",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "compare_order",
+    "stem": "Which is closer to 1000?",
+    "options": {
+      "A": "972",
+      "B": "988",
+      "C": "both the same",
+      "D": "cannot tell"
+    },
+    "answer": "B",
+    "explanation": "988 is 12 away; 972 is 28 away.",
+    "teacher_tip": "Find each number’s distance from 1000 and choose the smaller distance.",
+    "skills": [
+      "rounding_numbers",
+      "number_comparison",
+      "hundreds_place"
+    ],
+    "bloom": [
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G3-T1-H-001-FU1",
+        "grade": 3,
+        "topic": "Place Value",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "estimation",
+        "stem": "Which number rounds to 1000 to the nearest hundred?",
+        "options": {
+          "A": "951",
+          "B": "1,051",
+          "C": "940",
+          "D": "1,075"
+        },
+        "answer": "A",
+        "explanation": "951 → 1000; 1,051 → 1,100; 940 → 900; 1,075 → 1,100.",
+        "teacher_tip": "Use the tens digit (or last two digits) to judge rounding to the nearest hundred.",
+        "skills": [
+          "rounding_numbers",
+          "hundreds_place"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G3-T1-H-001-FU2",
+        "grade": 3,
+        "topic": "Place Value",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "A stadium recorded 1,003 people. About how many is that to the nearest hundred?",
+        "options": {
+          "A": "900",
+          "B": "1,000",
+          "C": "1,100",
+          "D": "1,050"
+        },
+        "answer": "B",
+        "explanation": "1,003 is closest to 1,000.",
+        "teacher_tip": "Estimate large counts by rounding to the nearest hundred for a quick, useful number.",
+        "skills": [
+          "rounding_numbers",
+          "hundreds_place"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G3-T1-H-001-FU3",
+        "grade": 3,
+        "topic": "Place Value",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which pair has the same distance from 1000?",
+        "options": {
+          "A": "996 and 1004",
+          "B": "990 and 1,015",
+          "C": "985 and 1,020",
+          "D": "970 and 1,040"
+        },
+        "answer": "A",
+        "explanation": "996 is 4 below 1000; 1004 is 4 above 1000.",
+        "teacher_tip": "Find how far each number is from 1000 and compare the distances.",
+        "skills": [
+          "rounding_numbers",
+          "number_comparison"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Excellent thinking! If it feels tricky, revisit rounding rules and try once more."
+    }
+  },
+  {
+    "question_id": "G3-T2-E-001",
+    "grade": 3,
+    "topic": "Addition",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "Find the sum: 34 + 27",
+    "options": {
+      "C": "61",
+      "D": "60",
+      "B": "62",
+      "A": "63"
+    },
+    "answer": "C",
+    "explanation": "34 + 27 = 61.",
+    "teacher_tip": "Great job! Use place value and number sense to help.",
+    "skills": [
+      "multi_digit_operations",
+      "mental_fluency"
+    ],
+    "bloom": [
+      "remember",
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G3-T2-E-001-FU1",
+        "grade": 3,
+        "topic": "Addition",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "36 + 29 = ?",
+        "options": {
+          "A": "64",
+          "B": "65",
+          "C": "66",
+          "D": "67"
+        },
+        "answer": "B",
+        "explanation": "36 + 29 = (36 + 30) − 1 = 65.",
+        "teacher_tip": "You’re doing great—use make-a-ten or compensation to add quickly!",
+        "skills": [
+          "multi_digit_operations",
+          "mental_fluency"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G3-T2-E-001-FU2",
+        "grade": 3,
+        "topic": "Addition",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "You walked 41 steps in the morning and 36 in the afternoon. How many steps total?",
+        "options": {
+          "A": "77",
+          "B": "76",
+          "C": "78",
+          "D": "79"
+        },
+        "answer": "A",
+        "explanation": "41 + 36 = 77.",
+        "teacher_tip": "Nice! Break 36 into 30 and 6 to add in parts.",
+        "skills": [
+          "multi_digit_operations",
+          "mental_fluency"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G3-T2-E-001-FU3",
+        "grade": 3,
+        "topic": "Addition",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "estimation",
+        "stem": "Best estimate for 58 + 28",
+        "options": {
+          "A": "90",
+          "B": "110",
+          "C": "100",
+          "D": "80"
+        },
+        "answer": "A",
+        "explanation": "Round to tens: 60 + 30 ≈ 90.",
+        "teacher_tip": "When estimating, round first; then add quickly.",
+        "skills": [
+          "multi_digit_operations",
+          "mental_fluency"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice try! A little review will help. Come back when you’re ready — you can do it!"
+    }
+  },
+  {
+    "question_id": "G3-T2-M-001",
+    "grade": 3,
+    "topic": "Addition",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "real_life",
+    "stem": "You collected 45 marbles and then 38 more. How many marbles in total?",
+    "options": {
+      "C": "83",
+      "D": "82",
+      "B": "84",
+      "A": "85"
+    },
+    "answer": "C",
+    "explanation": "45+38=83.",
+    "teacher_tip": "Nice thinking—try breaking numbers and checking your steps.",
+    "skills": [
+      "multi_digit_operations",
+      "mental_fluency"
+    ],
+    "bloom": [
+      "apply",
+      "analyze"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G3-T2-M-001-FU1",
+        "grade": 3,
+        "topic": "Addition",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "38 + 27 = ?",
+        "options": {
+          "A": "65",
+          "B": "64",
+          "C": "66",
+          "D": "67"
+        },
+        "answer": "A",
+        "explanation": "38 + 27 = (40 − 2) + 27 = 67 − 2 = 65.",
+        "teacher_tip": "Nice effort—compensation (±1 or ±2) can speed things up.",
+        "skills": [
+          "multi_digit_operations",
+          "mental_fluency"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G3-T2-M-001-FU2",
+        "grade": 3,
+        "topic": "Addition",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "You walked 44 steps in the morning and 33 in the afternoon. How many steps total?",
+        "options": {
+          "A": "77",
+          "B": "76",
+          "C": "78",
+          "D": "79"
+        },
+        "answer": "A",
+        "explanation": "44 + 33 = 77.",
+        "teacher_tip": "Great—combine tens, then ones for accuracy.",
+        "skills": [
+          "multi_digit_operations",
+          "mental_fluency"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G3-T2-M-001-FU3",
+        "grade": 3,
+        "topic": "Addition",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "estimation",
+        "stem": "Best estimate for 74 + 28",
+        "options": {
+          "A": "80",
+          "B": "110",
+          "C": "100",
+          "D": "90"
+        },
+        "answer": "C",
+        "explanation": "Round to tens: 70 + 30 ≈ 100.",
+        "teacher_tip": "Estimates don’t have to be exact—look for friendly tens.",
+        "skills": [
+          "multi_digit_operations",
+          "mental_fluency"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice try! A little review will help. Come back when you’re ready — you can do it!"
+    }
+  },
+  {
+    "question_id": "G3-T2-H-001",
+    "grade": 3,
+    "topic": "Addition",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "Choose the correct total for 156 + 187.",
+    "options": {
+      "D": "343",
+      "A": "333",
+      "B": "353",
+      "C": "363"
+    },
+    "answer": "D",
+    "explanation": "156+187=343.",
+    "teacher_tip": "Excellent effort! Estimate first, then compute carefully.",
+    "skills": [
+      "multi_digit_operations",
+      "mental_fluency"
+    ],
+    "bloom": [
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G3-T2-H-001-FU1",
+        "grade": 3,
+        "topic": "Addition",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "350 + 30 = ?",
+        "options": {
+          "A": "370",
+          "B": "380",
+          "C": "360",
+          "D": "390"
+        },
+        "answer": "B",
+        "explanation": "Adding 3 tens to 350 gives 380.",
+        "teacher_tip": "Hard level: add tens to a three-digit number—keep ones the same.",
+        "skills": [
+          "multi_digit_operations",
+          "mental_fluency"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G3-T2-H-001-FU2",
+        "grade": 3,
+        "topic": "Addition",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "You walked 139 steps in the morning and 138 in the afternoon. How many steps total?",
+        "options": {
+          "A": "277",
+          "B": "276",
+          "C": "278",
+          "D": "275"
+        },
+        "answer": "A",
+        "explanation": "139 + 138 = 277 (near doubles).",
+        "teacher_tip": "Great work—use near doubles to add quickly.",
+        "skills": [
+          "multi_digit_operations",
+          "mental_fluency"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G3-T2-H-001-FU3",
+        "grade": 3,
+        "topic": "Addition",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "estimation",
+        "stem": "Best estimate for 169 + 248",
+        "options": {
+          "A": "400",
+          "B": "410",
+          "C": "420",
+          "D": "430"
+        },
+        "answer": "C",
+        "explanation": "Round: 170 + 250 ≈ 420.",
+        "teacher_tip": "Estimate by rounding each addend to a friendly ten.",
+        "skills": [
+          "multi_digit_operations",
+          "mental_fluency"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "That’s okay! Learning takes practice. Review this topic and try again soon — you’re doing great!"
+    }
+  },
+  {
+    "question_id": "G3-T3-E-001",
+    "grade": 3,
+    "topic": "Subtraction",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "Subtract: 73 − 28",
+    "options": {
+      "B": "45",
+      "A": "44",
+      "D": "46",
+      "C": "47"
+    },
+    "answer": "B",
+    "explanation": "73 − 28 = 45.",
+    "teacher_tip": "Great job! Use place value and number sense to help.",
+    "skills": [
+      "multi_digit_operations",
+      "mental_fluency"
+    ],
+    "bloom": [
+      "remember",
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G3-T3-E-001-FU1",
+        "grade": 3,
+        "topic": "Subtraction",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "86 − 27 = ?",
+        "options": {
+          "A": "58",
+          "B": "59",
+          "C": "60",
+          "D": "61"
+        },
+        "answer": "B",
+        "explanation": "86 − 27 = (86 − 20) − 7 = 66 − 7 = 59.",
+        "teacher_tip": "Try subtracting tens first, then ones.",
+        "skills": [
+          "multi_digit_operations",
+          "mental_fluency"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G3-T3-E-001-FU2",
+        "grade": 3,
+        "topic": "Subtraction",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "There were 92 balloons, and 45 floated away. How many are left?",
+        "options": {
+          "A": "46",
+          "B": "47",
+          "C": "48",
+          "D": "45"
+        },
+        "answer": "B",
+        "explanation": "92 − 45 = 47.",
+        "teacher_tip": "Draw a quick model or count back by tens, then ones.",
+        "skills": [
+          "multi_digit_operations",
+          "mental_fluency"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G3-T3-E-001-FU3",
+        "grade": 3,
+        "topic": "Subtraction",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which difference is larger?",
+        "options": {
+          "A": "80 − 34",
+          "B": "75 − 20",
+          "C": "both the same",
+          "D": "cannot tell"
+        },
+        "answer": "B",
+        "explanation": "80 − 34 = 46; 75 − 20 = 55 → the second is larger.",
+        "teacher_tip": "Compute each quickly, then compare the results.",
+        "skills": [
+          "multi_digit_operations",
+          "mental_fluency"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice try! A little review will help. Come back when you’re ready — you can do it!"
+    }
+  },
+  {
+    "question_id": "G3-T3-M-001",
+    "grade": 3,
+    "topic": "Subtraction",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "real_life",
+    "stem": "There were 64 stickers. You gave away 29. How many are left?",
+    "options": {
+      "D": "35",
+      "A": "34",
+      "C": "36",
+      "B": "37"
+    },
+    "answer": "D",
+    "explanation": "64−29=35.",
+    "teacher_tip": "Nice thinking—try breaking numbers and checking your steps.",
+    "skills": [
+      "multi_digit_operations",
+      "mental_fluency"
+    ],
+    "bloom": [
+      "apply",
+      "analyze"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G3-T3-M-001-FU1",
+        "grade": 3,
+        "topic": "Subtraction",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "91 − 36 = ?",
+        "options": {
+          "A": "55",
+          "B": "56",
+          "C": "57",
+          "D": "58"
+        },
+        "answer": "A",
+        "explanation": "91 − 36 = (91 − 30) − 6 = 61 − 6 = 55.",
+        "teacher_tip": "Decompose the subtrahend to make it easier.",
+        "skills": [
+          "multi_digit_operations",
+          "mental_fluency"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G3-T3-M-001-FU2",
+        "grade": 3,
+        "topic": "Subtraction",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "There were 85 balloons, and 39 floated away. How many are left?",
+        "options": {
+          "A": "46",
+          "B": "45",
+          "C": "47",
+          "D": "48"
+        },
+        "answer": "A",
+        "explanation": "85 − 39 = (85 − 40) + 1 = 46.",
+        "teacher_tip": "Estimate first, then adjust by one if needed.",
+        "skills": [
+          "multi_digit_operations",
+          "mental_fluency"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G3-T3-M-001-FU3",
+        "grade": 3,
+        "topic": "Subtraction",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which difference is larger?",
+        "options": {
+          "A": "92 − 47",
+          "B": "90 − 45",
+          "C": "both the same",
+          "D": "cannot tell"
+        },
+        "answer": "C",
+        "explanation": "Both equal 45.",
+        "teacher_tip": "If both are equal, explain why to check your work.",
+        "skills": [
+          "multi_digit_operations",
+          "mental_fluency"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice try! A little review will help. Come back when you’re ready — you can do it!"
+    }
+  },
+  {
+    "question_id": "G3-T3-H-001",
+    "grade": 3,
+    "topic": "Subtraction",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "estimation",
+    "stem": "Best estimate (nearest hundred) for 438 − 197 is:",
+    "options": {
+      "A": "300",
+      "B": "200",
+      "C": "100",
+      "D": "400"
+    },
+    "answer": "B",
+    "explanation": "Round to hundreds, then subtract.",
+    "teacher_tip": "Excellent effort! Estimate first, then compute carefully.",
+    "skills": [
+      "multi_digit_operations",
+      "mental_fluency"
+    ],
+    "bloom": [
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G3-T3-H-001-FU1",
+        "grade": 3,
+        "topic": "Subtraction",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "93 − 38 = ?",
+        "options": {
+          "A": "55",
+          "B": "54",
+          "C": "56",
+          "D": "57"
+        },
+        "answer": "A",
+        "explanation": "93 − 38 = (93 − 40) + 2 = 53 + 2 = 55.",
+        "teacher_tip": "Use compensation when numbers are close to a ten.",
+        "skills": [
+          "multi_digit_operations",
+          "mental_fluency"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G3-T3-H-001-FU2",
+        "grade": 3,
+        "topic": "Subtraction",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "There were 178 balloons, and 129 floated away. How many are left?",
+        "options": {
+          "A": "49",
+          "B": "48",
+          "C": "47",
+          "D": "50"
+        },
+        "answer": "A",
+        "explanation": "178 − 129 = 49 (use compensation: 178−130+1).",
+        "teacher_tip": "Estimate first (≈180−130), then adjust.",
+        "skills": [
+          "multi_digit_operations",
+          "mental_fluency"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G3-T3-H-001-FU3",
+        "grade": 3,
+        "topic": "Subtraction",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which difference is larger?",
+        "options": {
+          "A": "81 − 35",
+          "B": "79 − 29",
+          "C": "both the same",
+          "D": "cannot tell"
+        },
+        "answer": "B",
+        "explanation": "81 − 35 = 46; 79 − 29 = 50 → the second is larger.",
+        "teacher_tip": "Excellent—contrast each result to choose correctly.",
+        "skills": [
+          "multi_digit_operations",
+          "mental_fluency"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice try! A little review will help. Come back when you’re ready — you can do it!"
+    }
+  },
+  {
+    "question_id": "G3-T4-E-001",
+    "grade": 3,
+    "topic": "Multiplication by 1",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "7 × 1 = ?",
+    "options": {
+      "A": "6",
+      "B": "7",
+      "C": "8",
+      "D": "9"
+    },
+    "answer": "B",
+    "explanation": "7 × 1 = 7. Multiplying by 1 keeps the number the same (identity property).",
+    "teacher_tip": "Identity property: multiplying by 1 keeps any number unchanged.",
+    "skills": [
+      "repeated_addition",
+      "inverse_operations"
+    ],
+    "bloom": [
+      "remember",
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G3-T4-E-001-FU1",
+        "grade": 3,
+        "topic": "Multiplication by 1",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "9 × 1 = ?",
+        "options": {
+          "A": "8",
+          "B": "9",
+          "C": "10",
+          "D": "11"
+        },
+        "answer": "B",
+        "explanation": "9 × 1 = 9. Multiplying by 1 keeps the number the same (identity property).",
+        "teacher_tip": "Identity property: multiplying by 1 keeps any number unchanged.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G3-T4-E-001-FU2",
+        "grade": 3,
+        "topic": "Multiplication by 1",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "There are 8 rows with 1 star in each row. How many stars?",
+        "options": {
+          "A": "6",
+          "B": "7",
+          "C": "8",
+          "D": "9"
+        },
+        "answer": "C",
+        "explanation": "8 × 1 = 8. One item per row means the total equals the number of rows.",
+        "teacher_tip": "Visualize rows and columns; ×1 means the total doesn't change.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G3-T4-E-001-FU3",
+        "grade": 3,
+        "topic": "Multiplication by 1",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which equals the number itself?",
+        "options": {
+          "A": "53 × 1",
+          "B": "53 × 2",
+          "C": "53 + 1",
+          "D": "53 ÷ 2"
+        },
+        "answer": "A",
+        "explanation": "Only ×1 keeps the number unchanged.",
+        "teacher_tip": "Look for ×1 when the result should equal the original number.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice try! A little review will help. Come back when you’re ready — you can do it!"
+    }
+  },
+  {
+    "question_id": "G3-T4-M-001",
+    "grade": 3,
+    "topic": "Multiplication by 1",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "41 × 1 = ?",
+    "options": {
+      "A": "41",
+      "B": "40",
+      "C": "42",
+      "D": "51"
+    },
+    "answer": "A",
+    "explanation": "41 × 1 = 41. Multiplying by 1 keeps the number the same (identity property).",
+    "teacher_tip": "Identity property: multiplying by 1 keeps any number unchanged.",
+    "skills": [
+      "repeated_addition",
+      "inverse_operations"
+    ],
+    "bloom": [
+      "apply",
+      "analyze"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G3-T4-M-001-FU1",
+        "grade": 3,
+        "topic": "Multiplication by 1",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "58 × 1 = ?",
+        "options": {
+          "A": "57",
+          "B": "58",
+          "C": "59",
+          "D": "60"
+        },
+        "answer": "B",
+        "explanation": "58 × 1 = 58. Multiplying by 1 keeps the number the same (identity property).",
+        "teacher_tip": "Identity property: multiplying by 1 keeps any number unchanged.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G3-T4-M-001-FU2",
+        "grade": 3,
+        "topic": "Multiplication by 1",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "There are 25 rows with 1 book in each row. How many books?",
+        "options": {
+          "A": "24",
+          "B": "25",
+          "C": "26",
+          "D": "30"
+        },
+        "answer": "B",
+        "explanation": "25 × 1 = 25. One item per row means the total equals the number of rows.",
+        "teacher_tip": "Visualize rows and columns; ×1 means the total doesn't change.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G3-T4-M-001-FU3",
+        "grade": 3,
+        "topic": "Multiplication by 1",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which equals the number itself?",
+        "options": {
+          "A": "64 × 1",
+          "B": "64 × 2",
+          "C": "64 + 1",
+          "D": "64 ÷ 2"
+        },
+        "answer": "A",
+        "explanation": "Only ×1 keeps the number unchanged.",
+        "teacher_tip": "Look for ×1 when the result should equal the original number.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Every try helps your brain grow. Review a bit and give it another go!"
+    }
+  },
+  {
+    "question_id": "G3-T4-H-001",
+    "grade": 3,
+    "topic": "Multiplication by 1",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "235 × 1 = ?",
+    "options": {
+      "A": "235",
+      "B": "234",
+      "C": "236",
+      "D": "245"
+    },
+    "answer": "A",
+    "explanation": "235 × 1 = 235. Multiplying by 1 keeps the number the same (identity property).",
+    "teacher_tip": "Identity property: multiplying by 1 keeps any number unchanged.",
+    "skills": [
+      "repeated_addition",
+      "inverse_operations"
+    ],
+    "bloom": [
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G3-T4-H-001-FU1",
+        "grade": 3,
+        "topic": "Multiplication by 1",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "739 × 1 = ?",
+        "options": {
+          "A": "739",
+          "B": "738",
+          "C": "740",
+          "D": "749"
+        },
+        "answer": "A",
+        "explanation": "739 × 1 = 739. Multiplying by 1 keeps the number the same (identity property).",
+        "teacher_tip": "Identity property: multiplying by 1 keeps any number unchanged.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G3-T4-H-001-FU2",
+        "grade": 3,
+        "topic": "Multiplication by 1",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "There are 47 rows with 1 chair in each row. How many chairs?",
+        "options": {
+          "A": "45",
+          "B": "46",
+          "C": "47",
+          "D": "57"
+        },
+        "answer": "C",
+        "explanation": "47 × 1 = 47. One item per row means the total equals the number of rows.",
+        "teacher_tip": "Visualize rows and columns; ×1 means the total doesn't change.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G3-T4-H-001-FU3",
+        "grade": 3,
+        "topic": "Multiplication by 1",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which equals the number itself?",
+        "options": {
+          "A": "78 × 1",
+          "B": "78 × 2",
+          "C": "78 + 1",
+          "D": "78 ÷ 2"
+        },
+        "answer": "A",
+        "explanation": "Only ×1 keeps the number unchanged.",
+        "teacher_tip": "Look for ×1 when the result should equal the original number.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Every try helps your brain grow. Review a bit and give it another go!"
+    }
+  },
+  {
+    "question_id": "G3-T5-E-001",
+    "grade": 3,
+    "topic": "Multiplication by 2",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "7 × 2 = ?",
+    "options": {
+      "A": "12",
+      "B": "14",
+      "C": "16",
+      "D": "18"
+    },
+    "answer": "B",
+    "explanation": "7 × 2 = 14. Multiplying by 2 is the same as doubling.",
+    "teacher_tip": "Use doubling: add the number to itself to get ×2 facts quickly.",
+    "skills": [
+      "repeated_addition",
+      "inverse_operations"
+    ],
+    "bloom": [
+      "remember",
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G3-T5-E-001-FU1",
+        "grade": 3,
+        "topic": "Multiplication by 2",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "9 × 2 = ?",
+        "options": {
+          "A": "17",
+          "B": "18",
+          "C": "19",
+          "D": "20"
+        },
+        "answer": "B",
+        "explanation": "9 × 2 = 18. Multiplying by 2 is the same as doubling.",
+        "teacher_tip": "Use doubling: add the number to itself to get ×2 facts quickly.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G3-T5-E-001-FU2",
+        "grade": 3,
+        "topic": "Multiplication by 2",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "You have 8 packets with 2 stickers each. How many stickers?",
+        "options": {
+          "A": "14",
+          "B": "16",
+          "C": "18",
+          "D": "12"
+        },
+        "answer": "B",
+        "explanation": "8 × 2 = 16. Two in each group means double the group count.",
+        "teacher_tip": "Model with equal groups; multiply groups × items per group.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G3-T5-E-001-FU3",
+        "grade": 3,
+        "topic": "Multiplication by 2",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "estimation",
+        "stem": "Best estimate of 10 × 2",
+        "options": {
+          "A": "16",
+          "B": "18",
+          "C": "20",
+          "D": "22"
+        },
+        "answer": "C",
+        "explanation": "A quick estimate is 10 × 2 = 20 (doubling).",
+        "teacher_tip": "For ×2, doubling is often fast enough; or round to a friendly number first.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Every try helps your brain grow. Review a bit and give it another go!"
+    }
+  },
+  {
+    "question_id": "G3-T5-M-001",
+    "grade": 3,
+    "topic": "Multiplication by 2",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "real_life",
+    "stem": "24 × 2 = ?",
+    "options": {
+      "A": "46",
+      "B": "48",
+      "C": "50",
+      "D": "44"
+    },
+    "answer": "B",
+    "explanation": "24 × 2 = 48. Multiplying by 2 is the same as doubling.",
+    "teacher_tip": "Use doubling: add the number to itself to get ×2 facts quickly.",
+    "skills": [
+      "repeated_addition",
+      "inverse_operations"
+    ],
+    "bloom": [
+      "apply",
+      "analyze"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G3-T5-M-001-FU1",
+        "grade": 3,
+        "topic": "Multiplication by 2",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "17 × 2 = ?",
+        "options": {
+          "A": "32",
+          "B": "34",
+          "C": "36",
+          "D": "38"
+        },
+        "answer": "B",
+        "explanation": "17 × 2 = 34. Multiplying by 2 is the same as doubling.",
+        "teacher_tip": "Use doubling: add the number to itself to get ×2 facts quickly.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G3-T5-M-001-FU2",
+        "grade": 3,
+        "topic": "Multiplication by 2",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "You have 16 packets with 2 pencils each. How many pencils?",
+        "options": {
+          "A": "28",
+          "B": "30",
+          "C": "32",
+          "D": "34"
+        },
+        "answer": "C",
+        "explanation": "16 × 2 = 32. Two in each group means double the group count.",
+        "teacher_tip": "Model with equal groups; multiply groups × items per group.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G3-T5-M-001-FU3",
+        "grade": 3,
+        "topic": "Multiplication by 2",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "estimation",
+        "stem": "Best estimate of 27 × 2",
+        "options": {
+          "A": "50",
+          "B": "54",
+          "C": "60",
+          "D": "70"
+        },
+        "answer": "B",
+        "explanation": "A quick estimate is 27 × 2 = 54 (doubling).",
+        "teacher_tip": "For ×2, doubling is often fast enough; or round to a friendly number first.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Learning is a journey. Take a short review break and try again — I believe in you!"
+    }
+  },
+  {
+    "question_id": "G3-T5-H-001",
+    "grade": 3,
+    "topic": "Multiplication by 2",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "46 × 2 = ?",
+    "options": {
+      "A": "88",
+      "B": "90",
+      "C": "92",
+      "D": "94"
+    },
+    "answer": "C",
+    "explanation": "46 × 2 = 92. Multiplying by 2 is the same as doubling.",
+    "teacher_tip": "Use doubling: add the number to itself to get ×2 facts quickly.",
+    "skills": [
+      "repeated_addition",
+      "inverse_operations"
+    ],
+    "bloom": [
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G3-T5-H-001-FU1",
+        "grade": 3,
+        "topic": "Multiplication by 2",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "58 × 2 = ?",
+        "options": {
+          "A": "114",
+          "B": "116",
+          "C": "118",
+          "D": "120"
+        },
+        "answer": "B",
+        "explanation": "58 × 2 = 116. Multiplying by 2 is the same as doubling.",
+        "teacher_tip": "Use doubling: add the number to itself to get ×2 facts quickly.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G3-T5-H-001-FU2",
+        "grade": 3,
+        "topic": "Multiplication by 2",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "You have 49 apples and your friend has the same. How many apples in total?",
+        "options": {
+          "A": "96",
+          "B": "98",
+          "C": "100",
+          "D": "102"
+        },
+        "answer": "B",
+        "explanation": "49 + 49 = 98 (that's 49 × 2).",
+        "teacher_tip": "Near doubles: add the same number twice for ×2 problems.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G3-T5-H-001-FU3",
+        "grade": 3,
+        "topic": "Multiplication by 2",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "estimation",
+        "stem": "Best estimate of 67 × 2",
+        "options": {
+          "A": "120",
+          "B": "130",
+          "C": "134",
+          "D": "140"
+        },
+        "answer": "C",
+        "explanation": "A quick estimate is 67 × 2 = 134 (doubling).",
+        "teacher_tip": "For ×2, doubling is often fast enough; or round to a friendly number first.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice try! A little review will help. Come back when you’re ready — you can do it!"
+    }
+  },
+  {
+    "question_id": "G3-T6-E-001",
+    "grade": 3,
+    "topic": "Division by 1",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "7 ÷ 1 = ?",
+    "options": {
+      "A": "6",
+      "B": "7",
+      "C": "8",
+      "D": "9"
+    },
+    "answer": "B",
+    "explanation": "7 ÷ 1 = 7. Dividing by 1 keeps the number the same (identity property).",
+    "teacher_tip": "Identity property: dividing by 1 does not change the number.",
+    "skills": [
+      "repeated_addition",
+      "inverse_operations"
+    ],
+    "bloom": [
+      "remember",
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G3-T6-E-001-FU1",
+        "grade": 3,
+        "topic": "Division by 1",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "9 ÷ 1 = ?",
+        "options": {
+          "A": "9",
+          "B": "8",
+          "C": "10",
+          "D": "11"
+        },
+        "answer": "A",
+        "explanation": "9 ÷ 1 = 9. Dividing by 1 keeps the number the same (identity property).",
+        "teacher_tip": "Identity property: dividing by 1 does not change the number.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G3-T6-E-001-FU2",
+        "grade": 3,
+        "topic": "Division by 1",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "There are 7 cards in 1 pile. How many cards are in the pile?",
+        "options": {
+          "A": "6",
+          "B": "7",
+          "C": "8",
+          "D": "9"
+        },
+        "answer": "B",
+        "explanation": "7 ÷ 1 = 7. One group means the total stays the same.",
+        "teacher_tip": "When there is only one group, the total doesn't change.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G3-T6-E-001-FU3",
+        "grade": 3,
+        "topic": "Division by 1",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which equals the number itself?",
+        "options": {
+          "A": "14 ÷ 1",
+          "B": "14 ÷ 2",
+          "C": "14 − 1",
+          "D": "14 × 0"
+        },
+        "answer": "A",
+        "explanation": "Only ÷1 keeps the number unchanged.",
+        "teacher_tip": "Look for ÷1 when the result should equal the original number.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Every try helps your brain grow. Review a bit and give it another go!"
+    }
+  },
+  {
+    "question_id": "G3-T6-M-001",
+    "grade": 3,
+    "topic": "Division by 1",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "63 ÷ 1 = ?",
+    "options": {
+      "A": "62",
+      "B": "63",
+      "C": "64",
+      "D": "65"
+    },
+    "answer": "B",
+    "explanation": "63 ÷ 1 = 63. Dividing by 1 keeps the number the same (identity property).",
+    "teacher_tip": "Identity property: dividing by 1 does not change the number.",
+    "skills": [
+      "repeated_addition",
+      "inverse_operations"
+    ],
+    "bloom": [
+      "apply",
+      "analyze"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G3-T6-M-001-FU1",
+        "grade": 3,
+        "topic": "Division by 1",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "81 ÷ 1 = ?",
+        "options": {
+          "A": "80",
+          "B": "81",
+          "C": "82",
+          "D": "79"
+        },
+        "answer": "B",
+        "explanation": "81 ÷ 1 = 81. Dividing by 1 keeps the number the same (identity property).",
+        "teacher_tip": "Identity property: dividing by 1 does not change the number.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G3-T6-M-001-FU2",
+        "grade": 3,
+        "topic": "Division by 1",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "27 cards go into 1 pile. How many cards are in the pile?",
+        "options": {
+          "A": "26",
+          "B": "27",
+          "C": "28",
+          "D": "29"
+        },
+        "answer": "B",
+        "explanation": "Use place-value reasoning or known facts to solve.",
+        "teacher_tip": "Break the problem into friendly parts and check your answer.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G3-T6-M-001-FU3",
+        "grade": 3,
+        "topic": "Division by 1",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which equals the number itself?",
+        "options": {
+          "A": "73 ÷ 1",
+          "B": "73 ÷ 2",
+          "C": "73 − 1",
+          "D": "73 × 0"
+        },
+        "answer": "A",
+        "explanation": "Only ÷1 keeps the number unchanged.",
+        "teacher_tip": "Look for ÷1 when the result should equal the original number.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Learning is a journey. Take a short review break and try again — I believe in you!"
+    }
+  },
+  {
+    "question_id": "G3-T6-H-001",
+    "grade": 3,
+    "topic": "Division by 1",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "213 ÷ 1 = ?",
+    "options": {
+      "A": "212",
+      "B": "213",
+      "C": "214",
+      "D": "223"
+    },
+    "answer": "B",
+    "explanation": "213 ÷ 1 = 213. Dividing by 1 keeps the number the same (identity property).",
+    "teacher_tip": "Identity property: dividing by 1 does not change the number.",
+    "skills": [
+      "repeated_addition",
+      "inverse_operations"
+    ],
+    "bloom": [
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G3-T6-H-001-FU1",
+        "grade": 3,
+        "topic": "Division by 1",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "713 ÷ 1 = ?",
+        "options": {
+          "A": "713",
+          "B": "712",
+          "C": "714",
+          "D": "723"
+        },
+        "answer": "A",
+        "explanation": "713 ÷ 1 = 713. Dividing by 1 keeps the number the same (identity property).",
+        "teacher_tip": "Identity property: dividing by 1 does not change the number.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G3-T6-H-001-FU2",
+        "grade": 3,
+        "topic": "Division by 1",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "41 beads go into 1 box. How many beads are in the box?",
+        "options": {
+          "A": "39",
+          "B": "40",
+          "C": "41",
+          "D": "42"
+        },
+        "answer": "C",
+        "explanation": "Use place-value reasoning or known facts to solve.",
+        "teacher_tip": "Break the problem into friendly parts and check your answer.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G3-T6-H-001-FU3",
+        "grade": 3,
+        "topic": "Division by 1",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which equals the number itself?",
+        "options": {
+          "A": "88 ÷ 1",
+          "B": "88 ÷ 2",
+          "C": "88 − 1",
+          "D": "88 × 0"
+        },
+        "answer": "A",
+        "explanation": "Only ÷1 keeps the number unchanged.",
+        "teacher_tip": "Look for ÷1 when the result should equal the original number.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice try! A little review will help. Come back when you’re ready — you can do it!"
+    }
+  },
+  {
+    "question_id": "G3-T7-E-001",
+    "grade": 3,
+    "topic": "Division by 2",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "8 ÷ 2 = ?",
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "6"
+    },
+    "answer": "B",
+    "explanation": "8 ÷ 2 = 4. Half of 8 is 4.",
+    "teacher_tip": "Think halves: split the number into two equal parts.",
+    "skills": [
+      "repeated_addition",
+      "inverse_operations"
+    ],
+    "bloom": [
+      "remember",
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G3-T7-E-001-FU1",
+        "grade": 3,
+        "topic": "Division by 2",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "10 ÷ 2 = ?",
+        "options": {
+          "A": "4",
+          "B": "5",
+          "C": "6",
+          "D": "8"
+        },
+        "answer": "B",
+        "explanation": "10 ÷ 2 = 5. Half of 10 is 5.",
+        "teacher_tip": "Think halves: split the number into two equal parts.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G3-T7-E-001-FU2",
+        "grade": 3,
+        "topic": "Division by 2",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "12 cookies are shared equally by 2 friends. How many for each?",
+        "options": {
+          "A": "5",
+          "B": "6",
+          "C": "7",
+          "D": "8"
+        },
+        "answer": "B",
+        "explanation": "12 ÷ 2 = 6. Sharing equally between two means finding half.",
+        "teacher_tip": "Make two equal groups and distribute one by one.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G3-T7-E-001-FU3",
+        "grade": 3,
+        "topic": "Division by 2",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "estimation",
+        "stem": "About how many is 14 ÷ 2?",
+        "options": {
+          "A": "6",
+          "B": "7",
+          "C": "8",
+          "D": "9"
+        },
+        "answer": "B",
+        "explanation": "14 ÷ 2 = 7. Half of 14 is 7.",
+        "teacher_tip": "Think halves: split the number into two equal parts.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Every try helps your brain grow. Review a bit and give it another go!"
+    }
+  },
+  {
+    "question_id": "G3-T7-M-001",
+    "grade": 3,
+    "topic": "Division by 2",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "real_life",
+    "stem": "28 ÷ 2 = ?",
+    "options": {
+      "A": "13",
+      "B": "14",
+      "C": "15",
+      "D": "16"
+    },
+    "answer": "B",
+    "explanation": "28 ÷ 2 = 14. Half of 28 is 14.",
+    "teacher_tip": "Think halves: split the number into two equal parts.",
+    "skills": [
+      "repeated_addition",
+      "inverse_operations"
+    ],
+    "bloom": [
+      "apply",
+      "analyze"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G3-T7-M-001-FU1",
+        "grade": 3,
+        "topic": "Division by 2",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "36 ÷ 2 = ?",
+        "options": {
+          "A": "16",
+          "B": "17",
+          "C": "18",
+          "D": "19"
+        },
+        "answer": "C",
+        "explanation": "36 ÷ 2 = 18. Half of 36 is 18.",
+        "teacher_tip": "Think halves: split the number into two equal parts.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G3-T7-M-001-FU2",
+        "grade": 3,
+        "topic": "Division by 2",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "30 cookies are shared equally by 2 friends. How many for each?",
+        "options": {
+          "A": "14",
+          "B": "15",
+          "C": "16",
+          "D": "12"
+        },
+        "answer": "B",
+        "explanation": "30 ÷ 2 = 15. Sharing equally between two means finding half.",
+        "teacher_tip": "Make two equal groups and distribute one by one.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G3-T7-M-001-FU3",
+        "grade": 3,
+        "topic": "Division by 2",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "estimation",
+        "stem": "About how many is 46 ÷ 2?",
+        "options": {
+          "A": "23",
+          "B": "22",
+          "C": "24",
+          "D": "21"
+        },
+        "answer": "A",
+        "explanation": "46 ÷ 2 = 23. Half of 46 is 23.",
+        "teacher_tip": "Think halves: split the number into two equal parts.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "That’s okay! Learning takes practice. Review this topic and try again soon — you’re doing great!"
+    }
+  },
+  {
+    "question_id": "G3-T7-H-001",
+    "grade": 3,
+    "topic": "Division by 2",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "84 ÷ 2 = ?",
+    "options": {
+      "A": "40",
+      "B": "41",
+      "C": "42",
+      "D": "43"
+    },
+    "answer": "C",
+    "explanation": "84 ÷ 2 = 42. Half of 84 is 42.",
+    "teacher_tip": "Think halves: split the number into two equal parts.",
+    "skills": [
+      "repeated_addition",
+      "inverse_operations"
+    ],
+    "bloom": [
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G3-T7-H-001-FU1",
+        "grade": 3,
+        "topic": "Division by 2",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "98 ÷ 2 = ?",
+        "options": {
+          "A": "48",
+          "B": "46",
+          "C": "49",
+          "D": "50"
+        },
+        "answer": "C",
+        "explanation": "98 ÷ 2 = 49. Half of 98 is 49.",
+        "teacher_tip": "Think halves: split the number into two equal parts.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G3-T7-H-001-FU2",
+        "grade": 3,
+        "topic": "Division by 2",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "78 cookies are shared equally by 2 friends. How many for each?",
+        "options": {
+          "A": "39",
+          "B": "38",
+          "C": "37",
+          "D": "40"
+        },
+        "answer": "A",
+        "explanation": "78 ÷ 2 = 39. Sharing equally between two means finding half.",
+        "teacher_tip": "Make two equal groups and distribute one by one.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G3-T7-H-001-FU3",
+        "grade": 3,
+        "topic": "Division by 2",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "estimation",
+        "stem": "About how many is 52 ÷ 2?",
+        "options": {
+          "A": "25",
+          "B": "26",
+          "C": "27",
+          "D": "28"
+        },
+        "answer": "B",
+        "explanation": "52 ÷ 2 = 26. Sharing equally between two means finding half.",
+        "teacher_tip": "Make two equal groups and distribute one by one.",
+        "skills": [
+          "repeated_addition",
+          "inverse_operations"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "That’s okay! Learning takes practice. Review this topic and try again soon — you’re doing great!"
+    }
+  }
+]

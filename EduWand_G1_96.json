@@ -1,0 +1,2595 @@
+[
+  {
+    "question_id": "G1-T1-E-001",
+    "grade": 1,
+    "topic": "Comparison and Classification",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "compare_order",
+    "stem": "Which is longer? 5 cm or 8 cm",
+    "options": {
+      "A": "5 cm",
+      "B": "8 cm",
+      "C": "both the same",
+      "D": "cannot tell"
+    },
+    "answer": "B",
+    "explanation": "8 cm is longer than 5 cm.",
+    "teacher_tip": "Great job comparing lengths using numbers!",
+    "skills": [
+      "compare_objects",
+      "identify_attributes"
+    ],
+    "bloom": [
+      "remember",
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G1-T1-E-001-FU1",
+        "grade": 1,
+        "topic": "Comparison and Classification",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is heavier? A 3 kg bag or a 1 kg bag",
+        "options": {
+          "A": "3 kg",
+          "B": "1 kg",
+          "C": "both the same",
+          "D": "cannot tell"
+        },
+        "answer": "A",
+        "explanation": "3 kg is heavier than 1 kg.",
+        "teacher_tip": "You’re doing well! Compare the numbers first.",
+        "skills": [
+          "compare_objects"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G1-T1-E-001-FU2",
+        "grade": 1,
+        "topic": "Comparison and Classification",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is shorter? 6 cm or 9 cm",
+        "options": {
+          "A": "6 cm",
+          "B": "9 cm",
+          "C": "both the same",
+          "D": "cannot tell"
+        },
+        "answer": "A",
+        "explanation": "6 cm is less than 9 cm.",
+        "teacher_tip": "Nice! Smaller number means shorter length.",
+        "skills": [
+          "compare_objects"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G1-T1-E-001-FU3",
+        "grade": 1,
+        "topic": "Comparison and Classification",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which container holds more water? 2 L or 4 L",
+        "options": {
+          "A": "2 L",
+          "B": "4 L",
+          "C": "both the same",
+          "D": "cannot tell"
+        },
+        "answer": "B",
+        "explanation": "4 L is more than 2 L.",
+        "teacher_tip": "Keep comparing by looking at the numbers!",
+        "skills": [
+          "compare_objects"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "That’s okay! Learning takes practice. Review this topic and try again soon — you’re doing great!"
+    }
+  },
+  {
+    "question_id": "G1-T1-M-001",
+    "grade": 1,
+    "topic": "Comparison and Classification",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "compare_order",
+    "stem": "Order from smallest to largest: 7, 2, 5",
+    "options": {
+      "A": "7, 5, 2",
+      "B": "2, 5, 7",
+      "C": "5, 2, 7",
+      "D": "2, 7, 5"
+    },
+    "answer": "B",
+    "explanation": "2 < 5 < 7.",
+    "teacher_tip": "Line up numbers on a mental number line from left to right.",
+    "skills": [
+      "identify_attributes",
+      "compare_objects"
+    ],
+    "bloom": [
+      "apply",
+      "analyze"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G1-T1-M-001-FU1",
+        "grade": 1,
+        "topic": "Comparison and Classification",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Order from smallest to largest: 6, 4, 9",
+        "options": {
+          "A": "4, 6, 9",
+          "B": "6, 4, 9",
+          "C": "9, 6, 4",
+          "D": "4, 9, 6"
+        },
+        "answer": "A",
+        "explanation": "4 < 6 < 9.",
+        "teacher_tip": "Find the smallest first, then the next.",
+        "skills": [
+          "identify_attributes"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G1-T1-M-001-FU2",
+        "grade": 1,
+        "topic": "Comparison and Classification",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is the largest number? 3, 8, 5",
+        "options": {
+          "A": "3",
+          "B": "8",
+          "C": "5",
+          "D": "all equal"
+        },
+        "answer": "B",
+        "explanation": "8 is greater than 3 and 5.",
+        "teacher_tip": "Look for the biggest number.",
+        "skills": [
+          "identify_attributes"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G1-T1-M-001-FU3",
+        "grade": 1,
+        "topic": "Comparison and Classification",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is the smallest number? 10, 7, 9",
+        "options": {
+          "A": "10",
+          "B": "7",
+          "C": "9",
+          "D": "all equal"
+        },
+        "answer": "B",
+        "explanation": "7 is less than 9 and 10.",
+        "teacher_tip": "Compare two at a time to decide.",
+        "skills": [
+          "identify_attributes"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "You’re learning how to sort numbers! Review and try again—your brain is growing."
+    }
+  },
+  {
+    "question_id": "G1-T1-H-001",
+    "grade": 1,
+    "topic": "Comparison and Classification",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "compare_order",
+    "stem": "Which statement is true?",
+    "options": {
+      "A": "14 < 9",
+      "B": "14 = 9",
+      "C": "14 > 9",
+      "D": "9 > 14"
+    },
+    "answer": "C",
+    "explanation": "14 is greater than 9.",
+    "teacher_tip": "Use > for greater and < for less. Read it left to right.",
+    "skills": [
+      "compare_objects",
+      "identify_attributes"
+    ],
+    "bloom": [
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G1-T1-H-001-FU1",
+        "grade": 1,
+        "topic": "Comparison and Classification",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which comparison is true?",
+        "options": {
+          "A": "12 > 15",
+          "B": "12 = 15",
+          "C": "12 < 15",
+          "D": "15 < 12"
+        },
+        "answer": "C",
+        "explanation": "12 is less than 15.",
+        "teacher_tip": "Think on a number line: 12 is left of 15.",
+        "skills": [
+          "compare_objects"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G1-T1-H-001-FU2",
+        "grade": 1,
+        "topic": "Comparison and Classification",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Fill in the blank: 17 __ 11",
+        "options": {
+          "A": "<",
+          "B": ">",
+          "C": "=",
+          "D": "≤"
+        },
+        "answer": "B",
+        "explanation": "17 is greater than 11, so use >.",
+        "teacher_tip": "Pick the symbol that matches the comparison.",
+        "skills": [
+          "identify_attributes"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G1-T1-H-001-FU3",
+        "grade": 1,
+        "topic": "Comparison and Classification",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which makes this true? 10 __ 10",
+        "options": {
+          "A": "<",
+          "B": ">",
+          "C": "=",
+          "D": "≥"
+        },
+        "answer": "C",
+        "explanation": "10 equals 10.",
+        "teacher_tip": "Equal means the same amount.",
+        "skills": [
+          "identify_attributes"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Symbols can be tricky at first. Review and try again—you’re getting stronger!"
+    }
+  },
+  {
+    "question_id": "G1-T2-E-001",
+    "grade": 1,
+    "topic": "Numbers up to 5",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "compare_order",
+    "stem": "Count on by 1: what comes after 3?",
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "5"
+    },
+    "answer": "C",
+    "explanation": "Counting forward: 1, 2, 3, 4.",
+    "teacher_tip": "Try counting on with your fingers.",
+    "skills": [
+      "counting",
+      "number_recognition"
+    ],
+    "bloom": [
+      "remember",
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G1-T2-E-001-FU1",
+        "grade": 1,
+        "topic": "Numbers up to 5",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Count back by 1: what comes before 4?",
+        "options": {
+          "A": "2",
+          "B": "3",
+          "C": "4",
+          "D": "5"
+        },
+        "answer": "B",
+        "explanation": "Counting back: 4, 3.",
+        "teacher_tip": "Think of the number just before 4.",
+        "skills": [
+          "ordering_numbers"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G1-T2-E-001-FU2",
+        "grade": 1,
+        "topic": "Numbers up to 5",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "2 + 1 = ?",
+        "options": {
+          "A": "1",
+          "B": "2",
+          "C": "3",
+          "D": "4"
+        },
+        "answer": "C",
+        "explanation": "2 and 1 more is 3.",
+        "teacher_tip": "Add one by counting the next number.",
+        "skills": [
+          "counting",
+          "basic_addition"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G1-T2-E-001-FU3",
+        "grade": 1,
+        "topic": "Numbers up to 5",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is greater? 4 or 2",
+        "options": {
+          "A": "4",
+          "B": "2",
+          "C": "both equal",
+          "D": "cannot tell"
+        },
+        "answer": "A",
+        "explanation": "4 is more than 2.",
+        "teacher_tip": "Bigger number means greater.",
+        "skills": [
+          "ordering_numbers"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice try! Review counting to 5 and give it another go."
+    }
+  },
+  {
+    "question_id": "G1-T2-M-001",
+    "grade": 1,
+    "topic": "Numbers up to 5",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "Which makes 5?",
+    "options": {
+      "A": "2 + 3",
+      "B": "4 + 2",
+      "C": "1 + 1",
+      "D": "5 + 1"
+    },
+    "answer": "A",
+    "explanation": "2 + 3 = 5.",
+    "teacher_tip": "Try pairs that join to 5.",
+    "skills": [
+      "fact_fluency",
+      "number_recognition"
+    ],
+    "bloom": [
+      "apply",
+      "analyze"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G1-T2-M-001-FU1",
+        "grade": 1,
+        "topic": "Numbers up to 5",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "3 + 1 = ?",
+        "options": {
+          "A": "3",
+          "B": "4",
+          "C": "5",
+          "D": "2"
+        },
+        "answer": "B",
+        "explanation": "Adding 1 to 3 gives 4.",
+        "teacher_tip": "Count on one more.",
+        "skills": [
+          "basic_addition"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G1-T2-M-001-FU2",
+        "grade": 1,
+        "topic": "Numbers up to 5",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is the largest? 1, 5, 4",
+        "options": {
+          "A": "1",
+          "B": "5",
+          "C": "4",
+          "D": "all equal"
+        },
+        "answer": "B",
+        "explanation": "5 is the greatest.",
+        "teacher_tip": "Look for the biggest number.",
+        "skills": [
+          "ordering_numbers"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G1-T2-M-001-FU3",
+        "grade": 1,
+        "topic": "Numbers up to 5",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "2 + 2 = ?",
+        "options": {
+          "A": "3",
+          "B": "4",
+          "C": "5",
+          "D": "6"
+        },
+        "answer": "B",
+        "explanation": "2 + 2 equals 4.",
+        "teacher_tip": "Think of doubles like 2 + 2.",
+        "skills": [
+          "basic_addition",
+          "fact_fluency"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Keep practicing number pairs that make 5—you’re close!"
+    }
+  },
+  {
+    "question_id": "G1-T2-H-001",
+    "grade": 1,
+    "topic": "Numbers up to 5",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "2 + __ = 5",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "answer": "C",
+    "explanation": "5 − 2 = 3, so 2 + 3 = 5.",
+    "teacher_tip": "Use the missing-part idea: total − known part.",
+    "skills": [
+      "number_recognition",
+      "basic_addition"
+    ],
+    "bloom": [
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G1-T2-H-001-FU1",
+        "grade": 1,
+        "topic": "Numbers up to 5",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "__ + 1 = 5",
+        "options": {
+          "A": "3",
+          "B": "4",
+          "C": "5",
+          "D": "2"
+        },
+        "answer": "B",
+        "explanation": "4 + 1 = 5.",
+        "teacher_tip": "Think: what plus 1 makes 5?",
+        "skills": [
+          "basic_addition"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G1-T2-H-001-FU2",
+        "grade": 1,
+        "topic": "Numbers up to 5",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "3 − __ = 2",
+        "options": {
+          "A": "1",
+          "B": "2",
+          "C": "3",
+          "D": "4"
+        },
+        "answer": "A",
+        "explanation": "3 − 1 = 2.",
+        "teacher_tip": "Use subtraction to find the missing part.",
+        "skills": [
+          "basic_subtraction"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G1-T2-H-001-FU3",
+        "grade": 1,
+        "topic": "Numbers up to 5",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is NOT less than 5?",
+        "options": {
+          "A": "3",
+          "B": "4",
+          "C": "5",
+          "D": "2"
+        },
+        "answer": "C",
+        "explanation": "5 is equal to 5, not less than 5.",
+        "teacher_tip": "Remember: not less than 5 means 5 or more.",
+        "skills": [
+          "ordering_numbers"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Missing numbers are a fun puzzle. Review and try again—you can do it!"
+    }
+  },
+  {
+    "question_id": "G1-T3-E-001",
+    "grade": 1,
+    "topic": "Numbers up to 10",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "compare_order",
+    "stem": "Counting to 10: what number comes before 7?",
+    "options": {
+      "A": "6",
+      "B": "7",
+      "C": "8",
+      "D": "5"
+    },
+    "answer": "A",
+    "explanation": "Counting back: 7, 6.",
+    "teacher_tip": "Try saying the numbers backward slowly.",
+    "skills": [
+      "counting",
+      "ordering_numbers"
+    ],
+    "bloom": [
+      "remember",
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G1-T3-E-001-FU1",
+        "grade": 1,
+        "topic": "Numbers up to 10",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Counting to 10: what number comes after 9?",
+        "options": {
+          "A": "7",
+          "B": "8",
+          "C": "10",
+          "D": "11"
+        },
+        "answer": "C",
+        "explanation": "9 then 10.",
+        "teacher_tip": "Count on to the next number.",
+        "skills": [
+          "counting"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G1-T3-E-001-FU2",
+        "grade": 1,
+        "topic": "Numbers up to 10",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "5 + 2 = ?",
+        "options": {
+          "A": "6",
+          "B": "7",
+          "C": "8",
+          "D": "9"
+        },
+        "answer": "B",
+        "explanation": "Add 2 to 5 to get 7.",
+        "teacher_tip": "Count two more from 5.",
+        "skills": [
+          "basic_addition",
+          "fact_fluency"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G1-T3-E-001-FU3",
+        "grade": 1,
+        "topic": "Numbers up to 10",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is greater? 9 or 6",
+        "options": {
+          "A": "9",
+          "B": "6",
+          "C": "both equal",
+          "D": "cannot tell"
+        },
+        "answer": "A",
+        "explanation": "9 is greater than 6.",
+        "teacher_tip": "Think of where they sit on the number line.",
+        "skills": [
+          "ordering_numbers"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Counting before and after helps a lot. Review and try again!"
+    }
+  },
+  {
+    "question_id": "G1-T3-M-001",
+    "grade": 1,
+    "topic": "Numbers up to 10",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "compare_order",
+    "stem": "Which number is the greatest? 4, 9, 7, 8",
+    "options": {
+      "A": "4",
+      "B": "9",
+      "C": "7",
+      "D": "8"
+    },
+    "answer": "B",
+    "explanation": "9 is the largest among the choices.",
+    "teacher_tip": "Scan the numbers to find the biggest one.",
+    "skills": [
+      "ordering_numbers",
+      "number_recognition"
+    ],
+    "bloom": [
+      "apply",
+      "analyze"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G1-T3-M-001-FU1",
+        "grade": 1,
+        "topic": "Numbers up to 10",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is the smallest? 3, 6, 8, 5",
+        "options": {
+          "A": "3",
+          "B": "6",
+          "C": "8",
+          "D": "5"
+        },
+        "answer": "A",
+        "explanation": "3 is the smallest number.",
+        "teacher_tip": "Look for the least number.",
+        "skills": [
+          "ordering_numbers"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G1-T3-M-001-FU2",
+        "grade": 1,
+        "topic": "Numbers up to 10",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "6 + 3 = ?",
+        "options": {
+          "A": "8",
+          "B": "9",
+          "C": "10",
+          "D": "7"
+        },
+        "answer": "B",
+        "explanation": "6 plus 3 equals 9.",
+        "teacher_tip": "Try counting on from 6 three times.",
+        "skills": [
+          "basic_addition",
+          "fact_fluency"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G1-T3-M-001-FU3",
+        "grade": 1,
+        "topic": "Numbers up to 10",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "You have 7 candies and get 2 more. How many now?",
+        "options": {
+          "A": "8",
+          "B": "9",
+          "C": "10",
+          "D": "7"
+        },
+        "answer": "B",
+        "explanation": "7 + 2 = 9.",
+        "teacher_tip": "Use a story to imagine adding.",
+        "skills": [
+          "basic_addition"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Great effort! Practice comparing and adding to 10 and try again."
+    }
+  },
+  {
+    "question_id": "G1-T3-H-001",
+    "grade": 1,
+    "topic": "Numbers up to 10",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "Choose the pair that adds to 10.",
+    "options": {
+      "A": "9 + 1",
+      "B": "8 + 1",
+      "C": "6 + 2",
+      "D": "7 + 1"
+    },
+    "answer": "A",
+    "explanation": "9 + 1 equals 10.",
+    "teacher_tip": "Learn the pairs that make 10—they are super helpful!",
+    "skills": [
+      "fact_fluency",
+      "number_recognition"
+    ],
+    "bloom": [
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G1-T3-H-001-FU1",
+        "grade": 1,
+        "topic": "Numbers up to 10",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Pick the two numbers whose sum is 10.",
+        "options": {
+          "A": "5 + 5",
+          "B": "6 + 5",
+          "C": "3 + 4",
+          "D": "2 + 7"
+        },
+        "answer": "A",
+        "explanation": "5 + 5 = 10.",
+        "teacher_tip": "Doubles help! 5 + 5 is a double.",
+        "skills": [
+          "fact_fluency"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G1-T3-H-001-FU2",
+        "grade": 1,
+        "topic": "Numbers up to 10",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Select the addition sentence that equals 10.",
+        "options": {
+          "A": "7 + 3",
+          "B": "7 + 2",
+          "C": "8 + 3",
+          "D": "4 + 3"
+        },
+        "answer": "A",
+        "explanation": "7 + 3 = 10.",
+        "teacher_tip": "Think of complements to 10.",
+        "skills": [
+          "fact_fluency"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G1-T3-H-001-FU3",
+        "grade": 1,
+        "topic": "Numbers up to 10",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Which numbers together total 10?",
+        "options": {
+          "A": "6 + 3",
+          "B": "8 + 2",
+          "C": "9 + 2",
+          "D": "5 + 2"
+        },
+        "answer": "B",
+        "explanation": "8 + 2 = 10.",
+        "teacher_tip": "Try to remember the make‑10 pairs.",
+        "skills": [
+          "fact_fluency"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "You’re almost there! Review make‑10 pairs and try one more time."
+    }
+  },
+  {
+    "question_id": "G1-T4-E-001",
+    "grade": 1,
+    "topic": "Numbers up to 20",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "compare_order",
+    "stem": "What number comes after 15?",
+    "options": {
+      "A": "14",
+      "B": "15",
+      "C": "16",
+      "D": "17"
+    },
+    "answer": "C",
+    "explanation": "15, then 16.",
+    "teacher_tip": "Count on one more.",
+    "skills": [
+      "counting",
+      "ordering_numbers"
+    ],
+    "bloom": [
+      "remember",
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G1-T4-E-001-FU1",
+        "grade": 1,
+        "topic": "Numbers up to 20",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "What number comes before 12?",
+        "options": {
+          "A": "10",
+          "B": "11",
+          "C": "12",
+          "D": "13"
+        },
+        "answer": "B",
+        "explanation": "11 is just before 12.",
+        "teacher_tip": "Try counting backward slowly.",
+        "skills": [
+          "ordering_numbers"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G1-T4-E-001-FU2",
+        "grade": 1,
+        "topic": "Numbers up to 20",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "10 + 5 = ?",
+        "options": {
+          "A": "14",
+          "B": "15",
+          "C": "16",
+          "D": "12"
+        },
+        "answer": "B",
+        "explanation": "10 plus 5 is 15.",
+        "teacher_tip": "Use 10 as a friendly number.",
+        "skills": [
+          "basic_addition",
+          "fact_fluency"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G1-T4-E-001-FU3",
+        "grade": 1,
+        "topic": "Numbers up to 20",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "You had 13 marbles and got 2 more. How many now?",
+        "options": {
+          "A": "14",
+          "B": "15",
+          "C": "16",
+          "D": "13"
+        },
+        "answer": "B",
+        "explanation": "13 + 2 = 15.",
+        "teacher_tip": "Picture adding two more to your group.",
+        "skills": [
+          "basic_addition"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Counting in the teens gets easier with practice—try again!"
+    }
+  },
+  {
+    "question_id": "G1-T4-M-001",
+    "grade": 1,
+    "topic": "Numbers up to 20",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "compare_order",
+    "stem": "Which is smaller? 18 or 14",
+    "options": {
+      "A": "18",
+      "B": "14",
+      "C": "both equal",
+      "D": "cannot tell"
+    },
+    "answer": "B",
+    "explanation": "14 is less than 18.",
+    "teacher_tip": "Use the number line in your head.",
+    "skills": [
+      "ordering_numbers"
+    ],
+    "bloom": [
+      "apply",
+      "analyze"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G1-T4-M-001-FU1",
+        "grade": 1,
+        "topic": "Numbers up to 20",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is greater? 16 or 19",
+        "options": {
+          "A": "16",
+          "B": "19",
+          "C": "both equal",
+          "D": "cannot tell"
+        },
+        "answer": "B",
+        "explanation": "19 is more than 16.",
+        "teacher_tip": "Compare the tens first, then ones.",
+        "skills": [
+          "ordering_numbers"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G1-T4-M-001-FU2",
+        "grade": 1,
+        "topic": "Numbers up to 20",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "9 + 7 = ?",
+        "options": {
+          "A": "15",
+          "B": "16",
+          "C": "17",
+          "D": "18"
+        },
+        "answer": "B",
+        "explanation": "9 + 7 = 16.",
+        "teacher_tip": "Think 9 + 1 = 10, then 10 + 6 = 16.",
+        "skills": [
+          "basic_addition",
+          "mental_math"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G1-T4-M-001-FU3",
+        "grade": 1,
+        "topic": "Numbers up to 20",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "You have 12 pencils and buy 5 more. How many in total?",
+        "options": {
+          "A": "16",
+          "B": "17",
+          "C": "18",
+          "D": "19"
+        },
+        "answer": "B",
+        "explanation": "12 + 5 = 17.",
+        "teacher_tip": "Add 5 by counting on: 13, 14, 15, 16, 17.",
+        "skills": [
+          "basic_addition"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Good try! Keep comparing teen numbers and practice adding."
+    }
+  },
+  {
+    "question_id": "G1-T4-H-001",
+    "grade": 1,
+    "topic": "Numbers up to 20",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "estimation",
+    "stem": "Which is closest to 20?",
+    "options": {
+      "A": "19",
+      "B": "12",
+      "C": "5",
+      "D": "8"
+    },
+    "answer": "A",
+    "explanation": "19 is just one away from 20.",
+    "teacher_tip": "Think about which number is nearest to 20.",
+    "skills": [
+      "number_recognition",
+      "ordering_numbers"
+    ],
+    "bloom": [
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G1-T4-H-001-FU1",
+        "grade": 1,
+        "topic": "Numbers up to 20",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is closer to 20? 18 or 16",
+        "options": {
+          "A": "18",
+          "B": "16",
+          "C": "both equal",
+          "D": "cannot tell"
+        },
+        "answer": "A",
+        "explanation": "18 is 2 away; 16 is 4 away.",
+        "teacher_tip": "Check the distance to 20.",
+        "skills": [
+          "ordering_numbers"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G1-T4-H-001-FU2",
+        "grade": 1,
+        "topic": "Numbers up to 20",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "estimation",
+        "stem": "Which is about 20?",
+        "options": {
+          "A": "21",
+          "B": "15",
+          "C": "9",
+          "D": "3"
+        },
+        "answer": "A",
+        "explanation": "21 is just above 20.",
+        "teacher_tip": "Look for a number near 20.",
+        "skills": [
+          "number_recognition"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G1-T4-H-001-FU3",
+        "grade": 1,
+        "topic": "Numbers up to 20",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is farther from 20? 11 or 17",
+        "options": {
+          "A": "11",
+          "B": "17",
+          "C": "both equal",
+          "D": "cannot tell"
+        },
+        "answer": "A",
+        "explanation": "11 is 9 away; 17 is 3 away.",
+        "teacher_tip": "Compare distances from 20.",
+        "skills": [
+          "ordering_numbers"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Estimation is a skill that grows with practice—keep going!"
+    }
+  },
+  {
+    "question_id": "G1-T5-E-001",
+    "grade": 1,
+    "topic": "Numbers up to 30",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "compare_order",
+    "stem": "Count by tens: 10, 20, __",
+    "options": {
+      "A": "25",
+      "B": "30",
+      "C": "21",
+      "D": "19"
+    },
+    "answer": "B",
+    "explanation": "10, 20, 30 when counting by tens.",
+    "teacher_tip": "Counting by tens is quick adding of 10 each time.",
+    "skills": [
+      "counting",
+      "number_recognition"
+    ],
+    "bloom": [
+      "remember",
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G1-T5-E-001-FU1",
+        "grade": 1,
+        "topic": "Numbers up to 30",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which comes next? 11, 12, __",
+        "options": {
+          "A": "13",
+          "B": "14",
+          "C": "10",
+          "D": "15"
+        },
+        "answer": "A",
+        "explanation": "After 12 comes 13.",
+        "teacher_tip": "Count on one step at a time.",
+        "skills": [
+          "counting"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G1-T5-E-001-FU2",
+        "grade": 1,
+        "topic": "Numbers up to 30",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "20 + 5 = ?",
+        "options": {
+          "A": "24",
+          "B": "25",
+          "C": "26",
+          "D": "30"
+        },
+        "answer": "B",
+        "explanation": "Add 5 to 20 to get 25.",
+        "teacher_tip": "Use 20 as a base, then add 5.",
+        "skills": [
+          "basic_addition"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G1-T5-E-001-FU3",
+        "grade": 1,
+        "topic": "Numbers up to 30",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "You read page 23 and then page 24. What page comes next?",
+        "options": {
+          "A": "25",
+          "B": "26",
+          "C": "22",
+          "D": "30"
+        },
+        "answer": "A",
+        "explanation": "After 24 comes 25.",
+        "teacher_tip": "Think of page numbers in order.",
+        "skills": [
+          "ordering_numbers"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice counting! Review and try again—you’ve got this."
+    }
+  },
+  {
+    "question_id": "G1-T5-M-001",
+    "grade": 1,
+    "topic": "Numbers up to 30",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "compare_order",
+    "stem": "Which number is between 24 and 26?",
+    "options": {
+      "A": "22",
+      "B": "23",
+      "C": "25",
+      "D": "27"
+    },
+    "answer": "C",
+    "explanation": "25 is between 24 and 26.",
+    "teacher_tip": "Imagine the numbers in a line: 24, 25, 26.",
+    "skills": [
+      "ordering_numbers",
+      "number_recognition"
+    ],
+    "bloom": [
+      "apply",
+      "analyze"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G1-T5-M-001-FU1",
+        "grade": 1,
+        "topic": "Numbers up to 30",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which number is between 18 and 20?",
+        "options": {
+          "A": "17",
+          "B": "18",
+          "C": "19",
+          "D": "20"
+        },
+        "answer": "C",
+        "explanation": "19 sits between 18 and 20.",
+        "teacher_tip": "Look for the number right in the middle.",
+        "skills": [
+          "ordering_numbers"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G1-T5-M-001-FU2",
+        "grade": 1,
+        "topic": "Numbers up to 30",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "You have 26 stickers and get 3 more. How many now?",
+        "options": {
+          "A": "28",
+          "B": "29",
+          "C": "30",
+          "D": "27"
+        },
+        "answer": "B",
+        "explanation": "26 + 3 = 29.",
+        "teacher_tip": "Count up: 27, 28, 29.",
+        "skills": [
+          "basic_addition"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G1-T5-M-001-FU3",
+        "grade": 1,
+        "topic": "Numbers up to 30",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "30 − 4 = ?",
+        "options": {
+          "A": "25",
+          "B": "26",
+          "C": "27",
+          "D": "28"
+        },
+        "answer": "B",
+        "explanation": "Take 4 away from 30 to get 26.",
+        "teacher_tip": "Count back four steps from 30.",
+        "skills": [
+          "basic_subtraction"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Finding numbers between others is a great skill—keep practicing!"
+    }
+  },
+  {
+    "question_id": "G1-T5-H-001",
+    "grade": 1,
+    "topic": "Numbers up to 30",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "estimation",
+    "stem": "Which is about 30?",
+    "options": {
+      "A": "29",
+      "B": "21",
+      "C": "15",
+      "D": "9"
+    },
+    "answer": "A",
+    "explanation": "29 is closest to 30.",
+    "teacher_tip": "Look for the number nearest to 30.",
+    "skills": [
+      "number_recognition",
+      "ordering_numbers"
+    ],
+    "bloom": [
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G1-T5-H-001-FU1",
+        "grade": 1,
+        "topic": "Numbers up to 30",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "estimation",
+        "stem": "Which is closest to 30? 28 or 25",
+        "options": {
+          "A": "28",
+          "B": "25",
+          "C": "both equal",
+          "D": "cannot tell"
+        },
+        "answer": "A",
+        "explanation": "28 is 2 away; 25 is 5 away.",
+        "teacher_tip": "Compare how far each is from 30.",
+        "skills": [
+          "ordering_numbers"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G1-T5-H-001-FU2",
+        "grade": 1,
+        "topic": "Numbers up to 30",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is farther from 30? 18 or 27",
+        "options": {
+          "A": "18",
+          "B": "27",
+          "C": "both equal",
+          "D": "cannot tell"
+        },
+        "answer": "A",
+        "explanation": "18 is 12 away; 27 is only 3 away.",
+        "teacher_tip": "Find the distance from 30.",
+        "skills": [
+          "ordering_numbers"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G1-T5-H-001-FU3",
+        "grade": 1,
+        "topic": "Numbers up to 30",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "A box can hold about 30 crayons. Which number is closest?",
+        "options": {
+          "A": "31",
+          "B": "20",
+          "C": "12",
+          "D": "7"
+        },
+        "answer": "A",
+        "explanation": "31 is closest to 30.",
+        "teacher_tip": "Estimate the amount near 30.",
+        "skills": [
+          "mental_math"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Great estimating! Review and come back strong."
+    }
+  },
+  {
+    "question_id": "G1-T6-E-001",
+    "grade": 1,
+    "topic": "Addition",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "3 + 2 = ?",
+    "options": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "7"
+    },
+    "answer": "B",
+    "explanation": "3 plus 2 equals 5.",
+    "teacher_tip": "Use your fingers to count on two more.",
+    "skills": [
+      "basic_addition",
+      "fact_fluency"
+    ],
+    "bloom": [
+      "remember",
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G1-T6-E-001-FU1",
+        "grade": 1,
+        "topic": "Addition",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "2 + 4 = ?",
+        "options": {
+          "A": "9",
+          "B": "6",
+          "C": "8",
+          "D": "7"
+        },
+        "answer": "B",
+        "explanation": "2 + 4 = 6.",
+        "teacher_tip": "Add two and four to make six using your fingers.",
+        "skills": [
+          "basic_addition"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G1-T6-E-001-FU2",
+        "grade": 1,
+        "topic": "Addition",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "You have 2 apples and get 2 more. How many apples now?",
+        "options": {
+          "A": "3",
+          "B": "4",
+          "C": "5",
+          "D": "2"
+        },
+        "answer": "B",
+        "explanation": "2 + 2 = 4.",
+        "teacher_tip": "Picture the apples joining together.",
+        "skills": [
+          "basic_addition"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G1-T6-E-001-FU3",
+        "grade": 1,
+        "topic": "Addition",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "4 + 3 = ?",
+        "options": {
+          "A": "8",
+          "B": "6",
+          "C": "5",
+          "D": "7"
+        },
+        "answer": "D",
+        "explanation": "4 plus 3 equals 7.",
+        "teacher_tip": "Use counting on 3 from 4 to get 7.",
+        "skills": [
+          "basic_addition",
+          "fact_fluency"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Addition facts become easy with practice—keep going!"
+    }
+  },
+  {
+    "question_id": "G1-T6-M-001",
+    "grade": 1,
+    "topic": "Addition",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "real_life",
+    "stem": "Sara has 4 balls and gets 3 more. How many balls in total?",
+    "options": {
+      "A": "6",
+      "B": "7",
+      "C": "8",
+      "D": "9"
+    },
+    "answer": "B",
+    "explanation": "4 + 3 = 7.",
+    "teacher_tip": "Draw dots to help if needed.",
+    "skills": [
+      "basic_addition",
+      "fact_fluency"
+    ],
+    "bloom": [
+      "apply",
+      "analyze"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G1-T6-M-001-FU1",
+        "grade": 1,
+        "topic": "Addition",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "A basket has 5 oranges. Add 2 more. How many now?",
+        "options": {
+          "A": "6",
+          "B": "7",
+          "C": "8",
+          "D": "9"
+        },
+        "answer": "B",
+        "explanation": "5 + 2 = 7.",
+        "teacher_tip": "Count on two from 5.",
+        "skills": [
+          "basic_addition"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G1-T6-M-001-FU2",
+        "grade": 1,
+        "topic": "Addition",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "6 + 4 = ?",
+        "options": {
+          "A": "9",
+          "B": "10",
+          "C": "11",
+          "D": "8"
+        },
+        "answer": "B",
+        "explanation": "6 + 4 = 10.",
+        "teacher_tip": "Think 6 + (4 to make 10).",
+        "skills": [
+          "basic_addition",
+          "mental_math"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G1-T6-M-001-FU3",
+        "grade": 1,
+        "topic": "Addition",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which sum is larger? 3 + 5 or 4 + 4",
+        "options": {
+          "A": "3 + 5",
+          "B": "4 + 4",
+          "C": "both equal",
+          "D": "cannot tell"
+        },
+        "answer": "C",
+        "explanation": "3 + 5 = 8 and 4 + 4 = 8.",
+        "teacher_tip": "Compare by calculating each.",
+        "skills": [
+          "fact_fluency"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Story problems show how addition helps us—keep practicing!"
+    }
+  },
+  {
+    "question_id": "G1-T6-H-001",
+    "grade": 1,
+    "topic": "Addition",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "compare_order",
+    "stem": "Which expression equals 9?",
+    "options": {
+      "A": "2 + 6",
+      "B": "4 + 5",
+      "C": "7 + 1",
+      "D": "3 + 5"
+    },
+    "answer": "B",
+    "explanation": "4 + 5 = 9; the others are 8 or less.",
+    "teacher_tip": "Compute each choice quickly before deciding.",
+    "skills": [
+      "fact_fluency",
+      "mental_math"
+    ],
+    "bloom": [
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G1-T6-H-001-FU1",
+        "grade": 1,
+        "topic": "Addition",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which equals 8?",
+        "options": {
+          "A": "3 + 4",
+          "B": "5 + 3",
+          "C": "6 + 1",
+          "D": "2 + 6"
+        },
+        "answer": "B",
+        "explanation": "5 + 3 = 8.",
+        "teacher_tip": "Look for pairs that total 8.",
+        "skills": [
+          "fact_fluency"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G1-T6-H-001-FU2",
+        "grade": 1,
+        "topic": "Addition",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which equals 7?",
+        "options": {
+          "A": "4 + 3",
+          "B": "2 + 2",
+          "C": "5 + 1",
+          "D": "6 + 2"
+        },
+        "answer": "A",
+        "explanation": "4 + 3 = 7.",
+        "teacher_tip": "Try quick mental math for each.",
+        "skills": [
+          "fact_fluency"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G1-T6-H-001-FU3",
+        "grade": 1,
+        "topic": "Addition",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which equals 10?",
+        "options": {
+          "A": "6 + 3",
+          "B": "8 + 1",
+          "C": "7 + 2",
+          "D": "6 + 4"
+        },
+        "answer": "D",
+        "explanation": "6 + 4 = 10.",
+        "teacher_tip": "Remember 10‑pairs like 6 and 4.",
+        "skills": [
+          "fact_fluency"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Excellent work pushing your brain! Review and come back ready."
+    }
+  },
+  {
+    "question_id": "G1-T7-E-001",
+    "grade": 1,
+    "topic": "Subtraction",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "5 − 2 = ?",
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "5"
+    },
+    "answer": "B",
+    "explanation": "Take 2 away from 5 to get 3.",
+    "teacher_tip": "Count back two: 5, 4, 3.",
+    "skills": [
+      "basic_subtraction",
+      "using_number_line"
+    ],
+    "bloom": [
+      "remember",
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G1-T7-E-001-FU1",
+        "grade": 1,
+        "topic": "Subtraction",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "You have 4 cookies and eat 1. How many left?",
+        "options": {
+          "A": "2",
+          "B": "3",
+          "C": "4",
+          "D": "5"
+        },
+        "answer": "B",
+        "explanation": "4 − 1 = 3.",
+        "teacher_tip": "Picture removing one cookie.",
+        "skills": [
+          "basic_subtraction"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G1-T7-E-001-FU2",
+        "grade": 1,
+        "topic": "Subtraction",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "6 − 2 = ?",
+        "options": {
+          "A": "3",
+          "B": "4",
+          "C": "5",
+          "D": "6"
+        },
+        "answer": "B",
+        "explanation": "6 − 2 = 4.",
+        "teacher_tip": "Count back two from 6.",
+        "skills": [
+          "basic_subtraction"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G1-T7-E-001-FU3",
+        "grade": 1,
+        "topic": "Subtraction",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is smaller? 5 − 1 or 5 − 2",
+        "options": {
+          "A": "5 − 1",
+          "B": "5 − 2",
+          "C": "both equal",
+          "D": "cannot tell"
+        },
+        "answer": "B",
+        "explanation": "5 − 2 = 3 is smaller than 5 − 1 = 4.",
+        "teacher_tip": "Subtract to compare the results.",
+        "skills": [
+          "using_number_line"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Subtraction gets easier each time you practice—keep it up!"
+    }
+  },
+  {
+    "question_id": "G1-T7-M-001",
+    "grade": 1,
+    "topic": "Subtraction",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "real_life",
+    "stem": "Ali has 9 stickers and gives 4 away. How many left?",
+    "options": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "7"
+    },
+    "answer": "B",
+    "explanation": "9 − 4 = 5.",
+    "teacher_tip": "Count back four from 9.",
+    "skills": [
+      "basic_subtraction",
+      "using_number_line"
+    ],
+    "bloom": [
+      "apply",
+      "analyze"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G1-T7-M-001-FU1",
+        "grade": 1,
+        "topic": "Subtraction",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "There are 12 balloons, 3 pop. How many left?",
+        "options": {
+          "A": "8",
+          "B": "9",
+          "C": "10",
+          "D": "11"
+        },
+        "answer": "B",
+        "explanation": "12 − 3 = 9.",
+        "teacher_tip": "Picture removing three balloons.",
+        "skills": [
+          "basic_subtraction"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G1-T7-M-001-FU2",
+        "grade": 1,
+        "topic": "Subtraction",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "14 − 6 = ?",
+        "options": {
+          "A": "7",
+          "B": "8",
+          "C": "9",
+          "D": "10"
+        },
+        "answer": "B",
+        "explanation": "14 − 6 = 8.",
+        "teacher_tip": "Break 6 into 4 + 2: 14 − 4 = 10, then −2 = 8.",
+        "skills": [
+          "using_number_line",
+          "mental_math"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G1-T7-M-001-FU3",
+        "grade": 1,
+        "topic": "Subtraction",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is larger? 12 − 2 or 12 − 3",
+        "options": {
+          "A": "12 − 2",
+          "B": "12 − 3",
+          "C": "both equal",
+          "D": "cannot tell"
+        },
+        "answer": "A",
+        "explanation": "12 − 2=10 is larger than 12 − 3=9.",
+        "teacher_tip": "Subtract and compare the results.",
+        "skills": [
+          "using_number_line"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Great work using stories to subtract—keep practicing!"
+    }
+  },
+  {
+    "question_id": "G1-T7-H-001",
+    "grade": 1,
+    "topic": "Subtraction",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "compare_order",
+    "stem": "Which statement is correct?",
+    "options": {
+      "A": "10 − 1 = 8",
+      "B": "10 − 2 = 9",
+      "C": "10 − 3 = 7",
+      "D": "10 − 5 = 6"
+    },
+    "answer": "C",
+    "explanation": "10 − 3 = 7 is correct.",
+    "teacher_tip": "Try each subtraction quickly to check.",
+    "skills": [
+      "basic_subtraction",
+      "using_number_line"
+    ],
+    "bloom": [
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G1-T7-H-001-FU1",
+        "grade": 1,
+        "topic": "Subtraction",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which subtraction fact is true?",
+        "options": {
+          "A": "9 − 2 = 8",
+          "B": "9 − 4 = 5",
+          "C": "9 − 5 = 3",
+          "D": "9 − 6 = 4"
+        },
+        "answer": "B",
+        "explanation": "9 − 4 = 5 is correct.",
+        "teacher_tip": "Compute each to see which is true.",
+        "skills": [
+          "basic_subtraction"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G1-T7-H-001-FU2",
+        "grade": 1,
+        "topic": "Subtraction",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "15 − 7 = ?",
+        "options": {
+          "A": "7",
+          "B": "8",
+          "C": "9",
+          "D": "10"
+        },
+        "answer": "B",
+        "explanation": "15 − 7 = 8.",
+        "teacher_tip": "Think 15 − 5 = 10, then −2 = 8.",
+        "skills": [
+          "mental_math",
+          "using_number_line"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G1-T7-H-001-FU3",
+        "grade": 1,
+        "topic": "Subtraction",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "There are 18 birds. 9 fly away. How many left?",
+        "options": {
+          "A": "8",
+          "B": "9",
+          "C": "10",
+          "D": "11"
+        },
+        "answer": "B",
+        "explanation": "18 − 9 = 9.",
+        "teacher_tip": "Subtract by halves: 18 − 9 is half of 18.",
+        "skills": [
+          "basic_subtraction"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice reasoning! Keep reviewing subtraction facts."
+    }
+  },
+  {
+    "question_id": "G1-T8-E-001",
+    "grade": 1,
+    "topic": "Ways of Addition and Subtraction",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "strategy_selection",
+    "stem": "Which helps you add 9 + 1 quickly?",
+    "options": {
+      "A": "Make 10 by adding 1 to 9",
+      "B": "Count by fives",
+      "C": "Subtract 1 from 9",
+      "D": "Multiply 9 × 1"
+    },
+    "answer": "A",
+    "explanation": "9 + 1 makes 10. Making 10 is a fast strategy.",
+    "teacher_tip": "Look for ways to make 10 in your head.",
+    "skills": [
+      "strategy_selection",
+      "mental_math"
+    ],
+    "bloom": [
+      "remember",
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G1-T8-E-001-FU1",
+        "grade": 1,
+        "topic": "Ways of Addition and Subtraction",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "strategy_selection",
+        "stem": "To add 7 + 3 quickly, which is helpful?",
+        "options": {
+          "A": "Make 10 using 7 + 3",
+          "B": "Count all from 1",
+          "C": "Skip count by 2s",
+          "D": "Add 5 only"
+        },
+        "answer": "A",
+        "explanation": "7 + 3 makes 10, a quick mental strategy.",
+        "teacher_tip": "Use make-10 strategies to speed up addition.",
+        "skills": [
+          "strategy_selection"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G1-T8-E-001-FU2",
+        "grade": 1,
+        "topic": "Ways of Addition and Subtraction",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "strategy_selection",
+        "stem": "Which tool helps subtract 5 − 2?",
+        "options": {
+          "A": "Number line to count back",
+          "B": "Times table",
+          "C": "Ruler to measure",
+          "D": "Calculator only"
+        },
+        "answer": "A",
+        "explanation": "Counting back on a number line is a good strategy.",
+        "teacher_tip": "Use counting back to subtract small numbers.",
+        "skills": [
+          "strategy_selection",
+          "using_number_line"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G1-T8-E-001-FU3",
+        "grade": 1,
+        "topic": "Ways of Addition and Subtraction",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "strategy_selection",
+        "stem": "What helps add 7 + 3?",
+        "options": {
+          "A": "Make 10: 7 + 3 = 10",
+          "B": "Subtract 3",
+          "C": "Multiply by 2",
+          "D": "Guess"
+        },
+        "answer": "A",
+        "explanation": "7 + 3 makes 10, an easy mental fact.",
+        "teacher_tip": "Look for complements to 10.",
+        "skills": [
+          "strategy_selection",
+          "mental_math"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Strategies make math faster—review them and try again!"
+    }
+  },
+  {
+    "question_id": "G1-T8-M-001",
+    "grade": 1,
+    "topic": "Ways of Addition and Subtraction",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "strategy_selection",
+    "stem": "To add 8 + 2 in your head, which step is most helpful?",
+    "options": {
+      "A": "Make 10 by adding 2 to 8",
+      "B": "Subtract 2 from 8",
+      "C": "Count by fives",
+      "D": "Multiply 8 × 2"
+    },
+    "answer": "A",
+    "explanation": "Making 10 (8 + 2) is a fast mental strategy.",
+    "teacher_tip": "Use friendly numbers like 10.",
+    "skills": [
+      "strategy_selection",
+      "mental_math"
+    ],
+    "bloom": [
+      "apply",
+      "analyze"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G1-T8-M-001-FU1",
+        "grade": 1,
+        "topic": "Ways of Addition and Subtraction",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "strategy_selection",
+        "stem": "Which plan helps solve 9 + 5?",
+        "options": {
+          "A": "9 + 1 + 4 = 10 + 4",
+          "B": "9 − 5",
+          "C": "Count by 7s",
+          "D": "Multiply by 5"
+        },
+        "answer": "A",
+        "explanation": "Make 10 with 9 + 1, then add 4.",
+        "teacher_tip": "Break numbers to make a 10 first.",
+        "skills": [
+          "strategy_selection",
+          "mental_math"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G1-T8-M-001-FU2",
+        "grade": 1,
+        "topic": "Ways of Addition and Subtraction",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "strategy_selection",
+        "stem": "For 12 − 3, which tool is best?",
+        "options": {
+          "A": "Count back 3 on a number line",
+          "B": "Multiply 12 × 3",
+          "C": "Count by tens",
+          "D": "Add 3"
+        },
+        "answer": "A",
+        "explanation": "Counting back fits subtraction.",
+        "teacher_tip": "Use a number line to hop back.",
+        "skills": [
+          "strategy_selection",
+          "using_number_line"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G1-T8-M-001-FU3",
+        "grade": 1,
+        "topic": "Ways of Addition and Subtraction",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "You want to add 7 + 4 quickly. What helps?",
+        "options": {
+          "A": "Make 10: 7 + 3 + 1",
+          "B": "Subtract 4",
+          "C": "Count by 4s from 100",
+          "D": "Guess"
+        },
+        "answer": "A",
+        "explanation": "7 + 3 makes 10, then add 1 to get 11.",
+        "teacher_tip": "Use make‑10 to speed up.",
+        "skills": [
+          "strategy_selection",
+          "mental_math"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Smart strategies = faster math! Review and try again soon."
+    }
+  },
+  {
+    "question_id": "G1-T8-H-001",
+    "grade": 1,
+    "topic": "Ways of Addition and Subtraction",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "strategy_selection",
+    "stem": "Which shows using 'make ten' for 9 + 5?",
+    "options": {
+      "A": "9 + 1 + 4 = 10 + 4 = 14",
+      "B": "9 + 5 = 9 + 9 = 18",
+      "C": "9 + 5 = 10 + 6 = 17",
+      "D": "9 + 5 = 5 + 9 = 59"
+    },
+    "answer": "A",
+    "explanation": "Add 1 to 9 to make 10, then add 4.",
+    "teacher_tip": "Break a number to reach 10 first.",
+    "skills": [
+      "strategy_selection",
+      "mental_math"
+    ],
+    "bloom": [
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G1-T8-H-001-FU1",
+        "grade": 1,
+        "topic": "Ways of Addition and Subtraction",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "strategy_selection",
+        "stem": "Which shows make‑ten for 8 + 6?",
+        "options": {
+          "A": "8 + 2 + 4 = 10 + 4 = 14",
+          "B": "8 + 6 = 8 + 8",
+          "C": "8 + 6 = 6 + 8 = 68",
+          "D": "8 + 6 = 10 + 7 = 18"
+        },
+        "answer": "A",
+        "explanation": "Add 2 to 8 to make 10, then add 4.",
+        "teacher_tip": "Split to reach 10 first.",
+        "skills": [
+          "strategy_selection",
+          "mental_math"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G1-T8-H-001-FU2",
+        "grade": 1,
+        "topic": "Ways of Addition and Subtraction",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "strategy_selection",
+        "stem": "Best plan for 13 − 4?",
+        "options": {
+          "A": "Count back 4",
+          "B": "Add 4",
+          "C": "Multiply by 4",
+          "D": "Guess the answer"
+        },
+        "answer": "A",
+        "explanation": "Counting back matches subtraction.",
+        "teacher_tip": "Use a number line or fingers to count back.",
+        "skills": [
+          "strategy_selection",
+          "using_number_line"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G1-T8-H-001-FU3",
+        "grade": 1,
+        "topic": "Ways of Addition and Subtraction",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "strategy_selection",
+        "stem": "Which helps add 7 + 9 quickly?",
+        "options": {
+          "A": "Make 10: 7 + 3 + 6 = 10 + 6",
+          "B": "Count by 9s from 0",
+          "C": "Subtract 7",
+          "D": "Divide by 2"
+        },
+        "answer": "A",
+        "explanation": "Make 10 with 7 + 3, then add 6.",
+        "teacher_tip": "Find a path to 10, then add the rest.",
+        "skills": [
+          "strategy_selection",
+          "mental_math"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "You’re using powerful strategies—awesome effort! Review and try again."
+    }
+  }
+]

@@ -1,0 +1,1558 @@
+[
+  {
+    "question_id": "G6-ALG-E-B1",
+    "grade": 6,
+    "topic": "Algebra: Patterns and Functions",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "What is the next term in the pattern: 3, 6, 9, 12, ___ ?",
+    "options": {
+      "A": "14",
+      "B": "15",
+      "C": "16",
+      "D": "18"
+    },
+    "answer": "B",
+    "explanation": "The pattern adds 3 each time: 12 + 3 = 15.",
+    "teacher_tip": "Spot the constant step between terms.",
+    "skills": [
+      "identify_patterns"
+    ],
+    "bloom": [
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G6-ALG-E-F1",
+        "grade": 6,
+        "topic": "Algebra: Patterns and Functions",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Find the next term: 2, 4, 6, 8, ___",
+        "options": {
+          "A": "9",
+          "B": "10",
+          "C": "11",
+          "D": "12"
+        },
+        "answer": "B",
+        "explanation": "The pattern adds 2 each time: 8 + 2 = 10.",
+        "teacher_tip": "Look for how the numbers change from one to the next.",
+        "skills": [
+          "identify_patterns"
+        ],
+        "bloom": [
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G6-ALG-E-F2",
+        "grade": 6,
+        "topic": "Algebra: Patterns and Functions",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Find the next term: 5, 10, 15, ___",
+        "options": {
+          "A": "18",
+          "B": "19",
+          "C": "20",
+          "D": "21"
+        },
+        "answer": "C",
+        "explanation": "The pattern adds 5 each time: 15 + 5 = 20.",
+        "teacher_tip": "Check the difference between terms.",
+        "skills": [
+          "identify_patterns"
+        ],
+        "bloom": [
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G6-ALG-E-F3",
+        "grade": 6,
+        "topic": "Algebra: Patterns and Functions",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Find the missing term: 12, 9, 6, ___",
+        "options": {
+          "A": "3",
+          "B": "4",
+          "C": "5",
+          "D": "7"
+        },
+        "answer": "A",
+        "explanation": "The pattern subtracts 3 each time: 6 − 3 = 3.",
+        "teacher_tip": "Identify if the pattern is adding or subtracting.",
+        "skills": [
+          "identify_patterns"
+        ],
+        "bloom": [
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "You’ve got this! Review the pattern step if needed and try again."
+    }
+  },
+  {
+    "question_id": "G6-ALG-M-B1",
+    "grade": 6,
+    "topic": "Algebra: Patterns and Functions",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "real_life",
+    "stem": "A taxi fare is given by F(m) = 8 + 1.5m. What is F(4)?",
+    "options": {
+      "A": "12",
+      "B": "14",
+      "C": "14.5",
+      "D": "16"
+    },
+    "answer": "B",
+    "explanation": "F(4) = 8 + 1.5×4 = 8 + 6 = 14.",
+    "teacher_tip": "Compute multiply first, then add the base fare.",
+    "skills": [
+      "function_rules"
+    ],
+    "bloom": [
+      "apply"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G6-ALG-M-F1",
+        "grade": 6,
+        "topic": "Algebra: Patterns and Functions",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "A ride costs c = 5 + 2m riyals, where m is miles. What is c when m = 2?",
+        "options": {
+          "A": "7",
+          "B": "9",
+          "C": "10",
+          "D": "12"
+        },
+        "answer": "B",
+        "explanation": "Substitute m = 2: c = 5 + 2×2 = 5 + 4 = 9.",
+        "teacher_tip": "Substitute the input and evaluate step by step.",
+        "skills": [
+          "function_rules"
+        ],
+        "bloom": [
+          "apply"
+        ]
+      },
+      {
+        "question_id": "G6-ALG-M-F2",
+        "grade": 6,
+        "topic": "Algebra: Patterns and Functions",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "A function gives the price p = 3n + 1 for n tickets. What is p when n = 4?",
+        "options": {
+          "A": "10",
+          "B": "11",
+          "C": "12",
+          "D": "13"
+        },
+        "answer": "D",
+        "explanation": "p = 3(4) + 1 = 12 + 1 = 13.",
+        "teacher_tip": "Translate the rule into steps: multiply then add.",
+        "skills": [
+          "function_rules"
+        ],
+        "bloom": [
+          "apply"
+        ]
+      },
+      {
+        "question_id": "G6-ALG-M-F3",
+        "grade": 6,
+        "topic": "Algebra: Patterns and Functions",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "For f(n) = 2n + 5, find f(3).",
+        "options": {
+          "A": "10",
+          "B": "11",
+          "C": "12",
+          "D": "13"
+        },
+        "answer": "B",
+        "explanation": "f(3) = 2×3 + 5 = 6 + 5 = 11.",
+        "teacher_tip": "Plug the input carefully and compute.",
+        "skills": [
+          "function_rules"
+        ],
+        "bloom": [
+          "apply"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Great effort—review the rule and try again!"
+    }
+  },
+  {
+    "question_id": "G6-ALG-H-B1",
+    "grade": 6,
+    "topic": "Algebra: Patterns and Functions",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "compare_order",
+    "stem": "Which rule fits (0, 3), (2, 7), (5, 13)?",
+    "options": {
+      "A": "f(n)=2n+3",
+      "B": "f(n)=n+3",
+      "C": "f(n)=3n+1",
+      "D": "f(n)=2n+1"
+    },
+    "answer": "A",
+    "explanation": "Check: f(0)=3; f(2)=7; f(5)=13. f(n)=2n+3 matches all pairs.",
+    "teacher_tip": "Test each option with all given pairs.",
+    "skills": [
+      "function_rules"
+    ],
+    "bloom": [
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G6-ALG-H-F1",
+        "grade": 6,
+        "topic": "Algebra: Patterns and Functions",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which rule fits (n, f(n)) pairs: (1, 4), (3, 10)?",
+        "options": {
+          "A": "f(n) = 2n + 2",
+          "B": "f(n) = 3n + 1",
+          "C": "f(n) = 2n + 1",
+          "D": "f(n) = n + 3"
+        },
+        "answer": "B",
+        "explanation": "For n=1: 3×1+1=4; for n=3: 3×3+1=10. Others do not match both pairs.",
+        "teacher_tip": "Test each rule with both inputs.",
+        "skills": [
+          "function_rules"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G6-ALG-H-F2",
+        "grade": 6,
+        "topic": "Algebra: Patterns and Functions",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which rule matches (2, 7) and (5, 16)?",
+        "options": {
+          "A": "f(n)=2n+3",
+          "B": "f(n)=3n+1",
+          "C": "f(n)=n+5",
+          "D": "f(n)=2n+5"
+        },
+        "answer": "B",
+        "explanation": "Check n=2: 3×2+1=7; n=5: 3×5+1=16 ✔",
+        "teacher_tip": "Verify with both points to avoid errors.",
+        "skills": [
+          "function_rules"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G6-ALG-H-F3",
+        "grade": 6,
+        "topic": "Algebra: Patterns and Functions",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "find_rule",
+        "stem": "A pattern starts with 3, 6, 9, 12, 15. Which rule describes this pattern?",
+        "options": {
+          "A": "Add 2 each time",
+          "B": "Multiply by 2 each time",
+          "C": "Multiply by 3 each time",
+          "D": "Add 3 each time"
+        },
+        "answer": "D",
+        "explanation": "Each number is 3 more than the one before, so the rule is Add 3 each time.",
+        "teacher_tip": "Try checking how much the numbers increase each time that will help you discover the rule.",
+        "skills": [
+          "identify_pattern",
+          "function_rules"
+        ],
+        "bloom": [
+          "understand",
+          "evaluate",
+          "apply"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "You're doing great! Test each rule step by step and see which one fits you’ll find the right answer"
+    }
+  },
+  {
+    "question_id": "G6-FRACOP-E-B1",
+    "grade": 6,
+    "topic": "Operations on Fractions",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "Compute 1/4 + 1/4 =",
+    "options": {
+      "A": "1/2",
+      "B": "1/4",
+      "C": "3/8",
+      "D": "3/4"
+    },
+    "answer": "A",
+    "explanation": "1/4 + 1/4 = 2/4 = 1/2 after simplifying.",
+    "teacher_tip": "Add numerators, keep denominator, then simplify.",
+    "skills": [
+      "mixed_operations"
+    ],
+    "bloom": [
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G6-FRACOP-E-F1",
+        "grade": 6,
+        "topic": "Operations on Fractions",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Compute 1/6 + 1/6 =",
+        "options": {
+          "A": "1/3",
+          "B": "2/3",
+          "C": "2/5",
+          "D": "1/12"
+        },
+        "answer": "A",
+        "explanation": "1/6 + 1/6 = 2/6 = 1/3 after simplifying.",
+        "teacher_tip": "Find a common denominator and simplify.",
+        "skills": [
+          "mixed_operations"
+        ],
+        "bloom": [
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G6-FRACOP-E-F2",
+        "grade": 6,
+        "topic": "Operations on Fractions",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Compute 3/8 − 1/8 =",
+        "options": {
+          "A": "1/4",
+          "B": "5/16",
+          "C": "1/8",
+          "D": "3/16"
+        },
+        "answer": "A",
+        "explanation": "3/8 − 1/8 = 2/8 = 1/4 after simplifying.",
+        "teacher_tip": "Subtract numerators when denominators match.",
+        "skills": [
+          "mixed_operations"
+        ],
+        "bloom": [
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G6-FRACOP-E-F3",
+        "grade": 6,
+        "topic": "Operations on Fractions",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Compute 2/5 + 1/5 =",
+        "options": {
+          "A": "3/10",
+          "B": "3/5",
+          "C": "1/2",
+          "D": "2/10"
+        },
+        "answer": "B",
+        "explanation": "2/5 + 1/5 = 3/5.",
+        "teacher_tip": "Same denominators make addition easy.",
+        "skills": [
+          "mixed_operations"
+        ],
+        "bloom": [
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice try—review adding like denominators and try again!"
+    }
+  },
+  {
+    "question_id": "G6-FRACOP-M-B1",
+    "grade": 6,
+    "topic": "Operations on Fractions",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "real_life",
+    "stem": "Ali drank 1/3 liter of juice in the morning and 1/6 liter in the afternoon. How much altogether?",
+    "options": {
+      "A": "1/2 L",
+      "B": "2/3 L",
+      "C": "3/6 L",
+      "D": "5/6 L"
+    },
+    "answer": "A",
+    "explanation": "1/3 = 2/6, so 2/6 + 1/6 = 3/6 = 1/2 L.",
+    "teacher_tip": "Convert to common denominators before adding.",
+    "skills": [
+      "real_world_problems"
+    ],
+    "bloom": [
+      "apply"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G6-FRACOP-M-F1",
+        "grade": 6,
+        "topic": "Operations on Fractions",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "You ate 2/8 of a cake and your friend ate 3/8. How much in total?",
+        "options": {
+          "A": "5/8",
+          "B": "1/2",
+          "C": "3/4",
+          "D": "5/16"
+        },
+        "answer": "A",
+        "explanation": "2/8 + 3/8 = 5/8.",
+        "teacher_tip": "Add the parts with the same denominator.",
+        "skills": [
+          "real_world_problems"
+        ],
+        "bloom": [
+          "apply"
+        ]
+      },
+      {
+        "question_id": "G6-FRACOP-M-F2",
+        "grade": 6,
+        "topic": "Operations on Fractions",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "A recipe needs 3/4 cup sugar but you used 1/4 more. Total used?",
+        "options": {
+          "A": "1 cup",
+          "B": "3/4 cup",
+          "C": "1/2 cup",
+          "D": "5/4 cup"
+        },
+        "answer": "A",
+        "explanation": "3/4 + 1/4 = 1 cup.",
+        "teacher_tip": "Combine fractions to find the total amount.",
+        "skills": [
+          "real_world_problems"
+        ],
+        "bloom": [
+          "apply"
+        ]
+      },
+      {
+        "question_id": "G6-FRACOP-M-F3",
+        "grade": 6,
+        "topic": "Operations on Fractions",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "You ran 5/6 km and then 1/6 km. How far in total?",
+        "options": {
+          "A": "1 km",
+          "B": "2/3 km",
+          "C": "3/6 km",
+          "D": "6/6 km"
+        },
+        "answer": "A",
+        "explanation": "5/6 + 1/6 = 6/6 = 1 km.",
+        "teacher_tip": "Think of sixths making a whole.",
+        "skills": [
+          "real_world_problems"
+        ],
+        "bloom": [
+          "apply"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Great effort! Recheck common denominators and try again."
+    }
+  },
+  {
+    "question_id": "G6-FRACOP-H-B1",
+    "grade": 6,
+    "topic": "Operations on Fractions",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "compare_order",
+    "stem": "Which is greater? 7/10 or 2/3",
+    "options": {
+      "A": "7/10",
+      "B": "2/3",
+      "C": "They are equal",
+      "D": "Not enough info"
+    },
+    "answer": "A",
+    "explanation": "7/10 = 0.7, 2/3 ≈ 0.667, so 7/10 is greater.",
+    "teacher_tip": "Compare by converting to decimals or to a common denominator.",
+    "skills": [
+      "mixed_operations"
+    ],
+    "bloom": [
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G6-FRACOP-H-F1",
+        "grade": 6,
+        "topic": "Operations on Fractions",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is greater? 5/12 or 1/2",
+        "options": {
+          "A": "5/12",
+          "B": "1/2",
+          "C": "They are equal",
+          "D": "Not enough info"
+        },
+        "answer": "B",
+        "explanation": "1/2 = 6/12 which is greater than 5/12.",
+        "teacher_tip": "Turn them into like denominators to compare.",
+        "skills": [
+          "mixed_operations"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G6-FRACOP-H-F2",
+        "grade": 6,
+        "topic": "Operations on Fractions",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is smaller? 2/3 or 3/4",
+        "options": {
+          "A": "2/3",
+          "B": "3/4",
+          "C": "They are equal",
+          "D": "Not enough info"
+        },
+        "answer": "A",
+        "explanation": "2/3 ≈ 0.666…, 3/4 = 0.75, so 2/3 is smaller.",
+        "teacher_tip": "Convert to decimals to compare.",
+        "skills": [
+          "mixed_operations"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G6-FRACOP-H-F3",
+        "grade": 6,
+        "topic": "Operations on Fractions",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Order from least to greatest: 3/5, 1/2, 2/3",
+        "options": {
+          "A": "1/2, 3/5, 2/3",
+          "B": "1/2, 2/3, 3/5",
+          "C": "3/5, 1/2, 2/3",
+          "D": "2/3, 3/5, 1/2"
+        },
+        "answer": "A",
+        "explanation": "Decimals: 1/2=0.5, 3/5=0.6, 2/3≈0.667, so order is 0.5 < 0.6 < 0.667.",
+        "teacher_tip": "Use decimals to help ordering.",
+        "skills": [
+          "mixed_operations"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Keep practicing—comparison gets easier with benchmarks like 1/2 and 1."
+    }
+  },
+  {
+    "question_id": "G6-FRD-E-B1",
+    "grade": 6,
+    "topic": "Fractions and Decimals",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "Which fraction is equivalent to 0.5?",
+    "options": {
+      "A": "1/3",
+      "B": "1/2",
+      "C": "2/3",
+      "D": "3/5"
+    },
+    "answer": "B",
+    "explanation": "0.5 equals 1/2.",
+    "teacher_tip": "Link 0.5 with half (1/2).",
+    "skills": [
+      "convert_fractions_decimals"
+    ],
+    "bloom": [
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G6-FRD-E-F1",
+        "grade": 6,
+        "topic": "Fractions and Decimals",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Which fraction equals 0.25?",
+        "options": {
+          "A": "1/2",
+          "B": "1/3",
+          "C": "1/4",
+          "D": "2/5"
+        },
+        "answer": "C",
+        "explanation": "0.25 is one quarter = 1/4.",
+        "teacher_tip": "Remember common decimal–fraction pairs.",
+        "skills": [
+          "convert_fractions_decimals"
+        ],
+        "bloom": [
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G6-FRD-E-F2",
+        "grade": 6,
+        "topic": "Fractions and Decimals",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Write 3/10 as a decimal.",
+        "options": {
+          "A": "0.03",
+          "B": "0.3",
+          "C": "3.0",
+          "D": "0.33"
+        },
+        "answer": "B",
+        "explanation": "Tenths place means 0.3.",
+        "teacher_tip": "The denominator 10 maps to one decimal place.",
+        "skills": [
+          "convert_fractions_decimals"
+        ],
+        "bloom": [
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G6-FRD-E-F3",
+        "grade": 6,
+        "topic": "Fractions and Decimals",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Which decimal equals 1/5?",
+        "options": {
+          "A": "0.1",
+          "B": "0.2",
+          "C": "0.25",
+          "D": "0.5"
+        },
+        "answer": "B",
+        "explanation": "1/5 = 0.2.",
+        "teacher_tip": "Divide numerator by denominator to confirm.",
+        "skills": [
+          "convert_fractions_decimals"
+        ],
+        "bloom": [
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Excellent effort—memorize key benchmarks like 0.25, 0.5, 0.75."
+    }
+  },
+  {
+    "question_id": "G6-FRD-M-B1",
+    "grade": 6,
+    "topic": "Fractions and Decimals",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "compare_order",
+    "stem": "Which is larger: 0.7 or 3/4?",
+    "options": {
+      "A": "0.7",
+      "B": "3/4",
+      "C": "They are equal",
+      "D": "Not enough info"
+    },
+    "answer": "B",
+    "explanation": "3/4 = 0.75 which is larger than 0.7.",
+    "teacher_tip": "Compare by converting 3/4 to 0.75.",
+    "skills": [
+      "compare_values"
+    ],
+    "bloom": [
+      "apply"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G6-FRD-M-F1",
+        "grade": 6,
+        "topic": "Fractions and Decimals",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is larger: 0.6 or 3/5?",
+        "options": {
+          "A": "0.6",
+          "B": "3/5",
+          "C": "They are equal",
+          "D": "Not enough info"
+        },
+        "answer": "C",
+        "explanation": "3/5 = 0.6, so they are equal.",
+        "teacher_tip": "Convert the fraction to a decimal to compare.",
+        "skills": [
+          "compare_values"
+        ],
+        "bloom": [
+          "apply"
+        ]
+      },
+      {
+        "question_id": "G6-FRD-M-F2",
+        "grade": 6,
+        "topic": "Fractions and Decimals",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is smaller: 0.4 or 2/5?",
+        "options": {
+          "A": "0.4",
+          "B": "2/5",
+          "C": "They are equal",
+          "D": "Not enough info"
+        },
+        "answer": "C",
+        "explanation": "2/5 = 0.4, so they are equal.",
+        "teacher_tip": "Match fractions with their decimal forms.",
+        "skills": [
+          "compare_values"
+        ],
+        "bloom": [
+          "apply"
+        ]
+      },
+      {
+        "question_id": "G6-FRD-M-F3",
+        "grade": 6,
+        "topic": "Fractions and Decimals",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Order from least to greatest: 0.3, 1/4, 0.2",
+        "options": {
+          "A": "0.2, 1/4, 0.3",
+          "B": "1/4, 0.2, 0.3",
+          "C": "0.2, 0.3, 1/4",
+          "D": "0.3, 1/4, 0.2"
+        },
+        "answer": "A",
+        "explanation": "Decimals: 1/4=0.25; so 0.2 < 0.25 < 0.3.",
+        "teacher_tip": "Convert to the same form before ordering.",
+        "skills": [
+          "compare_values"
+        ],
+        "bloom": [
+          "apply"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Great work—keep using decimals to compare fractions confidently!"
+    }
+  },
+  {
+    "question_id": "G6-FRD-H-B1",
+    "grade": 6,
+    "topic": "Fractions and Decimals",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "estimation",
+    "stem": "Which decimal is closest to 2/3?",
+    "options": {
+      "A": "0.6",
+      "B": "0.66",
+      "C": "0.7",
+      "D": "0.76"
+    },
+    "answer": "B",
+    "explanation": "2/3 ≈ 0.666…, so 0.66 is closest among the choices.",
+    "teacher_tip": "Think of 2/3 as about 0.67 when estimating.",
+    "skills": [
+      "convert_fractions_decimals"
+    ],
+    "bloom": [
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G6-FRD-H-F1",
+        "grade": 6,
+        "topic": "Fractions and Decimals",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "estimation",
+        "stem": "Which decimal is closest to 1/3?",
+        "options": {
+          "A": "0.2",
+          "B": "0.3",
+          "C": "0.33",
+          "D": "0.4"
+        },
+        "answer": "C",
+        "explanation": "1/3 ≈ 0.333…, closest option is 0.33.",
+        "teacher_tip": "Estimate repeating decimals to two decimals.",
+        "skills": [
+          "convert_fractions_decimals"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G6-FRD-H-F2",
+        "grade": 6,
+        "topic": "Fractions and Decimals",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "estimation",
+        "stem": "Which is closest to 3/5?",
+        "options": {
+          "A": "0.5",
+          "B": "0.55",
+          "C": "0.6",
+          "D": "0.7"
+        },
+        "answer": "C",
+        "explanation": "3/5 = 0.6 exactly, so 0.6 is closest.",
+        "teacher_tip": "Know exact equivalents to estimate quickly.",
+        "skills": [
+          "convert_fractions_decimals"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G6-FRD-H-F3",
+        "grade": 6,
+        "topic": "Fractions and Decimals",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "estimation",
+        "stem": "Which is closest to 7/8?",
+        "options": {
+          "A": "0.7",
+          "B": "0.75",
+          "C": "0.85",
+          "D": "0.9"
+        },
+        "answer": "C",
+        "explanation": "7/8 = 0.875; among the options, 0.85 is closest.",
+        "teacher_tip": "Round to two decimals and compare distances.",
+        "skills": [
+          "convert_fractions_decimals"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "You can do this—estimate first, then check precisely!"
+    }
+  },
+  {
+    "question_id": "G6-DECOP-E-B1",
+    "grade": 6,
+    "topic": "Operations on Decimals",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "Compute 0.3 + 0.4 =",
+    "options": {
+      "A": "0.6",
+      "B": "0.7",
+      "C": "0.8",
+      "D": "0.9"
+    },
+    "answer": "B",
+    "explanation": "0.3 + 0.4 = 0.7.",
+    "teacher_tip": "Add tenths carefully: 3 tenths + 4 tenths = 7 tenths.",
+    "skills": [
+      "mixed_operations"
+    ],
+    "bloom": [
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G6-DECOP-E-F1",
+        "grade": 6,
+        "topic": "Operations on Decimals",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Compute 0.8 − 0.3 =",
+        "options": {
+          "A": "0.4",
+          "B": "0.5",
+          "C": "0.6",
+          "D": "0.7"
+        },
+        "answer": "B",
+        "explanation": "0.8 − 0.3 = 0.5.",
+        "teacher_tip": "Align decimal places when subtracting.",
+        "skills": [
+          "mixed_operations"
+        ],
+        "bloom": [
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G6-DECOP-E-F2",
+        "grade": 6,
+        "topic": "Operations on Decimals",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Compute 0.9 + 0.05 =",
+        "options": {
+          "A": "0.14",
+          "B": "0.95",
+          "C": "0.9",
+          "D": "0.905"
+        },
+        "answer": "B",
+        "explanation": "0.9 + 0.05 = 0.95.",
+        "teacher_tip": "Place values matter—tenths plus hundredths.",
+        "skills": [
+          "mixed_operations"
+        ],
+        "bloom": [
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G6-DECOP-E-F3",
+        "grade": 6,
+        "topic": "Operations on Decimals",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Compute 1.2 − 0.7 =",
+        "options": {
+          "A": "0.3",
+          "B": "0.4",
+          "C": "0.5",
+          "D": "0.6"
+        },
+        "answer": "C",
+        "explanation": "1.2 − 0.7 = 0.5.",
+        "teacher_tip": "Subtract tenths correctly.",
+        "skills": [
+          "mixed_operations"
+        ],
+        "bloom": [
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice! Keep aligning decimals when adding and subtracting."
+    }
+  },
+  {
+    "question_id": "G6-DECOP-M-B1",
+    "grade": 6,
+    "topic": "Operations on Decimals",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "real_life",
+    "stem": "A notebook costs 12.50 SAR and a pen costs 3.75 SAR. What is the total?",
+    "options": {
+      "A": "15.25",
+      "B": "16.15",
+      "C": "16.25",
+      "D": "16.35"
+    },
+    "answer": "C",
+    "explanation": "12.50 + 3.75 = 16.25.",
+    "teacher_tip": "Add the hundredths carefully: 50 + 75 = 1.25 → carry 1 to the ones place.",
+    "skills": [
+      "real_world_problems"
+    ],
+    "bloom": [
+      "apply"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G6-DECOP-M-F1",
+        "grade": 6,
+        "topic": "Operations on Decimals",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "A pen costs 2.75 SAR and an eraser costs 0.60 SAR. Total cost?",
+        "options": {
+          "A": "3.15",
+          "B": "3.25",
+          "C": "3.35",
+          "D": "3.45"
+        },
+        "answer": "C",
+        "explanation": "2.75 + 0.60 = 3.35.",
+        "teacher_tip": "Add prices carefully—line up decimals.",
+        "skills": [
+          "real_world_problems"
+        ],
+        "bloom": [
+          "apply"
+        ]
+      },
+      {
+        "question_id": "G6-DECOP-M-F2",
+        "grade": 6,
+        "topic": "Operations on Decimals",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "A 1.5 L bottle is filled with 0.65 L of juice. How much more to fill?",
+        "options": {
+          "A": "0.75",
+          "B": "0.8",
+          "C": "0.85",
+          "D": "0.9"
+        },
+        "answer": "C",
+        "explanation": "1.50 − 0.65 = 0.85.",
+        "teacher_tip": "Subtract to find the remaining capacity.",
+        "skills": [
+          "real_world_problems"
+        ],
+        "bloom": [
+          "apply"
+        ]
+      },
+      {
+        "question_id": "G6-DECOP-M-F3",
+        "grade": 6,
+        "topic": "Operations on Decimals",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "A runner completes 2.4 km in the morning and 1.6 km in the evening. Total distance?",
+        "options": {
+          "A": "3.8",
+          "B": "4.0",
+          "C": "4.2",
+          "D": "4.4"
+        },
+        "answer": "B",
+        "explanation": "2.4 + 1.6 = 4.0 km.",
+        "teacher_tip": "Add tenths: 4 + 6 = 10 → carry to ones.",
+        "skills": [
+          "real_world_problems"
+        ],
+        "bloom": [
+          "apply"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Great job—money problems are just decimal addition!"
+    }
+  },
+  {
+    "question_id": "G6-DECOP-H-B1",
+    "grade": 6,
+    "topic": "Operations on Decimals",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "compare_order",
+    "stem": "Which result is greater: 1.2 × 0.5 or 2.4 ÷ 4?",
+    "options": {
+      "A": "1.2 × 0.5",
+      "B": "2.4 ÷ 4",
+      "C": "They are equal",
+      "D": "Not enough info"
+    },
+    "answer": "C",
+    "explanation": "1.2×0.5 = 0.6; 2.4÷4 = 0.6. They are equal.",
+    "teacher_tip": "Compute both operations before comparing.",
+    "skills": [
+      "mixed_operations"
+    ],
+    "bloom": [
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G6-DECOP-H-F1",
+        "grade": 6,
+        "topic": "Operations on Decimals",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is larger: 1.2 × 0.5 or 0.6 × 0.9?",
+        "options": {
+          "A": "1.2 × 0.5",
+          "B": "0.6 × 0.9",
+          "C": "They are equal",
+          "D": "Not enough info"
+        },
+        "answer": "A",
+        "explanation": "1.2×0.5 = 0.6; 0.6×0.9 = 0.54. So 1.2×0.5 is larger.",
+        "teacher_tip": "Compute both products to compare.",
+        "skills": [
+          "mixed_operations"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G6-DECOP-H-F2",
+        "grade": 6,
+        "topic": "Operations on Decimals",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Order from least to greatest: 0.45, 0.405, 0.5",
+        "options": {
+          "A": "0.405, 0.45, 0.5",
+          "B": "0.45, 0.405, 0.5",
+          "C": "0.405, 0.5, 0.45",
+          "D": "0.5, 0.45, 0.405"
+        },
+        "answer": "A",
+        "explanation": "Compare digits place by place: 0.405 < 0.45 < 0.5.",
+        "teacher_tip": "Align decimals and compare left to right.",
+        "skills": [
+          "mixed_operations"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G6-DECOP-H-F3",
+        "grade": 6,
+        "topic": "Operations on Decimals",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is closest to 3.2?",
+        "options": {
+          "A": "3.15",
+          "B": "3.18",
+          "C": "3.25",
+          "D": "3.3"
+        },
+        "answer": "B",
+        "explanation": "Difference to 3.2: 0.05, 0.02, 0.05, 0.1 → 3.18 is closest.",
+        "teacher_tip": "Estimate by distance to the target value.",
+        "skills": [
+          "mixed_operations"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Well tried—careful calculation helps when comparing results!"
+    }
+  },
+  {
+    "question_id": "G6-MEAS-E-B1",
+    "grade": 6,
+    "topic": "Measurement: Length, Mass, and Capacity",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "How many centimeters are in 2 meters?",
+    "options": {
+      "A": "20",
+      "B": "200",
+      "C": "2000",
+      "D": "0.2"
+    },
+    "answer": "B",
+    "explanation": "1 m = 100 cm → 2 m = 200 cm.",
+    "teacher_tip": "Write the unit ratio first, then multiply.",
+    "skills": [
+      "unit_conversion"
+    ],
+    "bloom": [
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G6-MEAS-E-F1",
+        "grade": 6,
+        "topic": "Measurement: Length, Mass, and Capacity",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "How many millimeters are in 5 centimeters?",
+        "options": {
+          "A": "5",
+          "B": "50",
+          "C": "500",
+          "D": "5000"
+        },
+        "answer": "B",
+        "explanation": "1 cm = 10 mm → 5 cm = 50 mm.",
+        "teacher_tip": "Remember: multiply by 10 to go cm → mm.",
+        "skills": [
+          "unit_conversion"
+        ],
+        "bloom": [
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G6-MEAS-E-F2",
+        "grade": 6,
+        "topic": "Measurement: Length, Mass, and Capacity",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Convert 3 meters to centimeters.",
+        "options": {
+          "A": "30",
+          "B": "300",
+          "C": "3000",
+          "D": "0.3"
+        },
+        "answer": "B",
+        "explanation": "1 m = 100 cm → 3 m = 300 cm.",
+        "teacher_tip": "Use the meter–centimeter relationship.",
+        "skills": [
+          "unit_conversion"
+        ],
+        "bloom": [
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G6-MEAS-E-F3",
+        "grade": 6,
+        "topic": "Measurement: Length, Mass, and Capacity",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Convert 2 liters to milliliters.",
+        "options": {
+          "A": "200",
+          "B": "2000",
+          "C": "20,000",
+          "D": "2,000,000"
+        },
+        "answer": "B",
+        "explanation": "1 L = 1000 mL → 2 L = 2000 mL.",
+        "teacher_tip": "Multiply liters by 1000 to get mL.",
+        "skills": [
+          "unit_conversion"
+        ],
+        "bloom": [
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Great start—keep your unit facts handy!"
+    }
+  },
+  {
+    "question_id": "G6-MEAS-M-B1",
+    "grade": 6,
+    "topic": "Measurement: Length, Mass, and Capacity",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "real_life",
+    "stem": "A 1.5 L bottle is used to fill 3 cups of 250 mL each. How much liquid remains in the bottle?",
+    "options": {
+      "A": "0.5 L",
+      "B": "0.75 L",
+      "C": "1.0 L",
+      "D": "1.25 L"
+    },
+    "answer": "B",
+    "explanation": "3 cups × 250 mL = 750 mL = 0.75 L; 1.5 − 0.75 = 0.75 L.",
+    "teacher_tip": "Convert all to liters or milliliters first.",
+    "skills": [
+      "measurement_estimation"
+    ],
+    "bloom": [
+      "apply"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G6-MEAS-M-F1",
+        "grade": 6,
+        "topic": "Measurement: Length, Mass, and Capacity",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "A jug holds 2 L. You pour out 750 mL. How much remains?",
+        "options": {
+          "A": "1.25 L",
+          "B": "1.3 L",
+          "C": "1.5 L",
+          "D": "1.75 L"
+        },
+        "answer": "A",
+        "explanation": "2.00 L − 0.75 L = 1.25 L.",
+        "teacher_tip": "Convert to liters and subtract carefully.",
+        "skills": [
+          "measurement_estimation"
+        ],
+        "bloom": [
+          "apply"
+        ]
+      },
+      {
+        "question_id": "G6-MEAS-M-F2",
+        "grade": 6,
+        "topic": "Measurement: Length, Mass, and Capacity",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "Soup needs 600 mL of water. You added 0.4 L. How much more water is needed?",
+        "options": {
+          "A": "100 mL",
+          "B": "150 mL",
+          "C": "200 mL",
+          "D": "250 mL"
+        },
+        "answer": "C",
+        "explanation": "0.4 L = 400 mL; need 600 − 400 = 200 mL more.",
+        "teacher_tip": "Convert to the same unit before subtracting.",
+        "skills": [
+          "measurement_estimation"
+        ],
+        "bloom": [
+          "apply"
+        ]
+      },
+      {
+        "question_id": "G6-MEAS-M-F3",
+        "grade": 6,
+        "topic": "Measurement: Length, Mass, and Capacity",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "A bag holds 2.5 kg of rice. You used 1.2 kg. How much is left?",
+        "options": {
+          "A": "1.1 kg",
+          "B": "1.2 kg",
+          "C": "1.3 kg",
+          "D": "1.4 kg"
+        },
+        "answer": "C",
+        "explanation": "2.5 − 1.2 = 1.3 kg.",
+        "teacher_tip": "Subtract by aligning the decimal points.",
+        "skills": [
+          "measurement_estimation"
+        ],
+        "bloom": [
+          "apply"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice reasoning—unit conversions unlock these word problems!"
+    }
+  },
+  {
+    "question_id": "G6-MEAS-H-B1",
+    "grade": 6,
+    "topic": "Measurement: Length, Mass, and Capacity",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "estimation",
+    "stem": "Which is the best estimate of water in a bathtub?",
+    "options": {
+      "A": "5 L",
+      "B": "50 L",
+      "C": "500 L",
+      "D": "5000 L"
+    },
+    "answer": "B",
+    "explanation": "A bathtub usually holds around 50–150 liters; 50 L fits best among options.",
+    "teacher_tip": "Estimate by comparing with daily objects (bottle, bucket, tub).",
+    "skills": [
+      "measurement_estimation"
+    ],
+    "bloom": [
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G6-MEAS-H-F1",
+        "grade": 6,
+        "topic": "Measurement: Length, Mass, and Capacity",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "estimation",
+        "stem": "About how many liters does a large bucket hold?",
+        "options": {
+          "A": "0.5 L",
+          "B": "2 L",
+          "C": "10 L",
+          "D": "100 L"
+        },
+        "answer": "C",
+        "explanation": "A household bucket is about 10 liters.",
+        "teacher_tip": "Use everyday benchmarks for capacity.",
+        "skills": [
+          "measurement_estimation"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G6-MEAS-H-F2",
+        "grade": 6,
+        "topic": "Measurement: Length, Mass, and Capacity",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "estimation",
+        "stem": "Which is closest to 2 kg in mass?",
+        "options": {
+          "A": "An apple (150 g)",
+          "B": "A laptop (1.5 kg)",
+          "C": "A cat (4 kg)",
+          "D": "A book (300 g)"
+        },
+        "answer": "B",
+        "explanation": "1.5 kg is 0.5 kg away; other choices are further from 2 kg.",
+        "teacher_tip": "Estimate differences from the target mass.",
+        "skills": [
+          "measurement_estimation"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G6-MEAS-H-F3",
+        "grade": 6,
+        "topic": "Measurement: Length, Mass, and Capacity",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "estimation",
+        "stem": "Which is the best estimate of the height of a classroom door?",
+        "options": {
+          "A": "2 cm",
+          "B": "2 L",
+          "C": "2 kg",
+          "D": "2 m"
+        },
+        "answer": "D",
+        "explanation": " Options A and C and B are unrealistic because 2 cm is too small and 2L is a capacity and 2 kg is a weight not a height.",
+        "teacher_tip": "Think about real life objects around you and compare their sizes to make a good estimate.",
+        "skills": [
+          "measurement_estimation"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Great try—estimation is about choosing the most reasonable size."
+    }
+  }
+]

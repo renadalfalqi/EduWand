@@ -1,0 +1,2209 @@
+[
+  {
+    "question_id": "G5-ADD-001",
+    "grade": 5,
+    "topic": "Addition and Subtraction",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "What is 347 + 156?",
+    "options": {
+      "A": "493",
+      "B": "503",
+      "C": "513",
+      "D": "505"
+    },
+    "answer": "B",
+    "explanation": "347 + 156 = 503 by adding ones (7+6=13, write 3 carry 1), tens (4+5+1=10, write 0 carry 1), hundreds (3+1+1=5).",
+    "teacher_tip": "Remind students to add from right to left and keep track of carries.",
+    "skills": [
+      "addition_with_regrouping"
+    ],
+    "bloom": [
+      "remember",
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G5-ADD-001-FU1",
+        "grade": 5,
+        "topic": "Addition and Subtraction",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Find the sum: 428 + 173",
+        "options": {
+          "A": "591",
+          "B": "601",
+          "C": "611",
+          "D": "621"
+        },
+        "answer": "B",
+        "explanation": "428 + 173 = 601.",
+        "teacher_tip": "Line up digits by place value.",
+        "skills": [
+          "addition_with_regrouping"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G5-ADD-001-FU2",
+        "grade": 5,
+        "topic": "Addition and Subtraction",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Find the sum: 235 + 460",
+        "options": {
+          "A": "685",
+          "B": "695",
+          "C": "705",
+          "D": "795"
+        },
+        "answer": "B",
+        "explanation": "235 + 460 = 695.",
+        "teacher_tip": "Add hundreds, tens, then ones.",
+        "skills": [
+          "addition_no_regrouping"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G5-ADD-001-FU3",
+        "grade": 5,
+        "topic": "Addition and Subtraction",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Find the sum: 320 + 590",
+        "options": {
+          "A": "900",
+          "B": "910",
+          "C": "920",
+          "D": "930"
+        },
+        "answer": "B",
+        "explanation": "320 + 590 = 910.",
+        "teacher_tip": "Use mental math: 32 tens + 59 tens = 91 tens.",
+        "skills": [
+          "mental_addition_tens"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Keep it up! Every mistake is a step toward understanding — review, retry, and you’ll shine even brighter!"
+    }
+  },
+  {
+    "question_id": "G5-MUL-001",
+    "grade": 5,
+    "topic": "Multiplication",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "What is 24 × 6?",
+    "options": {
+      "A": "134",
+      "B": "144",
+      "C": "164",
+      "D": "124"
+    },
+    "answer": "B",
+    "explanation": "24 × 6 = (20×6) + (4×6) = 120 + 24 = 144.",
+    "teacher_tip": "Break numbers into tens and ones to multiply.",
+    "skills": [
+      "two_digit_by_one_digit_multiplication"
+    ],
+    "bloom": [
+      "remember",
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G5-MUL-001-FU1",
+        "grade": 5,
+        "topic": "Multiplication",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Find 35 × 4.",
+        "options": {
+          "A": "120",
+          "B": "140",
+          "C": "150",
+          "D": "160"
+        },
+        "answer": "B",
+        "explanation": "35 × 4 = (30×4)+(5×4)=120+20=140.",
+        "teacher_tip": "Use distributive property.",
+        "skills": [
+          "two_digit_by_one_digit_multiplication"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G5-MUL-001-FU2",
+        "grade": 5,
+        "topic": "Multiplication",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Find 27 × 3.",
+        "options": {
+          "A": "72",
+          "B": "78",
+          "C": "81",
+          "D": "84"
+        },
+        "answer": "C",
+        "explanation": "27 × 3 = 81.",
+        "teacher_tip": "Think 3×20 and 3×7.",
+        "skills": [
+          "multiplication_facts_extension"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G5-MUL-001-FU3",
+        "grade": 5,
+        "topic": "Multiplication",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Find 18 × 7.",
+        "options": {
+          "A": "116",
+          "B": "124",
+          "C": "126",
+          "D": "136"
+        },
+        "answer": "C",
+        "explanation": "18 × 7 = (10×7)+(8×7)=70+56=126.",
+        "teacher_tip": "Split into friendly parts.",
+        "skills": [
+          "two_digit_by_one_digit_multiplication"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice effort! Review your steps and try again—you’re building strong math muscles."
+    }
+  },
+  {
+    "question_id": "G5-DIV-001",
+    "grade": 5,
+    "topic": "Division",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "What is 84 ÷ 7?",
+    "options": {
+      "A": "11",
+      "B": "12",
+      "C": "13",
+      "D": "14"
+    },
+    "answer": "B",
+    "explanation": "7 × 12 = 84, so 84 ÷ 7 = 12.",
+    "teacher_tip": "Use related multiplication facts to divide.",
+    "skills": [
+      "division_facts"
+    ],
+    "bloom": [
+      "remember",
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G5-DIV-001-FU1",
+        "grade": 5,
+        "topic": "Division",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "72 ÷ 8 = ?",
+        "options": {
+          "A": "8",
+          "B": "9",
+          "C": "10",
+          "D": "11"
+        },
+        "answer": "B",
+        "explanation": "8 × 9 = 72.",
+        "teacher_tip": "Think: 9 groups of 8 is 72.",
+        "skills": [
+          "division_facts"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G5-DIV-001-FU2",
+        "grade": 5,
+        "topic": "Division",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "96 ÷ 12 = ?",
+        "options": {
+          "A": "7",
+          "B": "8",
+          "C": "9",
+          "D": "10"
+        },
+        "answer": "B",
+        "explanation": "12 × 8 = 96.",
+        "teacher_tip": "Use 12’s facts or double 6’s facts.",
+        "skills": [
+          "division_with_known_facts"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G5-DIV-001-FU3",
+        "grade": 5,
+        "topic": "Division",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "48 cookies are shared equally among 7 students. What is the remainder?",
+        "options": {
+          "A": "2",
+          "B": "4",
+          "C": "6",
+          "D": "8"
+        },
+        "answer": "C",
+        "explanation": "7×6=42; 48−42=6 remainder.",
+        "teacher_tip": "Connect division to groups and leftovers.",
+        "skills": [
+          "division_with_remainders"
+        ],
+        "bloom": [
+          "understand",
+          "apply"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "You’re close! Re-check each step and keep practicing—your accuracy will grow."
+    }
+  },
+  {
+    "question_id": "G5-FM-001",
+    "grade": 5,
+    "topic": "Factors and Multiples",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "Which number is a multiple of 6?",
+    "options": {
+      "A": "20",
+      "B": "24",
+      "C": "26",
+      "D": "28"
+    },
+    "answer": "B",
+    "explanation": "Multiples of 6 are 6, 12, 18, 24, … so 24 is correct.",
+    "teacher_tip": "List a few multiples or use 6×4=24.",
+    "skills": [
+      "common_multiples"
+    ],
+    "bloom": [
+      "remember",
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G5-FM-001-FU1",
+        "grade": 5,
+        "topic": "Factors and Multiples",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Which is a multiple of 9?",
+        "options": {
+          "A": "18",
+          "B": "20",
+          "C": "22",
+          "D": "26"
+        },
+        "answer": "A",
+        "explanation": "9×2=18.",
+        "teacher_tip": "Recall 9’s multiplication facts.",
+        "skills": [
+          "common_multiples"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G5-FM-001-FU2",
+        "grade": 5,
+        "topic": "Factors and Multiples",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Which is a factor of 36?",
+        "options": {
+          "A": "5",
+          "B": "6",
+          "C": "7",
+          "D": "8"
+        },
+        "answer": "B",
+        "explanation": "36 = 6×6, so 6 is a factor.",
+        "teacher_tip": "Use factor pairs.",
+        "skills": [
+          "prime_factors"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G5-FM-001-FU3",
+        "grade": 5,
+        "topic": "Factors and Multiples",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which number is divisible by 4?",
+        "options": {
+          "A": "28",
+          "B": "30",
+          "C": "34",
+          "D": "38"
+        },
+        "answer": "A",
+        "explanation": "A number ending in a two-digit number divisible by 4 (28) is divisible by 4.",
+        "teacher_tip": "Use divisibility rules.",
+        "skills": [
+          "divisibility_rules"
+        ],
+        "bloom": [
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Great persistence! Review factors vs. multiples, then try again—you’ve got this."
+    }
+  },
+  {
+    "question_id": "G5-FRAC-001",
+    "grade": 5,
+    "topic": "Fractions",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "compare_order",
+    "stem": "Which fraction is equal to 1/2?",
+    "options": {
+      "A": "2/4",
+      "B": "3/8",
+      "C": "2/3",
+      "D": "4/10"
+    },
+    "answer": "A",
+    "explanation": "2/4 simplifies to 1/2.",
+    "teacher_tip": "Encourage reducing fractions to simplest form.",
+    "skills": [
+      "equivalent_fractions"
+    ],
+    "bloom": [
+      "remember",
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G5-FRAC-001-FU1",
+        "grade": 5,
+        "topic": "Fractions",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which fraction equals 3/4?",
+        "options": {
+          "A": "6/8",
+          "B": "9/16",
+          "C": "12/20",
+          "D": "8/12"
+        },
+        "answer": "A",
+        "explanation": "6/8 reduces to 3/4.",
+        "teacher_tip": "Multiply or divide numerator and denominator by the same number.",
+        "skills": [
+          "equivalent_fractions"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G5-FRAC-001-FU2",
+        "grade": 5,
+        "topic": "Fractions",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which fraction equals 2/5?",
+        "options": {
+          "A": "4/10",
+          "B": "3/7",
+          "C": "7/15",
+          "D": "5/12"
+        },
+        "answer": "A",
+        "explanation": "4/10 simplifies to 2/5.",
+        "teacher_tip": "Check by simplifying.",
+        "skills": [
+          "equivalent_fractions"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G5-FRAC-001-FU3",
+        "grade": 5,
+        "topic": "Fractions",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which fraction equals 1/3?",
+        "options": {
+          "A": "2/6",
+          "B": "8/9",
+          "C": "4/9",
+          "D": "5/12"
+        },
+        "answer": "A",
+        "explanation": "2/6 reduces to 1/3.",
+        "teacher_tip": "Look for a common factor in numerator and denominator.",
+        "skills": [
+          "equivalent_fractions"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Almost there! Simplify carefully and try once more—you can do it."
+    }
+  },
+  {
+    "question_id": "G5-ALG-001",
+    "grade": 5,
+    "topic": "Algebraic Expressions and Equations",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "Evaluate 3x + 5 when x = 4.",
+    "options": {
+      "A": "12",
+      "B": "17",
+      "C": "19",
+      "D": "20"
+    },
+    "answer": "B",
+    "explanation": "3×4 + 5 = 12 + 5 = 17.",
+    "teacher_tip": "Substitute first, then follow order of operations.",
+    "skills": [
+      "evaluating_expressions"
+    ],
+    "bloom": [
+      "remember",
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G5-ALG-001-FU1",
+        "grade": 5,
+        "topic": "Algebraic Expressions and Equations",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Evaluate 2x + 9 when x = 5.",
+        "options": {
+          "A": "14",
+          "B": "19",
+          "C": "20",
+          "D": "21"
+        },
+        "answer": "B",
+        "explanation": "2×5 + 9 = 10 + 9 = 19.",
+        "teacher_tip": "Replace x with the given value before computing.",
+        "skills": [
+          "evaluating_expressions"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G5-ALG-001-FU2",
+        "grade": 5,
+        "topic": "Algebraic Expressions and Equations",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Evaluate 7x − 4 when x = 3.",
+        "options": {
+          "A": "11",
+          "B": "13",
+          "C": "17",
+          "D": "21"
+        },
+        "answer": "C",
+        "explanation": "7×3 − 4 = 21 − 4 = 17.",
+        "teacher_tip": "Multiply before subtracting.",
+        "skills": [
+          "evaluating_expressions"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G5-ALG-001-FU3",
+        "grade": 5,
+        "topic": "Algebraic Expressions and Equations",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Evaluate x² + x when x = 4.",
+        "options": {
+          "A": "16",
+          "B": "18",
+          "C": "20",
+          "D": "24"
+        },
+        "answer": "C",
+        "explanation": "4² + 4 = 16 + 4 = 20.",
+        "teacher_tip": "Square means multiply the number by itself.",
+        "skills": [
+          "evaluating_expressions"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Great thinking! Review substitution steps and you’ll master it."
+    }
+  },
+  {
+    "question_id": "G5-STAT-001",
+    "grade": 5,
+    "topic": "Statistics and Probability",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "real_life",
+    "stem": "In a survey, 12 students chose apples, 8 chose bananas, and 5 chose oranges. Which fruit was chosen the most?",
+    "options": {
+      "A": "Apples",
+      "B": "Bananas",
+      "C": "Oranges",
+      "D": "All equal"
+    },
+    "answer": "A",
+    "explanation": "12 is the greatest count, so apples were chosen the most.",
+    "teacher_tip": "Compare the counts directly when no graph is shown.",
+    "skills": [
+      "data_interpretation"
+    ],
+    "bloom": [
+      "remember",
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G5-STAT-001-FU1",
+        "grade": 5,
+        "topic": "Statistics and Probability",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "Counts: red = 9, blue = 12, green = 7. Which color has the most?",
+        "options": {
+          "A": "Red",
+          "B": "Blue",
+          "C": "Green",
+          "D": "All equal"
+        },
+        "answer": "B",
+        "explanation": "12 is the largest count.",
+        "teacher_tip": "Identify the maximum value.",
+        "skills": [
+          "data_interpretation"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G5-STAT-001-FU2",
+        "grade": 5,
+        "topic": "Statistics and Probability",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "Pets: cats = 10, dogs = 6, birds = 4. Which is the least?",
+        "options": {
+          "A": "Cats",
+          "B": "Dogs",
+          "C": "Birds",
+          "D": "All equal"
+        },
+        "answer": "C",
+        "explanation": "4 is the smallest count.",
+        "teacher_tip": "Look for the minimum value.",
+        "skills": [
+          "data_interpretation"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G5-STAT-001-FU3",
+        "grade": 5,
+        "topic": "Statistics and Probability",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "Car colors: white = 15, black = 9, silver = 14. Which color is most common?",
+        "options": {
+          "A": "White",
+          "B": "Black",
+          "C": "Silver",
+          "D": "All equal"
+        },
+        "answer": "A",
+        "explanation": "15 is the greatest.",
+        "teacher_tip": "Compare numbers carefully.",
+        "skills": [
+          "data_interpretation"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice work! Keep comparing counts and double-check your choice."
+    }
+  },
+  {
+    "question_id": "G5-ADD-002",
+    "grade": 5,
+    "topic": "Addition and Subtraction",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "real_life",
+    "stem": "A bookstore had 750 notebooks. It sold 286. How many are left?",
+    "options": {
+      "A": "454",
+      "B": "464",
+      "C": "474",
+      "D": "486"
+    },
+    "answer": "B",
+    "explanation": "750 − 286 = (750−200)−86 = 550−86 = 464.",
+    "teacher_tip": "Subtract in parts: hundreds, tens, then ones.",
+    "skills": [
+      "subtraction_with_regrouping"
+    ],
+    "bloom": [
+      "apply",
+      "analyze"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G5-ADD-002-FU1",
+        "grade": 5,
+        "topic": "Addition and Subtraction",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "A school collected 428 SAR on Monday and 375 SAR on Tuesday. How much in total?",
+        "options": {
+          "A": "793",
+          "B": "803",
+          "C": "813",
+          "D": "823"
+        },
+        "answer": "B",
+        "explanation": "428 + 375 = 803.",
+        "teacher_tip": "Combine tens to make friendly sums.",
+        "skills": [
+          "addition_with_regrouping"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G5-ADD-002-FU2",
+        "grade": 5,
+        "topic": "Addition and Subtraction",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Find 902 − 468.",
+        "options": {
+          "A": "424",
+          "B": "434",
+          "C": "444",
+          "D": "454"
+        },
+        "answer": "B",
+        "explanation": "902 − 468 = 434.",
+        "teacher_tip": "Regroup across zeros carefully.",
+        "skills": [
+          "subtraction_with_regrouping"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G5-ADD-002-FU3",
+        "grade": 5,
+        "topic": "Addition and Subtraction",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is greater: 659 − 287 or 370 + 2?",
+        "options": {
+          "A": "659 − 287",
+          "B": "370 + 2",
+          "C": "They are equal",
+          "D": "Cannot be determined"
+        },
+        "answer": "C",
+        "explanation": "659 − 287 = 372 and 370 + 2 = 372, so they are equal.",
+        "teacher_tip": "Compute both expressions before comparing.",
+        "skills": [
+          "estimation_and_comparison"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "If subtraction feels tricky, sketch place-value blocks and try again. You’re improving!"
+    }
+  },
+  {
+    "question_id": "G5-MUL-002",
+    "grade": 5,
+    "topic": "Multiplication",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "Find 46 × 8.",
+    "options": {
+      "A": "328",
+      "B": "336",
+      "C": "344",
+      "D": "368"
+    },
+    "answer": "D",
+    "explanation": "46×8 = (40×8)+(6×8)=320+48=368, which matches option D.",
+    "teacher_tip": "Use the distributive property to break apart.",
+    "skills": [
+      "two_digit_by_one_digit_multiplication"
+    ],
+    "bloom": [
+      "apply",
+      "analyze"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G5-MUL-002-FU1",
+        "grade": 5,
+        "topic": "Multiplication",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Compute 58 × 7.",
+        "options": {
+          "A": "392",
+          "B": "396",
+          "C": "402",
+          "D": "406"
+        },
+        "answer": "D",
+        "explanation": "58×7 = 350 + 56 = 406.",
+        "teacher_tip": "Multiply tens and ones separately.",
+        "skills": [
+          "two_digit_by_one_digit_multiplication"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G5-MUL-002-FU2",
+        "grade": 5,
+        "topic": "Multiplication",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "A box has 24 bottles. How many bottles in 9 boxes?",
+        "options": {
+          "A": "196",
+          "B": "206",
+          "C": "216",
+          "D": "226"
+        },
+        "answer": "C",
+        "explanation": "24×9=216.",
+        "teacher_tip": "Use 24×10 minus one group of 24.",
+        "skills": [
+          "multiplication_with_scaling"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G5-MUL-002-FU3",
+        "grade": 5,
+        "topic": "Multiplication",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is larger: 19×6 or 12×10?",
+        "options": {
+          "A": "19×6",
+          "B": "12×10",
+          "C": "They are equal",
+          "D": "Not enough info"
+        },
+        "answer": "B",
+        "explanation": "19×6=114; 12×10=120 → 120 is larger.",
+        "teacher_tip": "Compute or estimate to compare.",
+        "skills": [
+          "estimation_and_comparison"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Great perseverance! Keep using place-value strategies to multiply accurately."
+    }
+  },
+  {
+    "question_id": "G5-DIV-002",
+    "grade": 5,
+    "topic": "Division",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "Find 157 ÷ 6.",
+    "options": {
+      "A": "25 remainde 5",
+      "B": "26 remainde 1",
+      "C": "27 remainde 3",
+      "D": "28 remainde 1"
+    },
+    "answer": "B",
+    "explanation": "6×26=156; 157−156=1 → 26 r1.",
+    "teacher_tip": "Use multiplication facts to find the quotient and remainder.",
+    "skills": [
+      "long_division_with_remainder"
+    ],
+    "bloom": [
+      "apply",
+      "analyze"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G5-DIV-002-FU1",
+        "grade": 5,
+        "topic": "Division",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "135 stickers are shared among 8 students. How many remain?",
+        "options": {
+          "A": "3",
+          "B": "5",
+          "C": "7",
+          "D": "Remainder 135"
+        },
+        "answer": "C",
+        "explanation": "8×16=128; remainder 7.",
+        "teacher_tip": "Multiply back to check your remainder.",
+        "skills": [
+          "division_with_remainders"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G5-DIV-002-FU2",
+        "grade": 5,
+        "topic": "Division",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "192 ÷ 12 = ?",
+        "options": {
+          "A": "14",
+          "B": "15",
+          "C": "16",
+          "D": "18"
+        },
+        "answer": "C",
+        "explanation": "12×16=192.",
+        "teacher_tip": "Use 12×8=96 then double.",
+        "skills": [
+          "division_with_known_facts"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G5-DIV-002-FU3",
+        "grade": 5,
+        "topic": "Division",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is greater: 200 ÷ 5 or 180 ÷ 4?",
+        "options": {
+          "A": "200 ÷ 5",
+          "B": "180 ÷ 4",
+          "C": "They are equal",
+          "D": "Cannot tell"
+        },
+        "answer": "B",
+        "explanation": "200÷5=40; 180÷4=45 → 45 is greater.",
+        "teacher_tip": "Compute both exactly for a fair comparison.",
+        "skills": [
+          "estimation_and_comparison"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice reasoning! Keep connecting division to multiplication to check your work."
+    }
+  },
+  {
+    "question_id": "G5-FM-002",
+    "grade": 5,
+    "topic": "Factors and Multiples",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "What is the prime factorization of 84?",
+    "options": {
+      "A": "2 × 2 × 3 × 7",
+      "B": "2 × 3 × 14",
+      "C": "3 × 4 × 7",
+      "D": "2 × 2 × 21"
+    },
+    "answer": "A",
+    "explanation": "84=2×42=2×2×21=2×2×3×7.",
+    "teacher_tip": "Use factor trees to break down numbers.",
+    "skills": [
+      "prime_factors"
+    ],
+    "bloom": [
+      "apply",
+      "analyze"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G5-FM-002-FU1",
+        "grade": 5,
+        "topic": "Factors and Multiples",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Which shows the prime factorization of 60?",
+        "options": {
+          "A": "2 × 2 × 3 × 5",
+          "B": "4 × 3 × 5",
+          "C": "2 × 30",
+          "D": "6 × 10"
+        },
+        "answer": "A",
+        "explanation": "60=2×2×3×5.",
+        "teacher_tip": "Replace composites with their prime factors.",
+        "skills": [
+          "prime_factors"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G5-FM-002-FU2",
+        "grade": 5,
+        "topic": "Factors and Multiples",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which number has more factors? 24 or 28?",
+        "options": {
+          "A": "24",
+          "B": "28",
+          "C": "They have the same",
+          "D": "Not sure"
+        },
+        "answer": "A",
+        "explanation": "24 has 8 factors; 28 has 6 factors.",
+        "teacher_tip": "List factor pairs (1×n, 2×n, …).",
+        "skills": [
+          "factors_counting"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G5-FM-002-FU3",
+        "grade": 5,
+        "topic": "Factors and Multiples",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "A coach arranges 36 players in equal rows with no one left over. Which row size is possible?",
+        "options": {
+          "A": "5",
+          "B": "6",
+          "C": "7",
+          "D": "11"
+        },
+        "answer": "B",
+        "explanation": "36 is divisible by 6.",
+        "teacher_tip": "Use divisibility to test each option quickly.",
+        "skills": [
+          "divisibility_rules"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Good analysis! Factor trees and divisibility rules are powerful tools."
+    }
+  },
+  {
+    "question_id": "G5-FRAC-002",
+    "grade": 5,
+    "topic": "Fractions",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "Find 3/8 + 2/8.",
+    "options": {
+      "A": "4/8",
+      "B": "5/8",
+      "C": "6/8",
+      "D": "7/8"
+    },
+    "answer": "B",
+    "explanation": "Add numerators: 3+2=5; denominator stays 8 → 5/8.",
+    "teacher_tip": "Like denominators → add the numerators only.",
+    "skills": [
+      "adding_like_denominators"
+    ],
+    "bloom": [
+      "apply",
+      "analyze"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G5-FRAC-002-FU1",
+        "grade": 5,
+        "topic": "Fractions",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Compute 5/12 − 2/12.",
+        "options": {
+          "A": "1/12",
+          "B": "2/12",
+          "C": "3/12",
+          "D": "7/12"
+        },
+        "answer": "C",
+        "explanation": "5−2=3; denominator 12 → 3/12 which simplifies to 1/4.",
+        "teacher_tip": "Subtract numerators for like denominators.",
+        "skills": [
+          "subtracting_like_denominators"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G5-FRAC-002-FU2",
+        "grade": 5,
+        "topic": "Fractions",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is greater: 5/8 or 3/4?",
+        "options": {
+          "A": "5/8",
+          "B": "3/4",
+          "C": "Equal",
+          "D": "Cannot compare"
+        },
+        "answer": "B",
+        "explanation": "3/4 = 6/8 > 5/8.",
+        "teacher_tip": "Convert to common denominators.",
+        "skills": [
+          "comparing_fractions"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G5-FRAC-002-FU3",
+        "grade": 5,
+        "topic": "Fractions",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "Sara ate 2/6 of a pizza and Ali ate 1/6. How much did they eat together?",
+        "options": {
+          "A": "1/6",
+          "B": "2/6",
+          "C": "3/6",
+          "D": "4/6"
+        },
+        "answer": "C",
+        "explanation": "2/6 + 1/6 = 3/6 = 1/2.",
+        "teacher_tip": "Add parts of the same whole.",
+        "skills": [
+          "adding_like_denominators"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice job! Keep lining up denominators and simplifying when possible."
+    }
+  },
+  {
+    "question_id": "G5-ALG-002",
+    "grade": 5,
+    "topic": "Algebraic Expressions and Equations",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "Solve 4x + 7 = 31.",
+    "options": {
+      "A": "5",
+      "B": "6",
+      "C": "7",
+      "D": "8"
+    },
+    "answer": "B",
+    "explanation": "4x = 31−7 = 24 → x = 6.",
+    "teacher_tip": "Undo addition first, then divide.",
+    "skills": [
+      "writing_equations",
+      "solving_one_step_two_step"
+    ],
+    "bloom": [
+      "apply",
+      "analyze"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G5-ALG-002-FU1",
+        "grade": 5,
+        "topic": "Algebraic Expressions and Equations",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Solve 3x − 5 = 16.",
+        "options": {
+          "A": "6",
+          "B": "7",
+          "C": "8",
+          "D": "9"
+        },
+        "answer": "B",
+        "explanation": "3x − 5 = 16 → 3x = 21 → x = 7.",
+        "teacher_tip": "Add 5 to both sides, then divide by 3.",
+        "skills": [
+          "solving_one_step_two_step"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G5-ALG-002-FU2",
+        "grade": 5,
+        "topic": "Algebraic Expressions and Equations",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "If x = 9, evaluate 2x − 11.",
+        "options": {
+          "A": "5",
+          "B": "6",
+          "C": "7",
+          "D": "8"
+        },
+        "answer": "C",
+        "explanation": "2×9 − 11 = 18 − 11 = 7.",
+        "teacher_tip": "Substitute carefully, then subtract.",
+        "skills": [
+          "evaluating_expressions"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G5-ALG-002-FU3",
+        "grade": 5,
+        "topic": "Algebraic Expressions and Equations",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "A number y is tripled and then 4 is added. The result is 25. What is y?",
+        "options": {
+          "A": "6",
+          "B": "7",
+          "C": "8",
+          "D": "9"
+        },
+        "answer": "B",
+        "explanation": "3y + 4 = 25 → 3y=21 → y=7.",
+        "teacher_tip": "Translate the words into an equation first.",
+        "skills": [
+          "writing_equations",
+          "solving_one_step_two_step"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Excellent! Keep solving step by step and checking by substitution."
+    }
+  },
+  {
+    "question_id": "G5-PROB-002",
+    "grade": 5,
+    "topic": "Statistics and Probability",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "estimation",
+    "stem": "A bag has 6 red, 3 blue, and 3 green marbles. What is P(red)?",
+    "options": {
+      "A": "1/3",
+      "B": "1/2",
+      "C": "3/6",
+      "D": "2/3"
+    },
+    "answer": "B",
+    "explanation": "Total 12; red 6 → 6/12=1/2.",
+    "teacher_tip": "Write favorable over total and simplify.",
+    "skills": [
+      "simple_probability"
+    ],
+    "bloom": [
+      "apply",
+      "analyze"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G5-PROB-002-FU1",
+        "grade": 5,
+        "topic": "Statistics and Probability",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "estimation",
+        "stem": "A die (1–6) is rolled. What is P(odd)?",
+        "options": {
+          "A": "1/6",
+          "B": "1/3",
+          "C": "1/2",
+          "D": "2/3"
+        },
+        "answer": "C",
+        "explanation": "Odd outcomes 1,3,5 → 3/6=1/2.",
+        "teacher_tip": "Count favorable outcomes.",
+        "skills": [
+          "simple_probability"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G5-PROB-002-FU2",
+        "grade": 5,
+        "topic": "Statistics and Probability",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "estimation",
+        "stem": "A spinner with 5 equal sections: 2 are red. What is P(red)?",
+        "options": {
+          "A": "1/5",
+          "B": "2/5",
+          "C": "3/5",
+          "D": "4/5"
+        },
+        "answer": "B",
+        "explanation": "2 out of 5 → 2/5.",
+        "teacher_tip": "Use fraction of favorable sectors.",
+        "skills": [
+          "simple_probability"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G5-PROB-002-FU3",
+        "grade": 5,
+        "topic": "Statistics and Probability",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is more likely on a fair die: rolling a 6 or rolling an even number?",
+        "options": {
+          "A": "Rolling a 6",
+          "B": "Rolling an even number",
+          "C": "Equally likely",
+          "D": "Not enough info"
+        },
+        "answer": "B",
+        "explanation": "P(6)=1/6; P(even)=3/6=1/2.",
+        "teacher_tip": "Compare probabilities as fractions.",
+        "skills": [
+          "simple_probability"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Well done! Express probabilities as simplified fractions."
+    }
+  },
+  {
+    "question_id": "G5-ADD-003",
+    "grade": 5,
+    "topic": "Addition and Subtraction",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "estimation",
+    "stem": "Estimate 2,987 + 1,456 to the nearest hundred.",
+    "options": {
+      "A": "4,300",
+      "B": "4,400",
+      "C": "4,500",
+      "D": "4,600"
+    },
+    "answer": "C",
+    "explanation": "Round: 2,987≈3,000 and 1,456≈1,500 → 3,000+1,500=4,500.",
+    "teacher_tip": "Round each number first, then add.",
+    "skills": [
+      "estimation_strategies"
+    ],
+    "bloom": [
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G5-ADD-003-FU1",
+        "grade": 5,
+        "topic": "Addition and Subtraction",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "A team traveled 1,248 km one month and 1,975 km the next. What is the exact total distance?",
+        "options": {
+          "A": "3,123 km",
+          "B": "3,223 km",
+          "C": "3,233 km",
+          "D": "3,243 km"
+        },
+        "answer": "B",
+        "explanation": "1,248 + 1,975 = 3,223.",
+        "teacher_tip": "Add ones, tens, hundreds, thousands carefully.",
+        "skills": [
+          "addition_with_regrouping"
+        ],
+        "bloom": [
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G5-ADD-003-FU2",
+        "grade": 5,
+        "topic": "Addition and Subtraction",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is closer to 1,000: 987 or 1,023?",
+        "options": {
+          "A": "987",
+          "B": "1,023",
+          "C": "Both equally close",
+          "D": "Neither"
+        },
+        "answer": "A",
+        "explanation": "987 is 13 from 1,000; 1,023 is 23 from 1,000. 987 is closer.",
+        "teacher_tip": "Find the absolute difference from 1,000.",
+        "skills": [
+          "estimation_and_comparison"
+        ],
+        "bloom": [
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G5-ADD-003-FU3",
+        "grade": 5,
+        "topic": "Addition and Subtraction",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "estimation",
+        "stem": "Which is the best estimate for 698 − 289?",
+        "options": {
+          "A": "300",
+          "B": "400",
+          "C": "500",
+          "D": "600"
+        },
+        "answer": "B",
+        "explanation": "Round to 700 − 300 ≈ 400.",
+        "teacher_tip": "Round to nearest hundred before subtracting.",
+        "skills": [
+          "estimation_strategies"
+        ],
+        "bloom": [
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Strong estimating! Check rounding decisions to refine your accuracy."
+    }
+  },
+  {
+    "question_id": "G5-MUL-003",
+    "grade": 5,
+    "topic": "Multiplication",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "Find 34 × 27.",
+    "options": {
+      "A": "888",
+      "B": "892",
+      "C": "918",
+      "D": "924"
+    },
+    "answer": "C",
+    "explanation": "34×27 = 34×(20+7)=680+238=918.",
+    "teacher_tip": "Use distributive (area) method.",
+    "skills": [
+      "two_digit_by_two_digit_multiplication"
+    ],
+    "bloom": [
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G5-MUL-003-FU1",
+        "grade": 5,
+        "topic": "Multiplication",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Compute 48 × 36.",
+        "options": {
+          "A": "1,648",
+          "B": "1,728",
+          "C": "1,736",
+          "D": "1,744"
+        },
+        "answer": "B",
+        "explanation": "48×36=(50−2)(36)=1800−72=1728.",
+        "teacher_tip": "Think 50×36 then subtract 2×36.",
+        "skills": [
+          "two_digit_by_two_digit_multiplication"
+        ],
+        "bloom": [
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G5-MUL-003-FU2",
+        "grade": 5,
+        "topic": "Multiplication",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "A rectangle is 23 cm by 19 cm. What is its area?",
+        "options": {
+          "A": "382 cm²",
+          "B": "399 cm²",
+          "C": "421 cm²",
+          "D": "437 cm²"
+        },
+        "answer": "D",
+        "explanation": "23×19 = 460 − 23 = 437 cm².",
+        "teacher_tip": "Use 20× then subtract one group.",
+        "skills": [
+          "area_multiplication"
+        ],
+        "bloom": [
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G5-MUL-003-FU3",
+        "grade": 5,
+        "topic": "Multiplication",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which product is greater: 29×14 or 31×13?",
+        "options": {
+          "A": "29×14",
+          "B": "31×13",
+          "C": "Equal",
+          "D": "Not sure"
+        },
+        "answer": "A",
+        "explanation": "29×14=406; 31×13=403.",
+        "teacher_tip": "Compute quickly using distributive property.",
+        "skills": [
+          "estimation_and_comparison"
+        ],
+        "bloom": [
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Excellent! Multi-step multiplication gets easier with structure—keep using area/distributive models."
+    }
+  },
+  {
+    "question_id": "G5-DIV-003",
+    "grade": 5,
+    "topic": "Division",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "Compute 672 ÷ 16.",
+    "options": {
+      "A": "38",
+      "B": "40",
+      "C": "41",
+      "D": "42"
+    },
+    "answer": "D",
+    "explanation": "16×42=672.",
+    "teacher_tip": "Use doubling/halving: 672÷16=(336÷8)=(168÷4)=42.",
+    "skills": [
+      "long_division"
+    ],
+    "bloom": [
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G5-DIV-003-FU1",
+        "grade": 5,
+        "topic": "Division",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "A rope 945 cm long is cut into 15 equal pieces. How long is each piece?",
+        "options": {
+          "A": "59 cm",
+          "B": "61 cm",
+          "C": "63 cm",
+          "D": "65 cm"
+        },
+        "answer": "C",
+        "explanation": "945 ÷ 15 = 63.",
+        "teacher_tip": "Use 15×10=150 and scale up logically.",
+        "skills": [
+          "long_division"
+        ],
+        "bloom": [
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G5-DIV-003-FU2",
+        "grade": 5,
+        "topic": "Division",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is larger: 528 ÷ 12 or 702 ÷ 18?",
+        "options": {
+          "A": "528 ÷ 12",
+          "B": "702 ÷ 18",
+          "C": "Equal",
+          "D": "Not sure"
+        },
+        "answer": "A",
+        "explanation": "528÷12=44; 702÷18=39.",
+        "teacher_tip": "Compute both exactly or reduce using factors.",
+        "skills": [
+          "estimation_and_comparison"
+        ],
+        "bloom": [
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G5-DIV-003-FU3",
+        "grade": 5,
+        "topic": "Division",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Find the missing number: ☐ × 24 = 816.",
+        "options": {
+          "A": "32",
+          "B": "34",
+          "C": "36",
+          "D": "38"
+        },
+        "answer": "B",
+        "explanation": "816 ÷ 24 = 34, so the missing number is 34.",
+        "teacher_tip": "Turn into a division problem.",
+        "skills": [
+          "inverse_operations"
+        ],
+        "bloom": [
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Great division thinking! Factor and simplify to make calculations friendlier."
+    }
+  },
+  {
+    "question_id": "G5-FM-003",
+    "grade": 5,
+    "topic": "Factors and Multiples",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "What is the least common multiple (LCM) of 12 and 18?",
+    "options": {
+      "A": "24",
+      "B": "30",
+      "C": "36",
+      "D": "48"
+    },
+    "answer": "C",
+    "explanation": "12=2²×3, 18=2×3² → LCM=2²×3²=36.",
+    "teacher_tip": "Use prime factorization to build the LCM.",
+    "skills": [
+      "common_multiples"
+    ],
+    "bloom": [
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G5-FM-003-FU1",
+        "grade": 5,
+        "topic": "Factors and Multiples",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which pair has LCM 40?",
+        "options": {
+          "A": "8 and 10",
+          "B": "5 and 6",
+          "C": "4 and 20",
+          "D": "10 and 12"
+        },
+        "answer": "A",
+        "explanation": "LCM(8,10)=40; LCM(4,20)=20.",
+        "teacher_tip": "Check multiples or use prime powers.",
+        "skills": [
+          "common_multiples"
+        ],
+        "bloom": [
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G5-FM-003-FU2",
+        "grade": 5,
+        "topic": "Factors and Multiples",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "Two buses arrive every 12 and 18 minutes. If both arrive now, in how many minutes will they arrive together again?",
+        "options": {
+          "A": "24",
+          "B": "30",
+          "C": "36",
+          "D": "48"
+        },
+        "answer": "C",
+        "explanation": "The next common time is the LCM = 36 minutes.",
+        "teacher_tip": "Common schedules are modeled by LCM.",
+        "skills": [
+          "common_multiples"
+        ],
+        "bloom": [
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G5-FM-003-FU3",
+        "grade": 5,
+        "topic": "Factors and Multiples",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Which is a common factor of 84 and 126?",
+        "options": {
+          "A": "6",
+          "B": "7",
+          "C": "14",
+          "D": "All of these"
+        },
+        "answer": "D",
+        "explanation": "84 and 126 are divisible by 6, 7, and 14.",
+        "teacher_tip": "List factors or use prime factorizations.",
+        "skills": [
+          "factors_gcf"
+        ],
+        "bloom": [
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Super! LCM and GCF make real problems much easier—keep practicing."
+    }
+  },
+  {
+    "question_id": "G5-FRAC-003",
+    "grade": 5,
+    "topic": "Fractions",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "Compute 1/2 + 1/3.",
+    "options": {
+      "A": "5/6",
+      "B": "2/5",
+      "C": "3/5",
+      "D": "4/6"
+    },
+    "answer": "A",
+    "explanation": "Common denominator 6: 3/6 + 2/6 = 5/6.",
+    "teacher_tip": "Find the least common denominator first.",
+    "skills": [
+      "adding_unlike_denominators"
+    ],
+    "bloom": [
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G5-FRAC-003-FU1",
+        "grade": 5,
+        "topic": "Fractions",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Subtract 5/6 − 1/4.",
+        "options": {
+          "A": "7/12",
+          "B": "11/24",
+          "C": "13/24",
+          "D": "19/24"
+        },
+        "answer": "A",
+        "explanation": "LCD(6,4)=12: 5/6=10/12; 1/4=3/12; 10/12−3/12=7/12.",
+        "teacher_tip": "Use the least common denominator.",
+        "skills": [
+          "subtracting_unlike_denominators"
+        ],
+        "bloom": [
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G5-FRAC-003-FU2",
+        "grade": 5,
+        "topic": "Fractions",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is greater: 7/12 or 2/3?",
+        "options": {
+          "A": "7/12",
+          "B": "2/3",
+          "C": "Equal",
+          "D": "Cannot compare"
+        },
+        "answer": "B",
+        "explanation": "2/3 = 8/12 > 7/12.",
+        "teacher_tip": "Compare with the same denominator.",
+        "skills": [
+          "comparing_fractions"
+        ],
+        "bloom": [
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G5-FRAC-003-FU3",
+        "grade": 5,
+        "topic": "Fractions",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "Mona used 3/8 of a ribbon for a bow and 1/4 for a tag. What fraction of the ribbon did she use in total?",
+        "options": {
+          "A": "5/8",
+          "B": "7/8",
+          "C": "1/2",
+          "D": "3/4"
+        },
+        "answer": "A",
+        "explanation": "1/4 = 2/8; 3/8 + 2/8 = 5/8.",
+        "teacher_tip": "Convert to a common denominator before adding.",
+        "skills": [
+          "adding_unlike_denominators"
+        ],
+        "bloom": [
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Great fraction sense! Always find common denominators and simplify your result."
+    }
+  },
+  {
+    "question_id": "G5-ALG-003",
+    "grade": 5,
+    "topic": "Algebraic Expressions and Equations",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "real_life",
+    "stem": "Twice a number minus 9 equals 25. What is the number?",
+    "options": {
+      "A": "14",
+      "B": "16",
+      "C": "17",
+      "D": "18"
+    },
+    "answer": "C",
+    "explanation": "2n − 9 = 25 → 2n = 34 → n = 17.",
+    "teacher_tip": "Form the equation, then solve step by step.",
+    "skills": [
+      "writing_equations",
+      "solving_one_step_two_step"
+    ],
+    "bloom": [
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G5-ALG-003-FU1",
+        "grade": 5,
+        "topic": "Algebraic Expressions and Equations",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Evaluate 2(x + 4) when x = 9.",
+        "options": {
+          "A": "22",
+          "B": "24",
+          "C": "26",
+          "D": "28"
+        },
+        "answer": "C",
+        "explanation": "x+4=13; 2×13=26.",
+        "teacher_tip": "Add inside parentheses first.",
+        "skills": [
+          "evaluating_expressions"
+        ],
+        "bloom": [
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G5-ALG-003-FU2",
+        "grade": 5,
+        "topic": "Algebraic Expressions and Equations",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Solve 5y + 12 = 2y + 33.",
+        "options": {
+          "A": "6",
+          "B": "7",
+          "C": "8",
+          "D": "9"
+        },
+        "answer": "B",
+        "explanation": "5y−2y = 33−12 → 3y=21 → y=7.",
+        "teacher_tip": "Collect like terms on both sides.",
+        "skills": [
+          "solving_one_step_two_step"
+        ],
+        "bloom": [
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G5-ALG-003-FU3",
+        "grade": 5,
+        "topic": "Algebraic Expressions and Equations",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is greater when x=4: x²+3x or 5x+6?",
+        "options": {
+          "A": "x²+3x",
+          "B": "5x+6",
+          "C": "Equal",
+          "D": "Cannot compare"
+        },
+        "answer": "A",
+        "explanation": "x²+3x=16+12=28; 5x+6=20+6=26 → first is greater.",
+        "teacher_tip": "Evaluate both expressions before comparing.",
+        "skills": [
+          "evaluating_expressions"
+        ],
+        "bloom": [
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Impressive algebra! Translate words to equations and check by substitution."
+    }
+  },
+  {
+    "question_id": "G5-STAT-003",
+    "grade": 5,
+    "topic": "Statistics and Probability",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "real_life",
+    "stem": "Heights (cm) of 5 plants: 18, 21, 17, 23, 21. What is the median height?",
+    "options": {
+      "A": "18",
+      "B": "21",
+      "C": "20",
+      "D": "23"
+    },
+    "answer": "B",
+    "explanation": "Order: 17,18,21,21,23 → middle is 21.",
+    "teacher_tip": "Sort the data, then find the middle value.",
+    "skills": [
+      "data_interpretation"
+    ],
+    "bloom": [
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G5-STAT-003-FU1",
+        "grade": 5,
+        "topic": "Statistics and Probability",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which set has a larger range? A: 3, 7, 9, 10 or B: 2, 5, 11, 12",
+        "options": {
+          "A": "Set A",
+          "B": "Set B",
+          "C": "Equal",
+          "D": "Cannot tell"
+        },
+        "answer": "B",
+        "explanation": "Range A=10−3=7; Range B=12−2=10.",
+        "teacher_tip": "Range = max − min.",
+        "skills": [
+          "data_interpretation"
+        ],
+        "bloom": [
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G5-STAT-003-FU2",
+        "grade": 5,
+        "topic": "Statistics and Probability",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "A class has numbers: 4, 7, 8, 9, 12. If 12 changes to 20, what happens to the mean?",
+        "options": {
+          "A": "Increases",
+          "B": "Decreases",
+          "C": "Stays the same",
+          "D": "Cannot tell"
+        },
+        "answer": "A",
+        "explanation": "Total increases, so mean increases.",
+        "teacher_tip": "Mean changes in the same direction as the total.",
+        "skills": [
+          "data_interpretation"
+        ],
+        "bloom": [
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G5-STAT-003-FU3",
+        "grade": 5,
+        "topic": "Statistics and Probability",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is more representative for 2,2,2,2,10: mean or median?",
+        "options": {
+          "A": "Mean",
+          "B": "Median",
+          "C": "Both equal",
+          "D": "Neither"
+        },
+        "answer": "B",
+        "explanation": "Median is 2 (resistant to outliers); mean is pulled up by 10.",
+        "teacher_tip": "Think about outliers and resistance.",
+        "skills": [
+          "data_interpretation"
+        ],
+        "bloom": [
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Great insight! Median and range help summarize data—keep exploring their meaning."
+    }
+  }
+]

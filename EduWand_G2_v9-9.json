@@ -1,0 +1,2309 @@
+[
+  {
+    "question_id": "G2T1-E-001",
+    "grade": 2,
+    "topic": "Place Value up to 100",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "How many tens are in 46?",
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "6"
+    },
+    "answer": "B",
+    "explanation": "46 has 4 tens and 6 ones.",
+    "teacher_tip": "Use the tens digit to count tens. For 46, the first digit shows the tens.",
+    "skills": [
+      "tens_and_ones",
+      "number_structure"
+    ],
+    "bloom": [
+      "remember",
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G2T1-E-001-FU1",
+        "grade": 2,
+        "topic": "Place Value up to 100",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "How many tens are in 32?",
+        "options": {
+          "A": "2",
+          "B": "3",
+          "C": "4",
+          "D": "5"
+        },
+        "answer": "B",
+        "explanation": "32 has 3 tens and 2 ones.",
+        "teacher_tip": "Use the tens digit to count tens. For 32, the first digit shows the tens.",
+        "skills": [
+          "tens_and_ones",
+          "number_structure"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G2T1-E-001-FU2",
+        "grade": 2,
+        "topic": "Place Value up to 100",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "How many ones are in 58?",
+        "options": {
+          "A": "5",
+          "B": "8",
+          "C": "50",
+          "D": "58"
+        },
+        "answer": "B",
+        "explanation": "The ones digit is 8.",
+        "teacher_tip": "Use the ones digit to count ones. For 58, the last digit shows the ones.",
+        "skills": [
+          "tens_and_ones",
+          "number_structure"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G2T1-E-001-FU3",
+        "grade": 2,
+        "topic": "Place Value up to 100",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which shows 20?",
+        "options": {
+          "A": "2 tens",
+          "B": "20 ones",
+          "C": "1 ten and 10 ones",
+          "D": "All of these"
+        },
+        "answer": "D",
+        "explanation": "All represent 20.",
+        "teacher_tip": "Different forms can have the same value. Match tens and ones that make the target number.",
+        "skills": [
+          "tens_and_ones",
+          "number_structure"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice try! A little review will help. Come back when you’re ready — you can do it!"
+    }
+  },
+  {
+    "question_id": "G2T1-M-001",
+    "grade": 2,
+    "topic": "Place Value up to 100",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "compare_order",
+    "stem": "Which number is between 61 and 66?",
+    "options": {
+      "A": "60",
+      "B": "64",
+      "C": "67",
+      "D": "70"
+    },
+    "answer": "B",
+    "explanation": "64 is between 61 and 66.",
+    "teacher_tip": "Think of a number line: the answer must be greater than the first number and less than the second.",
+    "skills": [
+      "tens_and_ones",
+      "number_structure"
+    ],
+    "bloom": [
+      "apply",
+      "analyze"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G2T1-M-001-FU1",
+        "grade": 2,
+        "topic": "Place Value up to 100",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which number is between 48 and 52?",
+        "options": {
+          "A": "53",
+          "B": "47",
+          "C": "50",
+          "D": "55"
+        },
+        "answer": "C",
+        "explanation": "50 is between 48 and 52.",
+        "teacher_tip": "Think of a number line: the answer must be greater than the first number and less than the second.",
+        "skills": [
+          "tens_and_ones",
+          "number_structure"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G2T1-M-001-FU2",
+        "grade": 2,
+        "topic": "Place Value up to 100",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which number is greater?",
+        "options": {
+          "A": "45",
+          "B": "54",
+          "C": "44",
+          "D": "39"
+        },
+        "answer": "B",
+        "explanation": "54 is the greatest.",
+        "teacher_tip": "Compare tens first; if tens are the same, compare ones..",
+        "skills": [
+          "tens_and_ones",
+          "number_structure"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G2T1-M-001-FU3",
+        "grade": 2,
+        "topic": "Place Value up to 100",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Which number makes 60 when added to 5 tens?",
+        "options": {
+          "A": "10",
+          "B": "20",
+          "C": "5",
+          "D": "60"
+        },
+        "answer": "A",
+        "explanation": "5 tens = 50; 50 + 10 = 60.",
+        "teacher_tip": "Translate 5 tens to 50, then find the add-on that makes 60.",
+        "skills": [
+          "tens_and_ones",
+          "number_structure"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice try! A little review will help. Come back when you’re ready — you can do it!"
+    }
+  },
+  {
+    "question_id": "G2T1-H-001",
+    "grade": 2,
+    "topic": "Place Value up to 100",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "estimation",
+    "stem": "Which is closest to 100?",
+    "options": {
+      "A": "96",
+      "B": "88",
+      "C": "70",
+      "D": "56"
+    },
+    "answer": "A",
+    "explanation": "96 is nearest to 100.",
+    "teacher_tip": "Find the distance to 100 for each option; the smallest distance is closest. For example, compare the distance from 100 and 96.",
+    "skills": [
+      "tens_and_ones",
+      "number_structure"
+    ],
+    "bloom": [
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G2T1-H-001-FU1",
+        "grade": 2,
+        "topic": "Place Value up to 100",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "estimation",
+        "stem": "Which is closest to 100?",
+        "options": {
+          "A": "92",
+          "B": "85",
+          "C": "60",
+          "D": "50"
+        },
+        "answer": "A",
+        "explanation": "92 is closest to 100.",
+        "teacher_tip": "Find the distance to 100 for each option; the smallest distance is closest. For example, compare the distance from 100 and 92.",
+        "skills": [
+          "tens_and_ones",
+          "number_structure"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G2T1-H-001-FU2",
+        "grade": 2,
+        "topic": "Place Value up to 100",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "estimation",
+        "stem": "Which is closest to 100?",
+        "options": {
+          "A": "81",
+          "B": "99",
+          "C": "72",
+          "D": "64"
+        },
+        "answer": "B",
+        "explanation": "99 is closest to 100.",
+        "teacher_tip": "Find the distance to 100 for each option; the smallest distance is closest. For example, compare the distance from 100 and 81.",
+        "skills": [
+          "tens_and_ones",
+          "number_structure"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G2T1-H-001-FU3",
+        "grade": 2,
+        "topic": "Place Value up to 100",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which is closer to 100: 94 or 89?",
+        "options": {
+          "A": "94",
+          "B": "89",
+          "C": "Both the same",
+          "D": "Neither"
+        },
+        "answer": "A",
+        "explanation": "94 is 6 away; 89 is 11 away.",
+        "teacher_tip": "Find the distance to 100 for each option; the smallest distance is closest.",
+        "skills": [
+          "tens_and_ones",
+          "number_structure"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice try! A little review will help. Come back when you’re ready — you can do it!"
+    }
+  },
+  {
+    "question_id": "G2T2-E-001",
+    "grade": 2,
+    "topic": "Addition Strategies",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "Find the sum: 8 + 2",
+    "options": {
+      "A": "9",
+      "B": "10",
+      "C": "11",
+      "D": "12"
+    },
+    "answer": "B",
+    "explanation": "8 + 2 = 10.",
+    "teacher_tip": "Look for make‑ten facts (like 8+2=10), then add exactly.",
+    "skills": [
+      "mental_math",
+      "fact_fluency"
+    ],
+    "bloom": [
+      "remember",
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G2T2-E-001-FU1",
+        "grade": 2,
+        "topic": "Addition Strategies",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Find the sum: 7 + 3",
+        "options": {
+          "A": "9",
+          "B": "10",
+          "C": "11",
+          "D": "12"
+        },
+        "answer": "B",
+        "explanation": "7 + 3 = 10.",
+        "teacher_tip": "Look for make‑ten facts (like 8+2=10), then add exactly.",
+        "skills": [
+          "mental_math",
+          "fact_fluency"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G2T2-E-001-FU2",
+        "grade": 2,
+        "topic": "Addition Strategies",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "You have 7 balloons and get 2 more. How many now?",
+        "options": {
+          "A": "8",
+          "B": "9",
+          "C": "10",
+          "D": "11"
+        },
+        "answer": "B",
+        "explanation": "7 + 2 = 9.",
+        "teacher_tip": "Use a quick picture or your fingers to add.",
+        "skills": [
+          "mental_math",
+          "fact_fluency"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G2T2-E-001-FU3",
+        "grade": 2,
+        "topic": "Addition Strategies",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Find the sum: 6 + 4",
+        "options": {
+          "A": "9",
+          "B": "10",
+          "C": "11",
+          "D": "12"
+        },
+        "answer": "B",
+        "explanation": "6 + 4 = 10.",
+        "teacher_tip": "Look for make‑ten facts (like 8+2=10), then add exactly.",
+        "skills": [
+          "mental_math",
+          "fact_fluency"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice try! A little review will help. Come back when you’re ready — you can do it!"
+    }
+  },
+  {
+    "question_id": "G2T2-M-001",
+    "grade": 2,
+    "topic": "Addition Strategies",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "Add mentally: 29 + 3",
+    "options": {
+      "A": "31",
+      "B": "32",
+      "C": "33",
+      "D": "34"
+    },
+    "answer": "B",
+    "explanation": "29 + 3 = 32 (make 30, then add 2).",
+    "teacher_tip": "Jump to the next ten, then add what is left (tens and ones).",
+    "skills": [
+      "mental_math",
+      "fact_fluency"
+    ],
+    "bloom": [
+      "apply",
+      "analyze"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G2T2-M-001-FU1",
+        "grade": 2,
+        "topic": "Addition Strategies",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Add mentally: 29 + 2",
+        "options": {
+          "A": "31",
+          "B": "30",
+          "C": "32",
+          "D": "33"
+        },
+        "answer": "A",
+        "explanation": "29 + 2 = 31.",
+        "teacher_tip": "Jump to the next ten, then add what is left (tens and ones).",
+        "skills": [
+          "mental_math",
+          "fact_fluency"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G2T2-M-001-FU2",
+        "grade": 2,
+        "topic": "Addition Strategies",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Add mentally: 28 + 4",
+        "options": {
+          "A": "31",
+          "B": "32",
+          "C": "33",
+          "D": "34"
+        },
+        "answer": "B",
+        "explanation": "28 + 4 = 32.",
+        "teacher_tip": "Jump to the next ten, then add what is left (tens and ones).",
+        "skills": [
+          "mental_math",
+          "fact_fluency"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G2T2-M-001-FU3",
+        "grade": 2,
+        "topic": "Addition Strategies",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Add mentally: 17 + 5",
+        "options": {
+          "A": "21",
+          "B": "22",
+          "C": "23",
+          "D": "24"
+        },
+        "answer": "B",
+        "explanation": "17 + 5 = 22.",
+        "teacher_tip": "Jump to the next ten, then add what is left (tens and ones).",
+        "skills": [
+          "mental_math",
+          "fact_fluency"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice try! A little review will help. Come back when you’re ready — you can do it!"
+    }
+  },
+  {
+    "question_id": "G2T2-H-001",
+    "grade": 2,
+    "topic": "Addition Strategies",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "What is 39 + 6 in your head?",
+    "options": {
+      "A": "45",
+      "B": "46",
+      "C": "47",
+      "D": "48"
+    },
+    "answer": "A",
+    "explanation": "39 + 6 = 45 (make 40, then add 5).",
+    "teacher_tip": "Jump to the next ten, then add what is left (tens and ones).",
+    "skills": [
+      "mental_math",
+      "fact_fluency"
+    ],
+    "bloom": [
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G2T2-H-001-FU1",
+        "grade": 2,
+        "topic": "Addition Strategies",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Add mentally: 38 + 6",
+        "options": {
+          "A": "43",
+          "B": "44",
+          "C": "45",
+          "D": "46"
+        },
+        "answer": "B",
+        "explanation": "38 + 6 = 44.",
+        "teacher_tip": "Jump to the next ten, then add what is left (tens and ones).",
+        "skills": [
+          "mental_math",
+          "fact_fluency"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G2T2-H-001-FU2",
+        "grade": 2,
+        "topic": "Addition Strategies",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Add mentally: 25 + 10",
+        "options": {
+          "A": "30",
+          "B": "35",
+          "C": "40",
+          "D": "45"
+        },
+        "answer": "B",
+        "explanation": "25 + 10 = 35.",
+        "teacher_tip": "Jump to the next ten, then add what is left (tens and ones).",
+        "skills": [
+          "mental_math",
+          "fact_fluency"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G2T2-H-001-FU3",
+        "grade": 2,
+        "topic": "Addition Strategies",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Add mentally: 46 + 9",
+        "options": {
+          "A": "50",
+          "B": "53",
+          "C": "55",
+          "D": "56"
+        },
+        "answer": "C",
+        "explanation": "46 + 9 = 55.",
+        "teacher_tip": "Jump to the next ten, then add what is left (tens and ones).",
+        "skills": [
+          "mental_math",
+          "fact_fluency"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice try! A little review will help. Come back when you’re ready — you can do it!"
+    }
+  },
+  {
+    "question_id": "G2T3-E-001",
+    "grade": 2,
+    "topic": "Subtraction Strategies",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "Subtract: 13 − 5",
+    "options": {
+      "A": "7",
+      "B": "8",
+      "C": "9",
+      "D": "10"
+    },
+    "answer": "B",
+    "explanation": "13 − 5 = 8.",
+    "teacher_tip": "Subtract ones first, then tens. Count back or borrow if needed.",
+    "skills": [
+      "mental_math",
+      "fact_fluency"
+    ],
+    "bloom": [
+      "remember",
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G2T3-E-001-FU1",
+        "grade": 2,
+        "topic": "Subtraction Strategies",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Subtract: 12 − 4",
+        "options": {
+          "A": "8",
+          "B": "7",
+          "C": "9",
+          "D": "10"
+        },
+        "answer": "A",
+        "explanation": "12 − 4 = 8.",
+        "teacher_tip": "Subtract ones first, then tens. Count back or borrow if needed.",
+        "skills": [
+          "mental_math",
+          "fact_fluency"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G2T3-E-001-FU2",
+        "grade": 2,
+        "topic": "Subtraction Strategies",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Subtract: 15 − 6",
+        "options": {
+          "A": "8",
+          "B": "9",
+          "C": "10",
+          "D": "11"
+        },
+        "answer": "B",
+        "explanation": "15 − 6 = 9.",
+        "teacher_tip": "Subtract ones first, then tens. Count back or borrow if needed.",
+        "skills": [
+          "mental_math",
+          "fact_fluency"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G2T3-E-001-FU3",
+        "grade": 2,
+        "topic": "Subtraction Strategies",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Subtract: 11 − 3",
+        "options": {
+          "A": "7",
+          "B": "8",
+          "C": "9",
+          "D": "10"
+        },
+        "answer": "B",
+        "explanation": "11 − 3 = 8.",
+        "teacher_tip": "Subtract ones first, then tens. Count back or borrow if needed.",
+        "skills": [
+          "mental_math",
+          "fact_fluency"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice try! A little review will help. Come back when you’re ready — you can do it!"
+    }
+  },
+  {
+    "question_id": "G2T3-M-001",
+    "grade": 2,
+    "topic": "Subtraction Strategies",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "real_life",
+    "stem": "You had 24 apples and gave away 7. How many left?",
+    "options": {
+      "A": "17",
+      "B": "16",
+      "C": "18",
+      "D": "19"
+    },
+    "answer": "A",
+    "explanation": "24 − 7 = 17.",
+    "teacher_tip": "Turn the story into an equation, then subtract ones and tens.",
+    "skills": [
+      "mental_math",
+      "fact_fluency"
+    ],
+    "bloom": [
+      "apply",
+      "analyze"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G2T3-M-001-FU1",
+        "grade": 2,
+        "topic": "Subtraction Strategies",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "You had 30 stickers and gave away 8. How many left?",
+        "options": {
+          "A": "21",
+          "B": "22",
+          "C": "23",
+          "D": "24"
+        },
+        "answer": "B",
+        "explanation": "30 − 8 = 22.",
+        "teacher_tip": "Turn the story into an equation, then subtract ones and tens.",
+        "skills": [
+          "mental_math",
+          "fact_fluency"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G2T3-M-001-FU2",
+        "grade": 2,
+        "topic": "Subtraction Strategies",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "There are 25 balloons, 6 popped. How many left?",
+        "options": {
+          "A": "17",
+          "B": "19",
+          "C": "20",
+          "D": "21"
+        },
+        "answer": "B",
+        "explanation": "25 − 6 = 19.",
+        "teacher_tip": "Turn the story into an equation, then subtract ones and tens.",
+        "skills": [
+          "mental_math",
+          "fact_fluency"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G2T3-M-001-FU3",
+        "grade": 2,
+        "topic": "Subtraction Strategies",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "real_life",
+        "stem": "You had 40 marbles and lost 9. How many left?",
+        "options": {
+          "A": "29",
+          "B": "30",
+          "C": "31",
+          "D": "32"
+        },
+        "answer": "C",
+        "explanation": "40 − 9 = 31.",
+        "teacher_tip": "Turn the story into an equation, then subtract ones and tens.",
+        "skills": [
+          "mental_math",
+          "fact_fluency"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice try! A little review will help. Come back when you’re ready — you can do it!"
+    }
+  },
+  {
+    "question_id": "G2T3-H-001",
+    "grade": 2,
+    "topic": "Subtraction Strategies",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "estimation",
+    "stem": "Best estimate for 53 − 19 is:",
+    "options": {
+      "A": "20",
+      "B": "30",
+      "C": "40",
+      "D": "50"
+    },
+    "answer": "B",
+    "explanation": "Round: 50 − 20 ≈ 30.",
+    "teacher_tip": "Round each number to a friendly ten, subtract, then check if the estimate makes sense.",
+    "skills": [
+      "mental_math",
+      "fact_fluency"
+    ],
+    "bloom": [
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G2T3-H-001-FU1",
+        "grade": 2,
+        "topic": "Subtraction Strategies",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "estimation",
+        "stem": "Best estimate for 64 − 21 is:",
+        "options": {
+          "A": "20",
+          "B": "30",
+          "C": "40",
+          "D": "50"
+        },
+        "answer": "C",
+        "explanation": "≈ 60 − 20 = 40.",
+        "teacher_tip": "Round each number to a friendly ten, subtract, then check if the estimate makes sense.",
+        "skills": [
+          "mental_math",
+          "fact_fluency"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G2T3-H-001-FU2",
+        "grade": 2,
+        "topic": "Subtraction Strategies",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "estimation",
+        "stem": "Best estimate for 80 − 18 is:",
+        "options": {
+          "A": "50",
+          "B": "60",
+          "C": "70",
+          "D": "80"
+        },
+        "answer": "B",
+        "explanation": "≈ 80 − 20 = 60.",
+        "teacher_tip": "Round each number to a friendly ten, subtract, then check if the estimate makes sense.",
+        "skills": [
+          "mental_math",
+          "fact_fluency"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G2T3-H-001-FU3",
+        "grade": 2,
+        "topic": "Subtraction Strategies",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "estimation",
+        "stem": "Best estimate for 68 − 29 is:",
+        "options": {
+          "A": "30",
+          "B": "40",
+          "C": "50",
+          "D": "60"
+        },
+        "answer": "B",
+        "explanation": "≈ 70 − 30 = 40.",
+        "teacher_tip": "Round each number to a friendly ten, subtract, then check if the estimate makes sense.",
+        "skills": [
+          "mental_math",
+          "fact_fluency"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice try! A little review will help. Come back when you’re ready — you can do it!"
+    }
+  },
+  {
+    "question_id": "G2T4-E-001",
+    "grade": 2,
+    "topic": "Adding Two-Digit Numbers",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "Add: 14 + 15",
+    "options": {
+      "A": "28",
+      "B": "29",
+      "C": "30",
+      "D": "31"
+    },
+    "answer": "B",
+    "explanation": "14 + 15 = 29.",
+    "teacher_tip": "Add ones first and regroup if they make 10 or more, then add the tens.",
+    "skills": [
+      "column_addition",
+      "regrouping"
+    ],
+    "bloom": [
+      "remember",
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G2T4-E-001-FU1",
+        "grade": 2,
+        "topic": "Adding Two-Digit Numbers",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Add: 12 + 16",
+        "options": {
+          "A": "27",
+          "B": "28",
+          "C": "29",
+          "D": "30"
+        },
+        "answer": "B",
+        "explanation": "12 + 16 = 28.",
+        "teacher_tip": "Add ones first and regroup if they make 10 or more, then add the tens.",
+        "skills": [
+          "column_addition",
+          "regrouping"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G2T4-E-001-FU2",
+        "grade": 2,
+        "topic": "Adding Two-Digit Numbers",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Add: 13 + 17",
+        "options": {
+          "A": "29",
+          "B": "30",
+          "C": "31",
+          "D": "32"
+        },
+        "answer": "B",
+        "explanation": "13 + 17 = 30.",
+        "teacher_tip": "Add ones first and regroup if they make 10 or more, then add the tens.",
+        "skills": [
+          "column_addition",
+          "regrouping"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G2T4-E-001-FU3",
+        "grade": 2,
+        "topic": "Adding Two-Digit Numbers",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Add: 10 + 19",
+        "options": {
+          "A": "28",
+          "B": "29",
+          "C": "30",
+          "D": "31"
+        },
+        "answer": "B",
+        "explanation": "10 + 19 = 29.",
+        "teacher_tip": "Add ones first and regroup if they make 10 or more, then add the tens.",
+        "skills": [
+          "column_addition",
+          "regrouping"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice try! A little review will help. Come back when you’re ready — you can do it!"
+    }
+  },
+  {
+    "question_id": "G2T4-M-001",
+    "grade": 2,
+    "topic": "Adding Two-Digit Numbers",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "Add: 27 + 34",
+    "options": {
+      "A": "59",
+      "B": "61",
+      "C": "62",
+      "D": "63"
+    },
+    "answer": "B",
+    "explanation": "27 + 34 = 61.",
+    "teacher_tip": "Add ones first and regroup if they make 10 or more, then add the tens.",
+    "skills": [
+      "column_addition",
+      "regrouping"
+    ],
+    "bloom": [
+      "apply",
+      "analyze"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G2T4-M-001-FU1",
+        "grade": 2,
+        "topic": "Adding Two-Digit Numbers",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Add: 25 + 28",
+        "options": {
+          "A": "52",
+          "B": "53",
+          "C": "54",
+          "D": "55"
+        },
+        "answer": "B",
+        "explanation": "25 + 28 = 53.",
+        "teacher_tip": "Add ones first and regroup if they make 10 or more, then add the tens.",
+        "skills": [
+          "column_addition",
+          "regrouping"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G2T4-M-001-FU2",
+        "grade": 2,
+        "topic": "Adding Two-Digit Numbers",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Add: 39 + 21",
+        "options": {
+          "A": "58",
+          "B": "59",
+          "C": "60",
+          "D": "61"
+        },
+        "answer": "C",
+        "explanation": "39 + 21 = 60.",
+        "teacher_tip": "Add ones first and regroup if they make 10 or more, then add the tens.",
+        "skills": [
+          "column_addition",
+          "regrouping"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G2T4-M-001-FU3",
+        "grade": 2,
+        "topic": "Adding Two-Digit Numbers",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Add: 46 + 24",
+        "options": {
+          "A": "68",
+          "B": "69",
+          "C": "70",
+          "D": "71"
+        },
+        "answer": "C",
+        "explanation": "46 + 24 = 70.",
+        "teacher_tip": "Add ones first and regroup if they make 10 or more, then add the tens.",
+        "skills": [
+          "column_addition",
+          "regrouping"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice try! A little review will help. Come back when you’re ready — you can do it!"
+    }
+  },
+  {
+    "question_id": "G2T4-H-001",
+    "grade": 2,
+    "topic": "Adding Two-Digit Numbers",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "Which is the correct total for 58 + 37?",
+    "options": {
+      "A": "94",
+      "B": "95",
+      "C": "96",
+      "D": "97"
+    },
+    "answer": "B",
+    "explanation": "58 + 37 = 95.",
+    "teacher_tip": "Add ones first and regroup if they make 10 or more, then add the tens.",
+    "skills": [
+      "column_addition",
+      "regrouping"
+    ],
+    "bloom": [
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G2T4-H-001-FU1",
+        "grade": 2,
+        "topic": "Adding Two-Digit Numbers",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Which is the correct total for 63 + 29?",
+        "options": {
+          "A": "90",
+          "B": "91",
+          "C": "92",
+          "D": "93"
+        },
+        "answer": "C",
+        "explanation": "63 + 29 = 92.",
+        "teacher_tip": "Add ones first and regroup if they make 10 or more, then add the tens.",
+        "skills": [
+          "column_addition",
+          "regrouping"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G2T4-H-001-FU2",
+        "grade": 2,
+        "topic": "Adding Two-Digit Numbers",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Which is the correct total for 47 + 48?",
+        "options": {
+          "A": "93",
+          "B": "94",
+          "C": "95",
+          "D": "96"
+        },
+        "answer": "C",
+        "explanation": "47 + 48 = 95.",
+        "teacher_tip": "Add ones first and regroup if they make 10 or more, then add the tens.",
+        "skills": [
+          "column_addition",
+          "regrouping"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G2T4-H-001-FU3",
+        "grade": 2,
+        "topic": "Adding Two-Digit Numbers",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "estimation",
+        "stem": "Best estimate for 38 + 28 is:",
+        "options": {
+          "A": "50",
+          "B": "60",
+          "C": "70",
+          "D": "90"
+        },
+        "answer": "C",
+        "explanation": "≈ 40 + 30 = 70.",
+        "teacher_tip": "Round both addends to the nearest ten to estimate, then check with exact addition.",
+        "skills": [
+          "column_addition",
+          "regrouping"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice try! A little review will help. Come back when you’re ready — you can do it!"
+    }
+  },
+  {
+    "question_id": "G2T5-E-001",
+    "grade": 2,
+    "topic": "Subtracting Two-Digit Numbers",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "Subtract: 19 − 13",
+    "options": {
+      "A": "6",
+      "B": "5",
+      "C": "7",
+      "D": "8"
+    },
+    "answer": "A",
+    "explanation": "19 − 13 = 6.",
+    "teacher_tip": "Subtract ones first; if there aren’t enough ones, borrow from the tens. Then subtract the tens and check with addition.",
+    "skills": [
+      "column_subtraction",
+      "borrowing"
+    ],
+    "bloom": [
+      "remember",
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G2T5-E-001-FU1",
+        "grade": 2,
+        "topic": "Subtracting Two-Digit Numbers",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Subtract: 18 − 12",
+        "options": {
+          "A": "5",
+          "B": "6",
+          "C": "7",
+          "D": "8"
+        },
+        "answer": "B",
+        "explanation": "18 − 12 = 6.",
+        "teacher_tip": "Subtract ones first; if there aren’t enough ones, borrow from the tens. Then subtract the tens and check with addition.",
+        "skills": [
+          "column_subtraction",
+          "borrowing"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G2T5-E-001-FU2",
+        "grade": 2,
+        "topic": "Subtracting Two-Digit Numbers",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Subtract: 18 − 11",
+        "options": {
+          "A": "5",
+          "B": "6",
+          "C": "7",
+          "D": "8"
+        },
+        "answer": "C",
+        "explanation": "18 − 11 = 7.",
+        "teacher_tip": "Subtract ones first; if there aren’t enough ones, borrow from the tens. Then subtract the tens and check with addition.",
+        "skills": [
+          "column_subtraction",
+          "borrowing"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G2T5-E-001-FU3",
+        "grade": 2,
+        "topic": "Subtracting Two-Digit Numbers",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Subtract: 15 − 10",
+        "options": {
+          "A": "4",
+          "B": "5",
+          "C": "6",
+          "D": "7"
+        },
+        "answer": "B",
+        "explanation": "15 − 10 = 5.",
+        "teacher_tip": "Subtract ones first; if there aren’t enough ones, borrow from the tens. Then subtract the tens and check with addition.",
+        "skills": [
+          "column_subtraction",
+          "borrowing"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice try! A little review will help. Come back when you’re ready — you can do it!"
+    }
+  },
+  {
+    "question_id": "G2T5-M-001",
+    "grade": 2,
+    "topic": "Subtracting Two-Digit Numbers",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "Find the difference: 43 − 27",
+    "options": {
+      "A": "15",
+      "B": "16",
+      "C": "17",
+      "D": "18"
+    },
+    "answer": "B",
+    "explanation": "43 − 27 = 16.",
+    "teacher_tip": "Subtract ones first; if there aren’t enough ones, borrow from the tens. Then subtract the tens and check with addition.",
+    "skills": [
+      "column_subtraction",
+      "borrowing"
+    ],
+    "bloom": [
+      "apply",
+      "analyze"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G2T5-M-001-FU1",
+        "grade": 2,
+        "topic": "Subtracting Two-Digit Numbers",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Find the difference: 45 − 28",
+        "options": {
+          "A": "16",
+          "B": "17",
+          "C": "18",
+          "D": "19"
+        },
+        "answer": "B",
+        "explanation": "45 − 28 = 17.",
+        "teacher_tip": "Subtract ones first; if there aren’t enough ones, borrow from the tens. Then subtract the tens and check with addition.",
+        "skills": [
+          "column_subtraction",
+          "borrowing"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G2T5-M-001-FU2",
+        "grade": 2,
+        "topic": "Subtracting Two-Digit Numbers",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Find the difference: 38 − 22",
+        "options": {
+          "A": "15",
+          "B": "16",
+          "C": "17",
+          "D": "18"
+        },
+        "answer": "B",
+        "explanation": "38 − 22 = 16.",
+        "teacher_tip": "Subtract ones first; if there aren’t enough ones, borrow from the tens. Then subtract the tens and check with addition.",
+        "skills": [
+          "column_subtraction",
+          "borrowing"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G2T5-M-001-FU3",
+        "grade": 2,
+        "topic": "Subtracting Two-Digit Numbers",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Find the difference: 41 − 19",
+        "options": {
+          "A": "21",
+          "B": "22",
+          "C": "23",
+          "D": "24"
+        },
+        "answer": "B",
+        "explanation": "41 − 19 = 22.",
+        "teacher_tip": "Subtract ones first; if there aren’t enough ones, borrow from the tens. Then subtract the tens and check with addition.",
+        "skills": [
+          "column_subtraction",
+          "borrowing"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice try! A little review will help. Come back when you’re ready — you can do it!"
+    }
+  },
+  {
+    "question_id": "G2T5-H-001",
+    "grade": 2,
+    "topic": "Subtracting Two-Digit Numbers",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "What is 91 − 47?",
+    "options": {
+      "A": "42",
+      "B": "44",
+      "C": "45",
+      "D": "46"
+    },
+    "answer": "B",
+    "explanation": "91 − 47 = 44.",
+    "teacher_tip": "Subtract ones first; if there aren’t enough ones, borrow from the tens. Then subtract the tens and check with addition.",
+    "skills": [
+      "column_subtraction",
+      "borrowing"
+    ],
+    "bloom": [
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G2T5-H-001-FU1",
+        "grade": 2,
+        "topic": "Subtracting Two-Digit Numbers",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "What is 86 − 38?",
+        "options": {
+          "A": "46",
+          "B": "47",
+          "C": "48",
+          "D": "49"
+        },
+        "answer": "C",
+        "explanation": "86 − 38 = 48.",
+        "teacher_tip": "Subtract ones first; if there aren’t enough ones, borrow from the tens. Then subtract the tens and check with addition.",
+        "skills": [
+          "column_subtraction",
+          "borrowing"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G2T5-H-001-FU2",
+        "grade": 2,
+        "topic": "Subtracting Two-Digit Numbers",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "What is 75 − 29?",
+        "options": {
+          "A": "45",
+          "B": "46",
+          "C": "47",
+          "D": "48"
+        },
+        "answer": "B",
+        "explanation": "75 − 29 = 46.",
+        "teacher_tip": "Subtract ones first; if there aren’t enough ones, borrow from the tens. Then subtract the tens and check with addition.",
+        "skills": [
+          "column_subtraction",
+          "borrowing"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G2T5-H-001-FU3",
+        "grade": 2,
+        "topic": "Subtracting Two-Digit Numbers",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "What is 94 − 57?",
+        "options": {
+          "A": "36",
+          "B": "37",
+          "C": "38",
+          "D": "39"
+        },
+        "answer": "B",
+        "explanation": "94 − 57 = 37.",
+        "teacher_tip": "Subtract ones first; if there aren’t enough ones, borrow from the tens. Then subtract the tens and check with addition.",
+        "skills": [
+          "column_subtraction",
+          "borrowing"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice try! A little review will help. Come back when you’re ready — you can do it!"
+    }
+  },
+  {
+    "question_id": "G2T6-E-001",
+    "grade": 2,
+    "topic": "Measurement: Money and Time",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "Which gives you 50 riyals?",
+    "options": {
+      "A": "1 fifty-riyal note",
+      "B": "4 ten-riyal notes and 2 five-riyal notes",
+      "C": "5 ten-riyal notes",
+      "D": "All"
+    },
+    "answer": "D",
+    "explanation": "Each set totals 50 riyals: A) 50, B) 40 + 10 = 50, C) 10 × 5 = 50. Therefore, All.",
+    "teacher_tip": "Add the value of each note or coin and match the total to the target amount.",
+    "skills": [
+      "money_counting"
+    ],
+    "bloom": [
+      "remember",
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G2T6-E-001-FU1",
+        "grade": 2,
+        "topic": "Measurement: Money and Time",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Which gives you 10 riyals?",
+        "options": {
+          "A": "10 one-riyal coins",
+          "B": "1 five-riyal note and 3 one-riyal coins",
+          "C": "1 five-riyal note and 6 one-riyal coins",
+          "D": "1 five-riyal note and 2 one-riyal coins"
+        },
+        "answer": "A",
+        "explanation": "A) 10 × 1 = 10. Others total 8, 11, and 7.",
+        "teacher_tip": "Combine fives and ones carefully; only one set should equal the target.",
+        "skills": [
+          "money_counting"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G2T6-E-001-FU2",
+        "grade": 2,
+        "topic": "Measurement: Money and Time",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Which gives you 8 riyals?",
+        "options": {
+          "A": "7 one-riyal coins",
+          "B": "1 five-riyal note and 3 one-riyal coins",
+          "C": "1 five-riyal note and 2 one-riyal coins",
+          "D": "1 ten-riyal note"
+        },
+        "answer": "B",
+        "explanation": "5 + 1 + 1 + 1 = 8. Others total 7, 7, and 10.",
+        "teacher_tip": "Add the note first, then add ones to reach the target exactly.",
+        "skills": [
+          "money_counting"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G2T6-E-001-FU3",
+        "grade": 2,
+        "topic": "Measurement: Money and Time",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Which gives you 100 riyals?",
+        "options": {
+          "A": "10 ten-riyal notes",
+          "B": "1 fifty-riyal note and 5 ten-riyal notes",
+          "C": "1 hundred-riyal note",
+          "D": "All"
+        },
+        "answer": "D",
+        "explanation": "Each set totals 100 riyals: A) 10 × 10 = 100, B) 50 + (5 × 10) = 100, C) 100.",
+        "teacher_tip": "Look for a single large note or build 100 using tens and fifties without going over.",
+        "skills": [
+          "money_counting"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice try! A little review will help. Come back when you’re ready — you can do it!"
+    }
+  },
+  {
+    "question_id": "G2T6-M-001",
+    "grade": 2,
+    "topic": "Measurement: Money and Time",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "compare_order",
+    "stem": "Which shows a quarter past 3 on a digital clock?",
+    "options": {
+      "A": "3:05",
+      "B": "3:15",
+      "C": "3:50",
+      "D": "3:30"
+    },
+    "answer": "B",
+    "explanation": "3:15 is a quarter past 3.",
+    "teacher_tip": "Read the hours first, then the minutes; :15 means a quarter past the hour.",
+    "skills": [
+      "time_reading"
+    ],
+    "bloom": [
+      "apply",
+      "analyze"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G2T6-M-001-FU1",
+        "grade": 2,
+        "topic": "Measurement: Money and Time",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which shows half past 4?",
+        "options": {
+          "A": "4:15",
+          "B": "4:30",
+          "C": "4:45",
+          "D": "5:00"
+        },
+        "answer": "B",
+        "explanation": "Half past 4 is 4:30.",
+        "teacher_tip": "Half past means :30. Read hours first, then minutes.",
+        "skills": [
+          "time_reading"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G2T6-M-001-FU2",
+        "grade": 2,
+        "topic": "Measurement: Money and Time",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Which shows a quarter to 8 on a digital clock?",
+        "options": {
+          "A": "7:15",
+          "B": "7:30",
+          "C": "7:45",
+          "D": "8:00"
+        },
+        "answer": "C",
+        "explanation": "7:45 is a quarter to 8.",
+        "teacher_tip": "Read the hour first, then the minutes; :45 means a quarter to the next hour.",
+        "skills": [
+          "time_reading"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G2T6-M-001-FU3",
+        "grade": 2,
+        "topic": "Measurement: Money and Time",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "What time is 15 minutes after 2:00?",
+        "options": {
+          "A": "2:10",
+          "B": "2:15",
+          "C": "2:20",
+          "D": "2:30"
+        },
+        "answer": "B",
+        "explanation": "2:00 + 15 minutes = 2:15.",
+        "teacher_tip": "Read hours first, then minutes. :15 is quarter past, :30 half past, :45 quarter to.",
+        "skills": [
+          "time_reading"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice try! A little review will help. Come back when you’re ready — you can do it!"
+    }
+  },
+  {
+    "question_id": "G2T6-H-001",
+    "grade": 2,
+    "topic": "Measurement: Money and Time",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "How many minutes are in three quarters of an hour?",
+    "options": {
+      "A": "30",
+      "B": "45",
+      "C": "60",
+      "D": "90"
+    },
+    "answer": "B",
+    "explanation": "Each quarter-hour is 15 minutes; 15 × 3 = 45.",
+    "teacher_tip": "Use 60 minutes = 1 hour. Multiply or add minutes to find the total time.",
+    "skills": [
+      "time_reading"
+    ],
+    "bloom": [
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G2T6-H-001-FU1",
+        "grade": 2,
+        "topic": "Measurement: Money and Time",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "How many minutes are in 2 hours?",
+        "options": {
+          "A": "90",
+          "B": "100",
+          "C": "110",
+          "D": "120"
+        },
+        "answer": "D",
+        "explanation": "60 × 2 = 120 minutes.",
+        "teacher_tip": "Use 60 minutes = 1 hour. Multiply or add minutes to find the total time.",
+        "skills": [
+          "time_reading"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G2T6-H-001-FU2",
+        "grade": 2,
+        "topic": "Measurement: Money and Time",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "How many minutes are in half an hour?",
+        "options": {
+          "A": "15",
+          "B": "20",
+          "C": "25",
+          "D": "30"
+        },
+        "answer": "D",
+        "explanation": "Half an hour = 30 minutes.",
+        "teacher_tip": "Use 60 minutes = 1 hour. Multiply or add minutes to find the total time.",
+        "skills": [
+          "money_counting",
+          "time_reading"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G2T6-H-001-FU3",
+        "grade": 2,
+        "topic": "Measurement: Money and Time",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "How many minutes from 2:15 to 3:00?",
+        "options": {
+          "A": "30",
+          "B": "40",
+          "C": "45",
+          "D": "50"
+        },
+        "answer": "C",
+        "explanation": "From 2:15 to 3:00 is 45 minutes.",
+        "teacher_tip": "Read hours first, then minutes. :15 is quarter past, :30 half past, :45 quarter to.",
+        "skills": [
+          "money_counting",
+          "time_reading"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice try! A little review will help. Come back when you’re ready — you can do it!"
+    }
+  },
+  {
+    "question_id": "G2T7-E-001",
+    "grade": 2,
+    "topic": "Fractions",
+    "level": "easy",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "What is 1/2 of 16?",
+    "options": {
+      "A": "6",
+      "B": "7",
+      "C": "8",
+      "D": "9"
+    },
+    "answer": "C",
+    "explanation": "Half of 16 is 8.",
+    "teacher_tip": "To find 1/2, split the number into two equal parts (divide by 2).",
+    "skills": [
+      "unit_fractions",
+      "equivalent_fractions"
+    ],
+    "bloom": [
+      "remember",
+      "understand"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G2T7-E-001-FU1",
+        "grade": 2,
+        "topic": "Fractions",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "What is 1/2 of 12?",
+        "options": {
+          "A": "5",
+          "B": "6",
+          "C": "7",
+          "D": "8"
+        },
+        "answer": "B",
+        "explanation": "Half of 12 is 6.",
+        "teacher_tip": "To find 1/2, split the number into two equal parts (divide by 2).",
+        "skills": [
+          "unit_fractions",
+          "equivalent_fractions"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G2T7-E-001-FU2",
+        "grade": 2,
+        "topic": "Fractions",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "What is 1/3 of 12?",
+        "options": {
+          "A": "3",
+          "B": "4",
+          "C": "5",
+          "D": "6"
+        },
+        "answer": "B",
+        "explanation": "One-third of 12 is 4.",
+        "teacher_tip": "To find 1/3, split the number into three equal parts (divide by 3).",
+        "skills": [
+          "unit_fractions",
+          "equivalent_fractions"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      },
+      {
+        "question_id": "G2T7-E-001-FU3",
+        "grade": 2,
+        "topic": "Fractions",
+        "level": "easy",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "What is 1/4 of 12?",
+        "options": {
+          "A": "2",
+          "B": "3",
+          "C": "4",
+          "D": "6"
+        },
+        "answer": "B",
+        "explanation": "One-fourth of 12 is 3.",
+        "teacher_tip": "To find 1/4, split the number into four equal parts (divide by 4).",
+        "skills": [
+          "unit_fractions",
+          "equivalent_fractions"
+        ],
+        "bloom": [
+          "remember",
+          "understand"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice try! A little review will help. Come back when you’re ready — you can do it!"
+    }
+  },
+  {
+    "question_id": "G2T7-M-001",
+    "grade": 2,
+    "topic": "Fractions",
+    "level": "medium",
+    "question_type": "MCQ",
+    "variety_type": "direct_calc",
+    "stem": "Which fraction is equal to 1/2?",
+    "options": {
+      "A": "2/3",
+      "B": "2/4",
+      "C": "3/5",
+      "D": "3/6"
+    },
+    "answer": "B",
+    "explanation": "2/4 simplifies to 1/2.",
+    "teacher_tip": "Simplify by dividing the top and bottom by the same number to find an equivalent fraction.",
+    "skills": [
+      "unit_fractions",
+      "equivalent_fractions"
+    ],
+    "bloom": [
+      "apply",
+      "analyze"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G2T7-M-001-FU1",
+        "grade": 2,
+        "topic": "Fractions",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Which fraction is equal to 1/3?",
+        "options": {
+          "A": "2/6",
+          "B": "2/4",
+          "C": "3/4",
+          "D": "3/5"
+        },
+        "answer": "A",
+        "explanation": "2/6 simplifies to 1/3.",
+        "teacher_tip": "Simplify by dividing the top and bottom by the same number to find an equivalent fraction.",
+        "skills": [
+          "unit_fractions",
+          "equivalent_fractions"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G2T7-M-001-FU2",
+        "grade": 2,
+        "topic": "Fractions",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Which fraction is equal to 1/4?",
+        "options": {
+          "A": "2/8",
+          "B": "3/6",
+          "C": "3/9",
+          "D": "4/10"
+        },
+        "answer": "A",
+        "explanation": "2/8 simplifies to 1/4.",
+        "teacher_tip": "Simplify by dividing the top and bottom by the same number to find an equivalent fraction.",
+        "skills": [
+          "unit_fractions",
+          "equivalent_fractions"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      },
+      {
+        "question_id": "G2T7-M-001-FU3",
+        "grade": 2,
+        "topic": "Fractions",
+        "level": "medium",
+        "question_type": "MCQ",
+        "variety_type": "direct_calc",
+        "stem": "Which fraction is equal to 2/3?",
+        "options": {
+          "A": "2/6",
+          "B": "3/6",
+          "C": "4/6",
+          "D": "4/8"
+        },
+        "answer": "C",
+        "explanation": "4/6 simplifies to 2/3.",
+        "teacher_tip": "Simplify by dividing the top and bottom by the same number to find an equivalent fraction.",
+        "skills": [
+          "unit_fractions",
+          "equivalent_fractions"
+        ],
+        "bloom": [
+          "apply",
+          "analyze"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice try! A little review will help. Come back when you’re ready — you can do it!"
+    }
+  },
+  {
+    "question_id": "G2T7-H-001",
+    "grade": 2,
+    "topic": "Fractions",
+    "level": "hard",
+    "question_type": "MCQ",
+    "variety_type": "compare_order",
+    "stem": "Compare 1/12 and 1/8. Which is greater?",
+    "options": {
+      "A": "1/12",
+      "B": "1/8",
+      "C": "They are the same",
+      "D": "Cannot tell"
+    },
+    "answer": "B",
+    "explanation": "Both are unit fractions. With the same numerator (1), the smaller denominator makes a larger fraction: 1/8 > 1/12.",
+    "teacher_tip": "For unit fractions 1/n, a larger denominator means a smaller piece. Compare denominators to decide.",
+    "skills": [
+      "unit_fractions",
+      "equivalent_fractions"
+    ],
+    "bloom": [
+      "analyze",
+      "evaluate",
+      "create"
+    ],
+    "follow_up_questions": [
+      {
+        "question_id": "G2T7-H-001-FU1",
+        "grade": 2,
+        "topic": "Fractions",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Compare 1/4 and 1/5. Which is greater?",
+        "options": {
+          "A": "1/4",
+          "B": "1/5",
+          "C": "They are the same",
+          "D": "Cannot tell"
+        },
+        "answer": "A",
+        "explanation": "With unit fractions, the smaller denominator is larger: 1/4 > 1/5.",
+        "teacher_tip": "When numerators are 1, the fraction with the smaller denominator is larger.",
+        "skills": [
+          "unit_fractions",
+          "equivalent_fractions"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G2T7-H-001-FU2",
+        "grade": 2,
+        "topic": "Fractions",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Compare 1/3 and 1/2. Which is greater?",
+        "options": {
+          "A": "1/3",
+          "B": "1/2",
+          "C": "They are the same",
+          "D": "Cannot tell"
+        },
+        "answer": "B",
+        "explanation": "Same numerator (1): smaller denominator is larger. 1/2 > 1/3.",
+        "teacher_tip": "Unit fractions: compare denominators—smaller denominator means greater fraction.",
+        "skills": [
+          "unit_fractions",
+          "equivalent_fractions"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      },
+      {
+        "question_id": "G2T7-H-001-FU3",
+        "grade": 2,
+        "topic": "Fractions",
+        "level": "hard",
+        "question_type": "MCQ",
+        "variety_type": "compare_order",
+        "stem": "Compare 1/6 and 1/3. Which is greater?",
+        "options": {
+          "A": "1/6",
+          "B": "1/3",
+          "C": "They are the same",
+          "D": "Cannot tell"
+        },
+        "answer": "B",
+        "explanation": "Both are unit fractions; the smaller denominator is larger. 1/3 > 1/6.",
+        "teacher_tip": "Compare unit fractions by looking only at denominators; smaller denominator → larger value.",
+        "skills": [
+          "unit_fractions",
+          "equivalent_fractions"
+        ],
+        "bloom": [
+          "analyze",
+          "evaluate",
+          "create"
+        ]
+      }
+    ],
+    "final_teacher_message": {
+      "en": "Nice try! A little review will help. Come back when you’re ready — you can do it!"
+    }
+  }
+]
